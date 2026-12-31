@@ -834,3 +834,27 @@ example : frequencyPeak 1 1 1 < 1 / wavelengthPeak 1 1 1 1 :=
 open Planck in
 example : 4.9651 < wienRoot 5 (by decide) ∧ wienRoot 5 (by decide) < 4.96515 := by
   constructor <;> linarith [wavelength_root_bounds.1,wavelength_root_bounds.2]
+
+-- Repeated projective checks leave the same survival probability after
+-- two lifetimes, for every positive number of equally spaced checks.
+open Lindblad.Damping in
+example (n : ℕ) (hn : 0 < n) :
+    (model h 1).survival excited 2 n = Real.exp (-2) ∧
+    (model h 1).survival excited 2 n < 1 := by
+  refine ⟨?_,no_freezing h 1 (by norm_num) zero_lt_one n hn⟩
+  rw [monitored_excited h 1 2 n hn]
+  norm_num
+
+-- A finite angular calculation controls the probability of every aperture
+-- to one percentage point at angular moment at most four.
+open QuantumMechanics WaveOperators.Dollard.Angular in
+example (A : HydrogenAtom 3) (x : SpaceDHilbertSpace 3) (hx : ‖x‖ = 1)
+    (hs : Sobolev A 1 x) (hm : moment A 1 x ≤ 4)
+    {B : Set (Space 3)} (hB : MeasurableSet B) :
+    |readout A x B - truncated A 399 x B| ≤ 1/100 := by
+  refine (truncated_sobolev_error A 399 hs hB).trans ?_
+  have hb : Real.sqrt (moment A 1 x) ≤ 2 :=
+    (Real.sqrt_le_iff.mpr ⟨by norm_num, by linarith⟩)
+  rw [hx]
+  norm_num
+  linarith

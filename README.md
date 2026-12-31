@@ -75,10 +75,10 @@ caches stay outside version control.
 
 ## Verification checkpoint of 31 December 2026
 
-All 573 modules built together and 115 prediction checks passed. The audit
-examined 12,513 declarations, including 6,764 theorems. The only axioms
-reported were `propext`, `Classical.choice` and `Quot.sound`. The 215
-reviewed source entries link to 2,366 declarations. Independent kernel
+All 599 modules built together and 117 prediction checks passed. The audit
+examined 12,966 declarations, including 6,991 theorems. The only axioms
+reported were `propext`, `Classical.choice` and `Quot.sound`. The 219
+reviewed source entries link to 2,559 declarations. Independent kernel
 replay passed for the 491-module checkpoint. All 179 Python tests passed.
 
 The current sources include the [hydrogen spectral decomposition](docs/Coulomb.md),
