@@ -167,9 +167,9 @@ def markdown(con: sqlite3.Connection, sample: dict, rows: list[dict]) -> str:
     matched = sum(r["status"] == "match" for r in rows)
     out = [
         "# arXiv coverage and independent checks", "",
-        f"Of {len(rows)} selected native records from {sample['via']}, "
-        f"**{matched} matched** an indexed identifier and title. The selection is topical. "
-        "It cannot establish the completeness of the archives.", "",
+        f"We selected {len(rows)} records by topic from the {sample['via']}. "
+        f"Of these, **{matched} matched** both the identifier and title in the index. "
+        "This sample cannot establish how many papers the archives omit.", "",
         "| Observed (UTC) | Selection | Checked | Matched | With local text | "
         "Known mirror versions | Version differences |",
         "| --- | --- | ---: | ---: | ---: | ---: | ---: |",
@@ -180,10 +180,10 @@ def markdown(con: sqlite3.Connection, sample: dict, rows: list[dict]) -> str:
                    f"{batch['version_differences']} |")
     if negative := sample.get("missing_citation_checks"):
         out += [
-            "", "Separate ID lookups for these [printed citations](Citations.md) returned "
-            "“Paper not found”. They are excluded from the record totals. A successful lookup "
-            "of a proposed article checks its metadata only. The context in the citing work "
-            "is needed to identify a possible correction.", "",
+            "", 'The API returned "Paper not found" for these [printed citations](Citations.md). '
+            "We excluded those lookups from the totals. A lookup of a proposed correction "
+            "confirms the article metadata. Check the context in the citing paper to decide "
+            "which article the authors meant.", "",
             "| Observed (UTC) | Printed ID | Proposed article checked separately |",
             "| --- | --- | --- |",
         ]
@@ -192,9 +192,8 @@ def markdown(con: sqlite3.Connection, sample: dict, rows: list[dict]) -> str:
             out.append(f"| {lookup['observed']} | `{lookup['requested']}` | "
                        f"[{proposal}](https://arxiv.org/abs/{proposal}) |")
     out += [
-        "", "Dates refer to metadata retrieval. Text availability is measured in the local replay. "
-        "A native PDF link alone does not count as parsed text. Unknown mirror versions are excluded "
-        "from the count of version differences.", "",
+        "", "Dates record when we retrieved the metadata. We count a paper as local only if "
+        "we parsed its text. We exclude unknown mirror versions when counting version differences.", "",
         "## Local index", "",
         "| Collection | Count |", "| --- | ---: |",
         f"| Distinct active arXiv identifiers | {meta['unique_articles']:,} |",
@@ -225,15 +224,16 @@ def markdown(con: sqlite3.Connection, sample: dict, rows: list[dict]) -> str:
     out += [
         "", f"The [identifier inventory](../literature/inventory.json) covers all {checked['months']} "
         "numbered months between April 2007 and December 2026. The December snapshot is partial. "
-        f"All {checked['gaps']} interior slots absent from this snapshot returned "
-        f"“Paper not found” via {checked['via']} on {checked['observed']} "
-        "([responses](../sources/gaps.json)). Those responses do not establish why a slot is empty. "
-        "The scan cannot detect an omitted tail or prove coverage of the earlier archive-specific IDs.",
+        f"On {checked['observed']}, the {checked['via']} returned "
+        f'"Paper not found" for all {checked["gaps"]} gaps in the sequence. '
+        "The [responses](../sources/gaps.json) do not explain why those numbers are missing. "
+        "The scan cannot detect missing numbers after the last observed identifier in a month "
+        "or establish coverage for older identifiers with separate archive numbering.",
         "", "## Native records and mirrors", "",
-        "The comparison uses the identifier without its version suffix and ignores title case, "
-        "Unicode composition, TeX umlauts and whitespace. Version information is shown separately. "
-        "A dash denotes an unavailable field. A manuscript link refers to a specific repository "
-        "revision, which can differ from the version on arXiv.", "",
+        "We compare identifiers without version suffixes. When comparing titles, we ignore case, "
+        "Unicode composition, TeX umlauts and whitespace. The table lists versions separately. "
+        "A dash marks missing data. Manuscript links point to a repository revision that may "
+        "differ from the version on arXiv.", "",
         "| Observed (UTC) | Live record | Title | Mirror result | Mirror version | Parsed sources |",
         "| --- | --- | --- | --- | --- | --- |",
     ]
@@ -467,24 +467,12 @@ def markdown(con: sqlite3.Connection, sample: dict, rows: list[dict]) -> str:
                 f"into {doc['passages']:,} passages. "
                 f"The source digest is `{doc['sha256']}`.", ""]
     out += ["## Reproduction", "",
-            "See [the acquisition and integrity checks](../literature/README.md) and "
-            "[the passage-to-theorem map](../literature/Claims.md). "
-            "Run `python3 -m sources --fetch` to obtain the [pinned reading editions]"
-            "(../sources/reading.json) and `python3 -m sources.rendered --fetch` for the article "
-            "renderings. Run `python3 -m sources.reformatted --fetch` for the TeX collection "
-            "and `python3 -m sources.stamped --fetch` for the independently verified PDFs. "
-            "Use `python3 -m sources.collections --fetch` for the topical reading lists and "
-            "`python3 -m sources.journal --fetch` for the journal editions. "
-            "Run `python3 -m sources.publisher --fetch` for Quantum’s TeX sources, "
-            "`python3 -m sources.labs --fetch` for laboratory and quantum control PDFs, "
-            "`python3 -m sources.archives --fetch` for the other archived sources, "
-            "`python3 -m sources.proofs --fetch` for the concatenated TeX, "
-            "`python3 -m sources.manybody --fetch` for the many-body papers, "
-            "`python3 -m sources.research --fetch` for the other research datasets, "
-            "`python3 -m sources.preprints --fetch` for the archived preprints, "
-            "`python3 -m sources.july --fetch` for July 2023 TeX sources and "
-            "`python3 -m sources.verify --markdown docs/Arxiv.md` "
-            "to compare the resulting index with [the native sample](../sources/arxiv.json).", ""]
+            "Follow the [import instructions](../literature/README.md#reproduce-the-indexed-collection) "
+            "to load the metadata, [reading editions](../sources/reading.json) and article files. "
+            "Then compare the index with the [arXiv sample](../sources/arxiv.json) and write the report.", "",
+            "```sh", "python3 -m sources.verify --markdown docs/Arxiv.md", "```", "",
+            "See the [claim index](../literature/Claims.md) for the passages that reviewers "
+            "linked to Lean declarations.", ""]
     return "\n".join(out)
 
 

@@ -4,7 +4,7 @@
 | ---: | ---: | ---: | ---: |
 | 291,147 | 291,147 | 6,229 | 284,918 |
 
-The [topic rules](topics.py) search titles and abstracts for phrases associated with the [physics requirements](../checklist.json). Each row counts distinct IDs. Areas can overlap. A paper counts as parsed if any local edition is linked to its arXiv ID. The links lead to representative Lean modules and reviewed claims. A phrase match does not establish that a specific paper supports a theorem.
+The [topic rules](topics.py) match words in titles and abstracts to the [physics checklist](../checklist.json). Each paper counts once per matching area. The local text column counts papers with at least one linked edition. Use the module and claim links to check the proofs. A keyword match alone says nothing about whether a paper supports a theorem.
 
 | Area and Lean module | Articles | With local text | Without local text | Reviewed examples |
 | --- | ---: | ---: | ---: | --- |
@@ -17,17 +17,17 @@ The [topic rules](topics.py) search titles and abstracts for phrases associated 
 | [`extensions`](../QM/AngularMomentum.lean) · angular momentum, symmetries, perturbation, scattering, open systems | 75,526 | 1,698 | 73,828 | [Claims](Claims.md#spin) |
 | [`thermal`](../QM/Thermal.lean) · equilibrium, work and fluctuations, free fermions | 8,616 | 174 | 8,442 | [Claims](Claims.md#thermal) |
 
-Articles without an area match total **86,196**. The metadata lacks an article license for **291,147** candidates. Check the actual edition before using a source.
+The search found no matching area for 86,196 papers. The catalog lacks license information for 291,147 candidates. Check the license for the edition you plan to use.
 
 ## Gaps in local reading
 
-These subtopics have matching metadata but no matching paper with local text. A local text may discuss a subject absent from its title and abstract. This comparison excludes books and notes without arXiv IDs.
+This list covers subtopics where the search found papers but none had local text. A title or abstract may omit a subject that the paper discusses. The search excludes books and notes without arXiv identifiers.
 
-No subtopics meet this criterion for the current filters.
+No subtopics meet these conditions with the current filters.
 
 ## Reading beyond the checklist
 
-The following phrases suggest additional topics. They can occur in papers that also match a checklist area. The checklist does not cover these subjects in full.
+The checklist covers only part of each topic below. A paper can appear here and in the table above.
 
 | Topic | Articles | With local text |
 | --- | ---: | ---: |
@@ -37,6 +37,6 @@ The following phrases suggest additional topics. They can occur in papers that a
 | relativistic field theory | 9,385 | 231 |
 | quantum gravity | 3,819 | 86 |
 
-The matched identifiers span 425 represented months from 1991-08 to 2026-12. Each month comes from the identifier. Counts can be incomplete near the archive cutoff.
+The matching arXiv identifiers cover 425 months between 1991-08 and 2026-12. The last months may have incomplete counts.
 
 See the [reference monthly counts](topics.json) and [instructions for searching and reproducing the scan](README.md#topic-inventory).

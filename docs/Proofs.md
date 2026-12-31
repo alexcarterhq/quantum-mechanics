@@ -1,11 +1,15 @@
 # Author TeX from a proof archive
 
-The [pinned inventory](../sources/proofs.tsv) adds **349 previously unrepresented arXiv papers**. Their texts are concatenated manuscripts in the [cross-theory formal database][archive]. The local index includes the author TeX only. It excludes that archive’s selected proof excerpts, editorial wrappers, comments about difficulty, and compilation records.
+The [inventory](../sources/proofs.tsv) adds 349 arXiv papers to the catalog.
+The [cross-theory formal database][archive] combines each paper's TeX files
+into one manuscript. We indexed only the authors' TeX. We excluded the
+archive's proof excerpts, editorial text, difficulty ratings and compilation
+records.
 
 | Evidence | Result |
 | --- | ---: |
 | New papers carrying the quant-ph category | 199 |
-| Other papers selected by the catalog’s keyword scan | 102 |
+| Other papers selected by the catalog's keyword scan | 102 |
 | Additional related papers, including operator and scattering theory | 48 |
 | Papers carrying math-ph, including cross-lists in the rows above | 181 |
 | Files indexed as manuscript text | 349 |
@@ -17,14 +21,14 @@ One identifier remains unresolved as printed. The [citation review](Citations.md
 
 ## Connections to the formalization
 
-All links specify a file, commit and line range. The reader’s `--locator` selects an individual parsed block, which may include surrounding text.
+All links specify a file, commit and line range. The reader's `--locator` selects an individual parsed block, which may include surrounding text.
 
 | Paper | Source | Relation to Lean |
 | --- | --- | --- |
 | Casas and Murua, [2604.01026v1](https://arxiv.org/abs/2604.01026v1) | [Lie–Trotter, lines 1184–1188][trotter] and [Strang, lines 1190–1215][strang] | Put A₁ = −iA/ℏ and A₂ = −iB/ℏ for bounded self-adjoint A and B. [`split_error`](../QM/ProductFormula/Trotter.lean) gives the factor 1/2. [`strang_step_error`](../QM/ProductFormula/Strang.lean) gives 1/24 for the A double commutator and 1/12 for the B double commutator. The formal bounds use absolute time and extend to a positive number of steps. |
 | Costa Rico, Gondolf and Möbus, [2512.04066v2](https://arxiv.org/abs/2512.04066v2) | [Occupation basis and coherent vectors, lines 180–192][boson] | Compare the joint number basis and finite-support span with [`QM.Boson.ket_orthonormal` and `core_dense`](../QM/Boson/Basis.lean). The one-mode expansion gives the amplitudes in [`QM.Coherent`](../QM/Coherent/State.lean). The paper also studies dissipation. |
 | Etienney, Robin and Rouchon, [2501.09607v6](https://arxiv.org/abs/2501.09607v6) | [Lindblad equation, lines 105–119][lindblad] | With H = 0 and a single jump √(γ/2) Z for γ ≥ 0, the dissipator reduces to γ(ZρZ† − ρ)/2. [`QM.Dephasing.master_equation`](../QM/Dephasing.lean) verifies the two-level dynamics entry by entry. |
-| D’Ancona, Gao and Zhang, [2609.07464v1](https://arxiv.org/abs/2609.07464v1) | [Wave operators, lines 1309–1323][wave] | Their strong-limit formula agrees with [`QM.WaveOperators.Dynamics.comparison`](../QM/WaveOperators/Limit.lean) at ℏ = 1 with H₀ = −Δ. The theorem about a planar magnetic potential and its Lᵖ bounds is specific to the article. |
+| D'Ancona, Gao and Zhang, [2609.07464v1](https://arxiv.org/abs/2609.07464v1) | [Wave operators, lines 1309–1323][wave] | Their strong-limit formula agrees with [`QM.WaveOperators.Dynamics.comparison`](../QM/WaveOperators/Limit.lean) at ℏ = 1 with H₀ = −Δ. The theorem about a planar magnetic potential and its Lᵖ bounds is specific to the article. |
 
 ## Replay
 
@@ -53,10 +57,10 @@ The upstream catalog lists 13,752 distinct arXiv IDs. The selection considered r
 Each record pins the Git blob ID, byte length and SHA-256 for the following three files. The verified cache occupies 42,427,583 bytes before filesystem overhead.
 
 - `sources/<code>/source0.tex` contains concatenated TeX. For example, [the Lindblad source][lindblad] combines multiple author files. The importer treats TeX as text and never executes it.
-- `sources/<code>/provenance.json` identifies the arXiv version, article, origin class and the SHA-256 of the matching manuscript. The [acquisition code](../sources/proofs.py) verifies those values. The archive’s file paths are checked against the expected paths derived from the manifest.
-- `licenses/arxiv-<id>-CC-BY-4.0.txt` gives attribution, version and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) terms, as in [this notice][notice]. These are the archive’s article-level statements. They do not establish rights for unrelated figures or the entire repository.
+- `sources/<code>/provenance.json` identifies the arXiv version, article, origin class and the SHA-256 of the matching manuscript. The [acquisition code](../sources/proofs.py) verifies those values. The archive's file paths are checked against the expected paths derived from the manifest.
+- `licenses/arxiv-<id>-CC-BY-4.0.txt` gives attribution, version and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) terms, as in [this notice][notice]. These are the archive's article-level statements. They do not establish rights for unrelated figures or the entire repository.
 
-The author files may have been rearranged or edited when concatenated. Figures, manuscript dependencies and external bibliography files can be absent. A version marked `archive_provenance` records the archive’s evidence. No direct comparison with the corresponding arXiv source tarball was possible. A text match alone cannot establish the scientific correctness of a claim.
+The author files may have been rearranged or edited when concatenated. Figures, manuscript dependencies and external bibliography files can be absent. A version marked `archive_provenance` records the archive's evidence. No direct comparison with the corresponding arXiv source tarball was possible. A text match alone cannot establish the scientific correctness of a claim.
 
 [archive]: https://github.com/AlexenderSokolov/cross-theory-formal-database/tree/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus
 [trotter]: https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/197630/source0.tex#L1184-L1188

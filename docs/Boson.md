@@ -1,20 +1,20 @@
 # Bosons in finitely many modes
 
-Import [`QM.Boson`](../QM/Boson.lean). All the declarations below are in
-`QM.Boson`. The mode labels form a finite type $I$. Each occupation vector
-$n:I\to\mathbb N$ can have any finite values. The Hilbert space is
+A finite set of modes $I$ can hold arbitrarily many bosons. A mode label
+can include polarization or another internal degree of freedom. An occupation
+vector $n:I\to\mathbb N$ records how many particles occupy each mode.
+
+Import [`QM.Boson`](../QM/Boson.lean) and open its namespace. In the
+occupation basis, the Fock space and inner product are
 
 $$
 \mathcal F_I=\ell^2(\mathbb N^I,\mathbb C),\qquad
 \langle x,y\rangle=\sum_n\overline{x_n}y_n .
 $$
 
-This is the occupation representation of bosonic Fock space. There is no
-upper bound on the particle number. A mode can include internal labels
-such as polarization. The construction takes Bose statistics as input.
-The equivalence to the Hilbert sum of symmetric coordinate spaces is
-proved below. The spin–statistics theorem and infinitely many modes
-remain outside this chapter.
+The construction assumes Bose statistics. The proof below identifies this
+space with the Hilbert sum of symmetric coordinate spaces. It covers finitely
+many modes and does not derive the spin-statistics theorem.
 
 ## Read the occupation matrix as an operator
 

@@ -1,6 +1,6 @@
 # arXiv coverage and independent checks
 
-Of 150 selected native records from arXiv API via Sider Scholar, **150 matched** an indexed identifier and title. The selection is topical. It cannot establish the completeness of the archives.
+We selected 150 records by topic from the arXiv API via Sider Scholar. Of these, **150 matched** both the identifier and title in the index. This sample cannot establish how many papers the archives omit.
 
 | Observed (UTC) | Selection | Checked | Matched | With local text | Known mirror versions | Version differences |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -10,7 +10,7 @@ Of 150 selected native records from arXiv API via Sider Scholar, **150 matched**
 | 2026-12-31 | Article IDs proposed in the citation review | 40 | 40 | 7 | 0 | 0 |
 | 2026-12-31 | Lindblad dynamics and scattering theory | 7 | 7 | 6 | 0 | 0 |
 
-Separate ID lookups for these [printed citations](Citations.md) returned “Paper not found”. They are excluded from the record totals. A successful lookup of a proposed article checks its metadata only. The context in the citing work is needed to identify a possible correction.
+The API returned "Paper not found" for these [printed citations](Citations.md). We excluded those lookups from the totals. A lookup of a proposed correction confirms the article metadata. Check the context in the citing paper to decide which article the authors meant.
 
 | Observed (UTC) | Printed ID | Proposed article checked separately |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ Separate ID lookups for these [printed citations](Citations.md) returned “Pape
 | 2026-12-31 | `hep-ex/0109166` | [hep-ph/0109166](https://arxiv.org/abs/hep-ph/0109166) |
 | 2026-12-31 | `quant-ph/0811081` | [0811.0810](https://arxiv.org/abs/0811.0810) |
 
-Dates refer to metadata retrieval. Text availability is measured in the local replay. A native PDF link alone does not count as parsed text. Unknown mirror versions are excluded from the count of version differences.
+Dates record when we retrieved the metadata. We count a paper as local only if we parsed its text. We exclude unknown mirror versions when counting version differences.
 
 ## Local index
 
@@ -46,11 +46,11 @@ See the [topic breakdown](../literature/Topics.md), [citation review](Citations.
 | arxivdb | 2026-12-29 to 2026-12-29 | 353 | 2,672,804 | 2,672,804 |
 | geiger | 2020-01-02 to 2020-01-02 | 176 | 3,170,963 | 649,527 |
 
-The [identifier inventory](../literature/inventory.json) covers all 237 numbered months between April 2007 and December 2026. The December snapshot is partial. All 14 interior slots absent from this snapshot returned “Paper not found” via arXiv API via Sider Scholar arxiv_work_info on 2026-12-29 ([responses](../sources/gaps.json)). Those responses do not establish why a slot is empty. The scan cannot detect an omitted tail or prove coverage of the earlier archive-specific IDs.
+The [identifier inventory](../literature/inventory.json) covers all 237 numbered months between April 2007 and December 2026. The December snapshot is partial. On 2026-12-29, the arXiv API via Sider Scholar arxiv_work_info returned "Paper not found" for all 14 gaps in the sequence. The [responses](../sources/gaps.json) do not explain why those numbers are missing. The scan cannot detect missing numbers after the last observed identifier in a month or establish coverage for older identifiers with separate archive numbering.
 
 ## Native records and mirrors
 
-The comparison uses the identifier without its version suffix and ignores title case, Unicode composition, TeX umlauts and whitespace. Version information is shown separately. A dash denotes an unavailable field. A manuscript link refers to a specific repository revision, which can differ from the version on arXiv.
+We compare identifiers without version suffixes. When comparing titles, we ignore case, Unicode composition, TeX umlauts and whitespace. The table lists versions separately. A dash marks missing data. Manuscript links point to a repository revision that may differ from the version on arXiv.
 
 | Observed (UTC) | Live record | Title | Mirror result | Mirror version | Parsed sources |
 | --- | --- | --- | --- | --- | --- |
@@ -551,4 +551,10 @@ Parsed 22 files into 218 passages. The source digest is `3d194742e9769431415c5e5
 
 ## Reproduction
 
-See [the acquisition and integrity checks](../literature/README.md) and [the passage-to-theorem map](../literature/Claims.md). Run `python3 -m sources --fetch` to obtain the [pinned reading editions](../sources/reading.json) and `python3 -m sources.rendered --fetch` for the article renderings. Run `python3 -m sources.reformatted --fetch` for the TeX collection and `python3 -m sources.stamped --fetch` for the independently verified PDFs. Use `python3 -m sources.collections --fetch` for the topical reading lists and `python3 -m sources.journal --fetch` for the journal editions. Run `python3 -m sources.publisher --fetch` for Quantum’s TeX sources, `python3 -m sources.labs --fetch` for laboratory and quantum control PDFs, `python3 -m sources.archives --fetch` for the other archived sources, `python3 -m sources.proofs --fetch` for the concatenated TeX, `python3 -m sources.manybody --fetch` for the many-body papers, `python3 -m sources.research --fetch` for the other research datasets, `python3 -m sources.preprints --fetch` for the archived preprints, `python3 -m sources.july --fetch` for July 2023 TeX sources and `python3 -m sources.verify --markdown docs/Arxiv.md` to compare the resulting index with [the native sample](../sources/arxiv.json).
+Follow the [import instructions](../literature/README.md#reproduce-the-indexed-collection) to load the metadata, [reading editions](../sources/reading.json) and article files. Then compare the index with the [arXiv sample](../sources/arxiv.json) and write the report.
+
+```sh
+python3 -m sources.verify --markdown docs/Arxiv.md
+```
+
+See the [claim index](../literature/Claims.md) for the passages that reviewers linked to Lean declarations.

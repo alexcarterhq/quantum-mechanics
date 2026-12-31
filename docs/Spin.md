@@ -1,11 +1,12 @@
 # A single spin in a transverse field
 
-Start with spin up along $z$. After a quarter turn about $x$, a direct $+y$ test
-has probability zero in the convention below. If we first measure $z$ and
-select the negative outcome, the next $+y$ test has probability $1/2$.
-The difference comes from the state change caused by the intermediate measurement.
+Prepare a spin along $+z$ and rotate it a quarter turn about $+x$. With
+the sign convention below, a direct measurement along $y$ never gives
+$+y$. Now repeat the preparation and rotation, but measure $z$ first.
+After a $-z$ result, the next measurement gives $+y$ with probability $1/2$.
+The intermediate measurement changes the state.
 
-The declarations below live in [`QM.Spin`](../QM/Spin.lean).
+[`QM.Spin`](../QM/Spin.lean) contains the proofs.
 
 ## Model and conventions
 
@@ -37,7 +38,9 @@ Theorems `isStarProjection_zMinus` and `isStarProjection_yPlus` prove the
 projection laws. The fixed-vector equivalences `zMinus_fixed_iff` and
 `yPlus_fixed_iff` identify the corresponding eigenspaces.
 
-**Alternative measurements.** On independently prepared copies of $\psi(t)$,
+### Measurements on separate copies
+
+On independently prepared copies of $\psi(t)$,
 `prob_zMinus_psi` and `prob_yPlus_psi` give
 
 $$
@@ -52,7 +55,9 @@ $$
 | $-\pi/2$ | $1/2$ | $1$ | `reverse_quarter_turn` |
 | $\pi$ | $1$ | $1/2$ | `half_turn` |
 
-**Sequential measurements.** The ideal selective Lüders update prepares
+### Measurements on the same spin
+
+The ideal selective Lüders update prepares
 $P\psi/\lVert P\psi\rVert$ on the selected branch. The definition `postSelect`
 requires evidence that this branch has positive weight. Theorems
 `norm_postSelect`, `prob_conditional` and `prob_repeat` prove normalization,
@@ -97,10 +102,9 @@ With the axis along $+x$, `rotation_x_initial` recovers the explicit spinor abov
 
 ## Reference conventions
 
-QuadriviumPress, *Quantum Mechanics — A Spins-First, Experimental Approach*,
-[Chapter 3, Pauli matrices](https://github.com/QuadriviumPress/quantumMechanics/blob/deed3d255b2cc198cb289e6a712e4e06a75a33b5/chapters/ch-03-operators-measurement.md#L83-L100)
-and [projective update](https://github.com/QuadriviumPress/quantumMechanics/blob/deed3d255b2cc198cb289e6a712e4e06a75a33b5/chapters/ch-03-operators-measurement.md#L313-L349),
-uses the same matrix conventions.
+Chapter 3 of *Quantum Mechanics* by Quadrivium Press uses the same conventions
+for [Pauli matrices](https://github.com/QuadriviumPress/quantumMechanics/blob/deed3d255b2cc198cb289e6a712e4e06a75a33b5/chapters/ch-03-operators-measurement.md#L83-L100)
+and [projective update](https://github.com/QuadriviumPress/quantumMechanics/blob/deed3d255b2cc198cb289e6a712e4e06a75a33b5/chapters/ch-03-operators-measurement.md#L313-L349).
 [Section 4.5](https://github.com/QuadriviumPress/quantumMechanics/blob/deed3d255b2cc198cb289e6a712e4e06a75a33b5/chapters/ch-04-time-evolution.md#L539-L565)
 describes a general rotation in the opposite frequency convention.
 [Example 4.5](https://github.com/QuadriviumPress/quantumMechanics/blob/deed3d255b2cc198cb289e6a712e4e06a75a33b5/chapters/ch-04-time-evolution.md#L574-L592)

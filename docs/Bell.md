@@ -1,12 +1,14 @@
 # Two entangled spins and the CHSH test
 
-Alice and Bob each choose one of two settings and record a sign. Each station
-sees a fair coin. Comparing their records reveals a correlation that no
-shared-source local model of the form below can reproduce.
+Alice and Bob each choose one of two settings and record a sign. For the
+state $\Phi^+$, each observer gets either sign with probability $1/2$.
+With the settings below, the correlations give a Clauser-Horne-Shimony-Holt
+score of $2\sqrt{2}$. The local models considered here score at most 2.
 
-The declarations in [`QM.Bell`](../QM/Bell.lean) use the same score for
-classical ensembles, quantum states and a hypothetical no-signalling device.
-With $E_{ij}$ the mean product of the recorded signs, `chsh` computes
+[`QM.Bell`](../QM/Bell.lean) defines the same score for local models,
+quantum states and a hypothetical device that obeys the no-signalling
+condition. Let $E_{ij}$ be the mean product at settings $i$ and $j$.
+The definition `chsh` gives
 
 $$
 S=E_{00}+E_{01}+E_{10}-E_{11}.
@@ -62,7 +64,9 @@ $E(a,b)=-a\cdot b$, so `singlet_chsh` gives $S=-2\sqrt2$ at the same settings.
 
 ## Why the bounds differ
 
-**Local models.** `classicalCorrelation` integrates
+### Local models
+
+`classicalCorrelation` integrates
 $a_i(\lambda)b_j(\lambda)$ over one probability measure shared by the four
 settings. The measurable responses lie in $[-1,1]$ and may be conditional
 means of stochastic outputs. This assumes factorization given the source,
@@ -71,16 +75,20 @@ At each $\lambda$, regrouping the score gives a bound of
 $|b_0+b_1|+|b_0-b_1|\le2$. `classical_pointwise`, `classical_bound_finite`
 and `classical_bound` prove the bound before and after averaging.
 `no_local_model` excludes the experimental table for every such model.
-The theorem concerns ideal probabilities and makes no finite-sample claim.
+The theorem concerns ideal probabilities. A finite sample requires a separate statistical test.
 
-**Quantum models.** `tsirelson_bound` proves $|S|\le2\sqrt2$ for a unit
+### Quantum models
+
+`tsirelson_bound` proves $|S|\le2\sqrt2$ for a unit
 vector and bounded self-adjoint involutions on any complex Hilbert space.
 `vector_bound` uses Cauchy–Schwarz and the parallelogram identity for
 $B_0v\pm B_1v$. It bounds real parts even without commutation.
 For separate tensor factors `local_commute` gives commutation, and
 `quantum_bound` and `chsh_optimal` show the table attains the optimum.
 
-**No-signalling alone.** `prBox` gives probability $1/2$ to each pair of
+### No-signalling alone
+
+`prBox` gives probability $1/2$ to each pair of
 equal signs unless both settings are 1, when the two opposite pairs get
 probability $1/2$ each. `pr_nonneg`, `pr_normalized`, `pr_alice_marginal`
 and `pr_bob_marginal` verify the distribution and fair local marginals.

@@ -1,16 +1,20 @@
 # Open quantum dynamics in finite dimension
 
-Import `QM.Lindblad`. Most statements are in `QM.Lindblad.Model`.
-A model gives a time-independent Hermitian energy matrix \(H\), a
-positive \(\hbar\), and a finite family of jumps \(L_a\). Nonnegative
-rates are absorbed as square roots into the jumps. Thus \(H/\hbar\)
-has units of inverse time and \(L_a\) has units of inverse square root
-of time. The jump family may be empty.
+A finite-dimensional Lindblad equation has a unique solution for all
+real times. The solution preserves the trace. For nonnegative times,
+it also defines a quantum channel.
+
+Import [`QM.Lindblad`](../QM/Lindblad.lean). Most results use the namespace
+`QM.Lindblad.Model`. Choose a time-independent Hermitian energy matrix \(H\),
+a positive \(\hbar\) and a finite family of jump operators \(L_a\).
+The family may be empty. Multiply each jump operator by the square root
+of its nonnegative rate. Then \(H/\hbar\) has units of inverse time and
+\(L_a\) has units of inverse square root of time.
 
 ## The master equation
 
-The map `generator` acts on **all** complex square matrices. In
-`generator_eq` Lean verifies
+The map `generator` acts on every complex square matrix of the given size.
+The theorem `generator_eq` gives
 
 \[
  {\cal L}(X)=-\frac{i}{\hbar}[H,X]

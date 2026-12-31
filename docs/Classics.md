@@ -1,11 +1,11 @@
 # Classical texts and the scope of the proofs
 
-The [structural concordance](../literature/classics.json) covers the numbered
-chapter files from three public, independently typeset transcriptions by
-Gauss963. Each chapter was read as TeX data, checked against the pinned Git
-object and identified by a SHA-256 digest. The analysis retained section
-boundaries, printed-page markers and subject tags. The project contains no
-book text or scans. The readings were not collated against publisher copies.
+The [section index](../literature/classics.json) lists the numbered chapters
+in three public TeX transcriptions by Gauss963. We checked each chapter
+against its Git object and recorded its SHA-256 digest, section boundaries,
+printed page markers and subject tags. We read the TeX as data and did not
+compare the transcriptions with publisher copies. The repository contains
+neither book text nor scans.
 
 | Reading | Chapters | Section markers | Page markers | Transcription revision |
 | --- | ---: | ---: | ---: | --- |
@@ -20,7 +20,7 @@ as the arXiv metadata scan. A mention of scattering inside a chapter on a
 different subject can therefore count as a hit. The table below uses specific
 section references selected separately.
 
-## From the books to the mathematics
+## Textbook sections and theorem assumptions
 
 Numbers for Dirac are printed sections. For Shankar and Landau–Lifshitz,
 *7.3* denotes the third section in chapter 7. The last column states the

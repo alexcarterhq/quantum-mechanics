@@ -6,14 +6,14 @@ title: ""
 
 ## Physical question
 
-Which observable, state or experiment is involved?
+Which observable, state or experiment does this concern?
 
 ## Statement and evidence
 
-Give the Lean name or module, assumptions and expected conclusion. Include a
-limiting case, counterexample or exact source locator when available. Link to
-an authorized edition and keep full texts out of the issue.
+Name the Lean declaration or module. State the assumptions and the conclusion
+you expect. Give a limiting case, counterexample or exact source reference
+if you have one. Link to an authorized edition and leave full texts out of the issue.
 
 ## Suggested change
 
-What would establish that the problem is fixed?
+What result would resolve the issue? How could we check it?

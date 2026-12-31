@@ -1,15 +1,18 @@
 # Reading local arXiv bulk archives
 
-Use this importer with a local, authorized, uncompressed arXiv tar. The
-[arXiv bulk data guide](https://info.arxiv.org/help/bulk_data.html) describes
-the available copies and [S3 access](https://info.arxiv.org/help/bulk_data_s3.html).
-Retrieval from S3 can incur charges. These commands work offline.
+Use an uncompressed arXiv tar archive that you have permission to read.
+The [bulk data guide](https://info.arxiv.org/help/bulk_data.html) lists
+available copies. [S3 downloads](https://info.arxiv.org/help/bulk_data_s3.html)
+may incur charges. The commands below work offline.
 
-Use `bulk` for one tar with a manifest or SHA-256. Use [`shards`](#plan-and-resume-a-directory)
-for a local directory with a manifest. Both write new editions to the
-catalog selected by `--db`. To keep a reference snapshot unchanged, import
-the metadata into a separate writable catalog first. FTS sidecars are
-specific to one catalog state. Rebuild them after importing new text.
+* Use `bulk` for one archive. Supply a manifest or a SHA-256 digest.
+* Use [`shards`](#plan-and-resume-a-directory) for a directory of archives
+  with a manifest.
+
+Both commands add editions to the catalog you select with `--db`.
+To preserve a reference snapshot, import the metadata into a separate
+writable catalog first. Rebuild the full-text search indexes after you
+add new text.
 
 ## Find an archive
 
@@ -24,13 +27,13 @@ python3 -m literature locate 2407.17325v2 --pdf --manifest "$PDF_MANIFEST"
 ```
 
 PDF archives have names like `arXiv_pdf_2407_001.tar`. The locator narrows
-the month by the inventory’s numeric bounds where both endpoints are usable.
+the month by the inventory's numeric bounds where both endpoints are usable.
 For older subject identifiers, absent bounds or incompatible number widths,
 it lists the whole month. A candidate tar can lack the requested version.
 
 ## Import and read a PDF
 
-Set `PDF_TAR` to a local archive and install Poppler’s `pdftotext`.
+Set `PDF_TAR` to a local archive and install Poppler's `pdftotext`.
 The two integrity options are alternatives. Choose either a trusted manifest
 or an independently obtained SHA-256 of the complete tar.
 
@@ -157,14 +160,14 @@ python3 -m literature bulk "$SRC_TAR" --manifest "$SRC_MANIFEST" --paper 2407.17
 ```
 
 The [reader](../literature/bulk.py) hashes the tar incrementally, discards
-processed headers and skips out-of-scope payloads. No member is unpacked
-to disk. Links, special files, unsafe paths and oversized inputs are rejected.
+processed headers and skips out-of-scope payloads. It reads members in memory and rejects
+links, special files, unsafe paths and oversized inputs.
 Each header chain, including PAX or GNU extensions, is capped at 64 KiB.
 The importer checks member extents and requires the two zero blocks ending
 a complete tar, with only zero padding afterwards. Keep files unchanged
 during import. Limits are 100,000 outer members and 100 MiB per PDF. TeX uses a 32 MiB gzip
-limit, a 64 MiB expansion limit and at most 4,096 nested members. No TeX is
-executed.
+limit, a 64 MiB expansion limit and at most 4,096 nested members. The reader treats
+TeX as data.
 
 ## Validation
 

@@ -1,25 +1,26 @@
-# From a reading passage to a Lean declaration
+# Find a source and check its Lean proof
 
-Start with [the annotated claims](Claims.md) to see how assumptions such as a
-positive branch probability, an operator domain or a field sign affect a
-prediction. [Archive coverage](../docs/Arxiv.md) records a separate comparison
-against selected live arXiv records. The [topic inventory](Topics.md) shows
-how many candidate papers have local text for each physics area.
-For a single paper use the [standalone reader](Lookup.md).
-Use [ranked offline search](#ranked-offline-search) to jump to a paper or
-a passage and see any overlapping reviewed claims.
+[Look up one paper](Lookup.md) without building the database. If you already
+have a local copy of the collection, [search the text](#ranked-offline-search)
+for a passage and see which reviewed claims cite it.
 
-The pipeline keeps four things separate. A metadata row means a title and
-bibliographic information were indexed. The reading queue is a broad topical
-filter. A parsed source has actual text, locations and hashes. A claim has a
-reviewed connection to named Lean declarations, whose proofs must be checked by
-the compiler.
+| Record | What it tells you |
+| --- | --- |
+| [Metadata](../docs/Arxiv.md) | The catalog has a title and bibliographic record for the paper. |
+| [Reading candidate](Topics.md) | The paper matches a topic or has a citation or document link. |
+| Parsed edition | The catalog has the text, passage locations and file hashes for a particular version. |
+| [Reviewed claim](Claims.md) | A reviewer linked a passage to named Lean declarations and recorded the assumptions. |
+
+Use [the claim checks](#checking-the-claims) to verify a source reference
+and run Lean. Compare the assumptions with the text yourself. The sign of
+a field, the domain of an operator or a zero probability can change the
+prediction.
 
 ## Try the offline sample
 
-Run from the repository root with Python 3.11 or newer and SQLite. Python uses
-only the standard library. Local PDF extraction additionally needs Poppler’s
-`pdftotext`. The source checkout and inventory maintenance commands use Git.
+Run the commands in the repository root with Python 3.11 or later and
+SQLite. The tools use the Python standard library. Install Poppler's
+`pdftotext` to extract text from PDFs and Git to fetch the sources.
 
 ```sh
 python3 -m unittest discover -s literature/tests -v
@@ -29,13 +30,22 @@ python3 -m literature --db literature/.cache/sample.sqlite search metrology --se
 python3 -m literature --db literature/.cache/sample.sqlite report
 ```
 
-The [sample](sample.jsonl) combines five ArxivDB bibliographic records with
-short synthetic search fixtures in the `abstract` fields. The fixtures are
-for testing only. Three records carry `quant-ph`, one matches a topic in
-a different category and one is outside the queue. The tests use temporary
-databases, mocked OAI pages and synthetic PDF and bulk archive fixtures.
+The [sample](sample.jsonl) has five ArxivDB records. We replaced the
+abstracts with short examples for testing. Three papers have the `quant-ph`
+category. A fourth matches a topic in another category. The fifth falls
+outside the reading queue. The tests use temporary databases, simulated
+metadata responses and synthetic PDFs and archives.
 
 ## Reproduce the indexed collection
+
+Allow at least 6 GiB for the metadata cache and working database.
+Rebuilding the full collection takes about 14 GiB of working space.
+The optional search indexes need additional space.
+
+The default database is `literature/.cache/quantum.sqlite`. To use another
+database, put `--db PATH` before the subcommand. If a download stops, run
+`python3 -m literature mirror` again. The command skips files with completed
+receipts. Use `mirror --offline` to process files you already have.
 
 ```sh
 python3 -m literature mirror
@@ -61,24 +71,38 @@ python3 -m literature inventory
 python3 -m sources.verify
 ```
 
-The pinned replay indexed **3,322,331 distinct article identifiers**,
-including 194,871 with a `quant-ph` category. It matched 150 selected
-[arXiv records](../sources/arxiv.json) retrieved directly from the API via
-Sider Scholar. See the [identifier audit](../docs/Arxiv.md) for limits of
-coverage and the results for the 14 gaps in numerical identifier ranges.
+### What the import checks
 
-Two independent parses produced identical [row digests](../sources/digests.json)
-across **6,978 editions, 8,741 files, 1,940,470 passages and 41,313 citation rows**.
-These include 35 book or lecture sources and multiple versions of some papers. Of 291,147 reading candidates, 6,229 distinct articles had local text
-and 284,918 lacked a local edition. The texts contained 21,542 distinct arXiv
-references, of which 40 remained unresolved as printed. See the
-[citation review](../docs/Citations.md) for separate proposed corrections.
+The catalog contains 3,322,331 distinct arXiv identifiers. Of those,
+194,871 have a `quant-ph` category. The titles and identifiers match all
+150 [arXiv records](../sources/arxiv.json) in a sample we retrieved through
+Sider Scholar. The [identifier audit](../docs/Arxiv.md) explains the limits
+of this comparison and lists 14 gaps in the numeric identifiers.
+
+Two independent imports produced identical [row digests](../sources/digests.json).
+
+| What we counted | Total |
+| --- | ---: |
+| Reading candidates | 291,147 |
+| Candidates with local text | 6,229 |
+| Candidates without local text | 284,918 |
+| Editions, including multiple versions and 35 book or lecture sources | 6,978 |
+| Files | 8,741 |
+| Passages | 1,940,470 |
+| Citation rows | 41,313 |
+| Distinct arXiv identifiers in citations | 21,542 |
+| Identifiers that did not resolve as printed | 40 |
+
+The [citation review](../docs/Citations.md) lists proposed corrections.
+The counts above use the citations as printed.
+
+### Books and papers
 
 The [historical editions](../docs/Historical.md), [lecture guide](../docs/Notes.md)
 and [book guide](../docs/Books.md)
 give chapter keys, line references and Lean comparisons. The book parser
 preserves MathML and source IDs in OpenStax CNXML. The reStructuredText
-reader retains displayed mathematics from Čertík’s reference. For local
+reader retains displayed mathematics from Čertík's reference. For local
 files, use `python3 -m literature parse` with `--format cnxml` or
 `--format rst`. Run `python3 -m literature parse --help` for the required
 edition fields. Neither reader executes embedded directives.
@@ -96,16 +120,12 @@ Published editions have their own pagination. Converted text is useful for
 search and can introduce transcription errors. The [classic concordance](../docs/Classics.md)
 records section structure separately from the text inventories.
 
-Allow at least 6 GiB of free disk space for the metadata cache and working
-database. Budget about 14 GiB for the literature replay including working
-space and more for the optional search indexes. The [manifest](metadata.tsv)
-lists 529 files totaling 4,405,126,924 source bytes. `mirror` downloads missing files from
-two pinned public GitHub repositories. It verifies size and SHA-256, caches JSONL
-locally as gzip and commits a SQLite receipt with each processed file. Run the same
-command after interruption. `mirror --offline` uses the existing cache for any
-outstanding files. Completed receipts are skipped. The default database is
-`literature/.cache/quantum.sqlite`. Place `--db PATH` before a literature command
-to select another database.
+### Metadata sources
+
+The [manifest](metadata.tsv) lists 529 files totaling 4,405,126,924 bytes.
+`mirror` downloads missing files from two GitHub repositories at the revisions
+below. It checks each file's size and SHA-256 digest, stores a compressed
+copy locally and writes a receipt to SQLite.
 
 | Source | Included records | Provenance and limitations |
 | --- | --- | --- |
@@ -118,13 +138,15 @@ point numbers. `geiger_id` restores the month and fixed-width suffix with
 decimal arithmetic and rejects ambiguous rounding. The original category files
 preserve early 1991 and 1992 identifiers.
 
-The combined index has two observation dates. Either upstream can omit records
-or retain stale titles and revisions. These mirrors do not supply reliable
-per-version licenses. `inventory` counts identifier years, including any local
-deletion markers. It checks whole missing numeric months and slots from one
-through each observed monthly maximum. Gaps can reflect administrative choices
-or absent metadata. The check cannot detect an omitted tail or certify
-completeness. Legacy identifiers use separate numbering by archive.
+The two sources cover different dates. Either may omit papers or list
+outdated titles and revisions. Neither gives reliable licenses for
+individual versions.
+
+`inventory` counts identifiers by year, including local deletion markers.
+It checks for missing months and gaps between 1 and the highest number in
+each month. A gap may reflect a numbering decision or missing metadata.
+The scan cannot detect missing numbers after the last observed identifier.
+Legacy identifiers follow separate sequences for each archive.
 The [reference inventory](inventory.json) records 414,113 legacy and
 2,908,218 numeric identifiers, with all 237 months from April 2007 to
 December 2026 represented. It lists 14 unused numerical slots. Compare
@@ -141,12 +163,12 @@ the manifest without overwriting the reviewed version.
 
 ## Selection and search
 
-The queue includes every active `quant-ph` record, including cross-posts,
-and papers whose title or abstract matches a [listed term](catalog.py).
-Explicit arXiv citations and directly linked documents add records from other
-categories. Each article counts once. Broad terms such as “harmonic oscillator”
-also admit classical work. Missing terminology, TeX variants and translations
-can cause false negatives. `--selected` is optional.
+The reading queue includes every active `quant-ph` record, including
+cross-posts. Other papers qualify through [terms in the title or abstract](catalog.py),
+explicit arXiv citations or direct document links. Each paper counts once.
+A search for "harmonic oscillator" also finds classical work. Alternate
+spellings, TeX notation and translations may hide relevant papers.
+Add `--selected` to restrict a search to the queue.
 
 ```sh
 python3 -m literature show 1912.02324
@@ -155,26 +177,25 @@ python3 -m literature search 'Lüders' --scope abstracts --limit 5
 python3 -m literature search 'projective measurement' --scope passages --source russo
 ```
 
-Search uses case-insensitive literal substrings. Abstract searches decompress
-fields as needed and can be slow. `show` returns article provenance, local source
-editions, incoming citation locations and available version information.
-A supplied version suffix resolves to the article’s
-indexed record. The database keeps one current metadata record per unversioned
-identifier. A newer observation takes priority, with the last imported record
-winning ties.
+`search` matches literal substrings without regard to case. Searching
+abstracts can be slow because the command decompresses them on demand.
 
-For a legacy citation such as `math.AG/0206203`, the parser checks whether
-the exact ID exists first. It links to `math/0206203` only if that record is
-active and its category list includes the cited subject, ignoring case.
-The passage retains the original spelling. If texts preceded the metadata,
-run `python3 -m literature normalize-citations` to apply this check to
-existing links. It modifies only citation rows, reports each mapping and can
-be repeated. This resolved 58 aliases in 70 mentions in the pinned replay.
-The pipeline does not guess corrections for missing digits or other typos.
+`show` lists the source, local editions, incoming citations and known versions.
+Even with a version suffix, you get one metadata record per article.
+The latest observation takes precedence. Ties go to the last import.
+
+For a legacy citation such as `math.AG/0206203`, the parser tries the exact
+identifier first. It links to `math/0206203` only if that record is active
+and lists the cited subject, ignoring case. The passage keeps its spelling.
+
+If you imported texts before metadata, run `python3 -m literature normalize-citations`.
+You can repeat this command. It changes only citation rows and reports each
+mapping. It resolved 58 aliases in 70 mentions in the recorded import.
+It leaves missing digits and other typos for review.
 
 ## Ranked offline search
 
-If Python’s SQLite includes [FTS5](https://www.sqlite.org/fts5.html),
+If Python's SQLite includes [FTS5](https://www.sqlite.org/fts5.html),
 build the optional search index after loading the desired sources.
 The first command uses a single low-priority process on Linux.
 
@@ -204,37 +225,34 @@ nice -n 15 python3 -m literature index --all --progress
 python3 -m literature find --all --expr 'title:"rotational inertia"' --limit 3
 ```
 
-Each passage result carries the source key, revision, file path and digest,
-line range, PDF page or HTML fragment, and a short highlighted excerpt.
-The link goes to the pinned source file or a versioned arXiv rendering
-when possible. The exact local locator remains available for sources without
-direct page or fragment links. `overlapping_claims` lists matching
-[ledger IDs](claims.json) from that same edition and passage. Inspect the
-full passage and the formal hypotheses before drawing conclusions.
+Each passage result gives a highlighted excerpt, source key, revision, path
+and digest. The locator identifies the lines, PDF page or HTML fragment.
+Where possible, the link opens the pinned file or versioned arXiv rendering.
+`overlapping_claims` lists [claims](claims.json) that cite the same passage
+in that edition. Check the passage against the formal hypotheses.
 
-These optional indexes sit beside the database. Their default filenames
-are `quantum.sqlite.fts.sqlite` and `quantum.sqlite.fts-all.sqlite`.
-They store token postings and article IDs. Text for the top results comes
-from the read-only catalog. Keep all three files local. A replacement is
-built separately, checked and
-published atomically. Rebuilding can briefly require space for two indexes.
-The focused index checks the database and its write-ahead log for changes,
-including replacement, timestamps and size. The all-article index tracks
-committed edits of the papers table via SQLite triggers. An import that
-only adds source passages can therefore reuse the existing abstract index.
-Read-only access to an older catalog uses the file checks until the next
-writable import installs the triggers. After an import, source change or
-checkpoint, rerun `index` if the cache is stale. `index --force` rebuilds
-an unchanged cache. Use the same `--db` path before both subcommands.
+Keep the catalog and both indexes local. The default indexes,
+`quantum.sqlite.fts.sqlite` and `quantum.sqlite.fts-all.sqlite`, store search
+terms and article identifiers. The catalog supplies the text.
+
+* The reading queue index checks the database and its write-ahead log for
+  replacements and changes in size or timestamp.
+* The full article index tracks commits to the papers table through SQLite
+  triggers. Imports that add only passages can reuse it. Older catalogs use
+  file checks until a writable import installs the triggers.
+
+After an import, source change or checkpoint, run `index` if the cache is
+stale. Use `index --force` to rebuild an unchanged cache. Each rebuild
+checks the replacement before swapping files, so allow room for two copies.
+Use the same `--db` path for `index` and `find`.
 
 ## Topic inventory
 
-`topics` opens the existing database read-only. It streams the current queue
-once and checks the title and abstract of each candidate against the
-[published phrase lists](topics.py). It counts each paper once per matching
-area, including articles found only through citations. The subtopics and
-areas overlap. A paper can also match a phrase in `beyond_checklist`.
-These counts provide search leads. They do not represent reviewed claims.
+`topics` scans the queue once, read-only. It matches [phrases](topics.py)
+against titles and abstracts, including papers found through citations.
+Each paper counts once per matching area. Areas, subtopics and
+`beyond_checklist` can overlap. See [Claims.md](Claims.md) for reviewed
+theorem links.
 
 ```sh
 python3 -m literature topics --month 2017-04 --area composite --query entanglement --limit 5
@@ -243,19 +261,18 @@ python3 -m literature topics --area unmatched --month 2024-05 --limit 10
 python3 -m literature search 'Larmor' --scope passages --source rendered/2406.17522
 ```
 
-`--limit` bounds the example list, leaving the counts over all filtered results.
-It defaults to zero. Examples are ordered by newest identifier month, then
-descending ID. Area phrases tolerate differences in punctuation, case and
+Use `--limit` to choose how many examples to show. The default is zero.
+The counts include all matches. The command sorts examples by identifier
+month, newest first, then by descending identifier. Area phrases tolerate differences in punctuation, case and
 selected German diacritics. `--query` is a case-insensitive literal substring.
 `--without-text` excludes IDs with a linked local edition. The optional
 `--metadata-license` filter requires an exact catalog value. Both mirrors
 lack reliable license metadata. The [access instructions](#authorized-bulk-tex)
 explain how to check an edition before indexing it.
 
-The final example searches the **body** of an article. Its PDF mentions
-Larmor precession on page 5 even though the catalog title and abstract
-lack a matching precession phrase. A topic gap in metadata alone cannot
-establish a gap in the text or in Lean.
+The final command finds Larmor precession on page 5 of a PDF. Neither the
+title nor the abstract mentions it in terms the topic search recognizes.
+Search the passages before you rule out a paper.
 
 Reproduce the reference counts after the pinned metadata, books, manuscripts
 and article renderings have been indexed. Local additions can change these
@@ -297,9 +314,9 @@ complete baseline before relying on incremental updates. Pages are stored by
 SHA-256 under `oai/` beside the database. The continuation token and metadata
 are committed together. An expired token triggers replay of the last committed
 day. The client spaces requests by at least three seconds and honors
-`Retry-After`. A finished name is idempotent. The committed test exercises this
-protocol with recorded-format fixtures. The pinned mirror replay uses no live
-OAI connection. The reader follows arXiv’s published
+`Retry-After`. Reusing a completed harvest name leaves the database unchanged.
+The tests use sample responses in the same format as the service. The pinned mirror replay uses no live
+OAI connection. The reader follows arXiv's published
 [record format](https://github.com/arXiv/oaipmh/blob/956e38f6928108c3a991d6ff442ba961c4f4776b/oaipmh/templates/record_formats.xml)
 and [modification order](https://github.com/arXiv/oaipmh/blob/956e38f6928108c3a991d6ff442ba961c4f4776b/oaipmh/processors/db.py).
 Per-version source flags and sizes are preserved when present.
@@ -310,9 +327,8 @@ The [reading list](../sources/reading.json) identifies public author
 manuscripts, books and lecture notes by commit, content digest and rights
 label. A repository manuscript can differ from its corresponding arXiv
 revision. The [book registry](books.json) separately tracks Dirac, von Neumann,
-Sakurai and Napolitano, Hall and Teschl. A canonical edition remains `missing`
-until a local source with its key is processed. An edition label is a catalog
-assertion. Verify the edition of any supplied copy before indexing.
+Sakurai and Napolitano, Hall and Teschl. The catalog marks an edition as `missing` until you import a local copy
+under its key. Check the edition against the book before you index it.
 
 ```sh
 python3 -m literature parse "$BOOK_PDF" --source hall --kind book \
@@ -346,7 +362,7 @@ The [bulk archive guide](../docs/Bulk.md) covers the parallel PDF path,
 including the `--pdf` mode, printed revision checks and resuming an import.
 
 Use a local uncompressed `arXiv_src_yymm_NNN.tar` and an independently trusted
-outer SHA-256 or a trusted local copy of the publisher’s `arXiv_src_manifest.xml`.
+outer SHA-256 or a trusted local copy of the publisher's `arXiv_src_manifest.xml`.
 The [bulk data documentation](https://info.arxiv.org/help/bulk_data.html)
 describes acquisition. The [S3 distribution](https://info.arxiv.org/help/bulk_data_s3.html)
 can incur requester charges. This command only reads an existing local archive.
@@ -402,9 +418,11 @@ No official bulk full texts are included.
 
 ## Checking the claims
 
-The [reference ledger](Claims.md) connects source passages to named Lean
-definitions and theorems. For example, the hydrogen entries distinguish the existence
-of an N²-dimensional subspace from proving that it exhausts the level.
+The [claim index](Claims.md) links each passage to Lean definitions and
+theorems. For hydrogen, [one proof](../QM/Coulomb/Hydrogen.lean) constructs
+an N²-dimensional subspace at each principal quantum number N.
+[A second proof](../QM/Coulomb/Multiplicity.lean) shows that this subspace
+is the entire eigenspace.
 
 ```sh
 python3 -m literature check --require-mirror --require-links
@@ -421,8 +439,8 @@ Reformatted manuscripts carry a separate edition digest and an article ID.
 Their wording and pagination may differ from versions on arXiv. Run the last
 command after building the Lean modules. It imports every module under `QM/`
 and emits `#check` and `#print axioms` for each distinct declaration.
-Reviewing the meaning of a formal statement against its cited passage remains
-a scientific task.
+Read the cited passage and compare its assumptions and conclusion with the
+Lean statement. The compiler checks the proof only.
 
 The [arXiv terms](https://info.arxiv.org/help/api/tou.html) cover descriptive
 metadata. Full texts have separate, version-specific rights. Only index

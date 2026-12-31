@@ -1,12 +1,13 @@
 # Finite quantum thermodynamics
 
-Import [`QM.Thermal`](../QM/Thermal.lean). The main namespace is
-`QM.Thermal`. A Hamiltonian `H : HermitianMat d ℂ` can be any finite
-Hermitian matrix on a nonempty basis. A trial state `ρ : MState d`
-is a positive semidefinite matrix of trace one. It may have zero
-eigenvalues and need not commute with $H$.
+The Hamiltonian `H : HermitianMat d ℂ` can be any finite Hermitian matrix
+on a nonempty basis. A trial state `ρ : MState d` is a positive semidefinite
+matrix of trace one. It may have zero eigenvalues and need not commute
+with $H$.
 
-Temperatures use $\beta=1/(k_B T)$, so $\beta E$ is dimensionless.
+Import [`QM.Thermal`](../QM/Thermal.lean) and open its namespace.
+
+Write $\beta=1/(k_B T)$, so $\beta E$ is dimensionless.
 `Sᵥₙ` is the dimensionless von Neumann entropy with natural logarithms.
 Physical entropy is $k_B S_\mathrm{vN}$. A finite state space also
 allows $\beta=0$ and negative $\beta$. Identities involving division
@@ -192,7 +193,7 @@ a(v_n)\cdots a(v_1)\right\rangle
 $$
 
 `wick_positive` proves nonnegativity for identical orbital lists.
-The order of the annihilators is essential for the determinant sign.
+The order of the annihilators fixes the sign of the determinant.
 
 ## Checked reading passages
 

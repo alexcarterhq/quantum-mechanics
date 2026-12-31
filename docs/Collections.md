@@ -1,11 +1,10 @@
 # Quantum physics papers from four PDF collections
 
-The [reviewed manifest](../sources/collections.tsv) adds **116 distinct
-arXiv papers** to the [reading corpus](../literature/README.md). Each has
-`quant-ph` among its categories. The archived PDFs occupy 92,236,771 bytes.
-The local replay with Poppler 25.03.0 extracted 2,265 nonempty pages.
-None of the 116 identifiers appears in the earlier author, rendering,
-reformatted TeX or companion PDF inventories.
+The [manifest](../sources/collections.tsv) lists 116 arXiv papers in `quant-ph`.
+Poppler 25.03.0 extracted 2,265 nonempty pages from 92,236,771 bytes of PDFs.
+We checked the identifiers against the earlier author copies, renderings,
+reformatted TeX and companion PDFs in the [catalog](../literature/README.md).
+None of the 116 papers appeared in those collections.
 
 | Pinned table of contents | PDFs | Dated arXiv stamps | Other first-page evidence |
 | --- | ---: | ---: | ---: |
@@ -32,7 +31,7 @@ the title *Holonomic Quantum Computation*. The stamp on [the archived
 PDF][holonomic] identifies [quant-ph/9904011v3](https://arxiv.org/abs/quant-ph/9904011v3).
 A title can also change across revisions. The [Setia and Whitfield
 manuscript][setia] identifies [1712.00446v3](https://arxiv.org/abs/1712.00446v3)
-and says “electronic structure” where the current metadata says “fermions”.
+and says "electronic structure" where the current metadata says "fermions".
 
 The first pages of four PDFs identify the paper but leave the arXiv
 version uncertain. Their version fields remain empty.
@@ -58,7 +57,7 @@ code are distributed here.
 
 Run these commands from the repository root after
 [loading the metadata](../literature/README.md#reproduce-the-indexed-collection).
-Poppler’s `pdftotext` must be available.
+Poppler's `pdftotext` must be available.
 
 ```sh
 python3 -m sources.collections --fetch

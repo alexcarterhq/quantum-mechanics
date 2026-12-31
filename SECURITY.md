@@ -1,32 +1,32 @@
 # Security
 
-Security fixes target the current `main` branch. Treat Lean elaboration, Lake
-builds, Python tools, Git repositories and downloaded documents as potentially
-executable or untrusted inputs.
+Maintainers fix security issues on `main`. Treat unfamiliar repositories and
+downloads as untrusted. Lean elaboration, Lake builds and Python imports
+can all execute code.
 
-## Reporting privately
+## Report a vulnerability privately
 
-If the repository’s Security tab offers **Report a vulnerability**, use it for
-a private report. If that option is unavailable, open an issue asking only for
-a private reporting channel. Keep sensitive details, reproductions, affected
-paths and credentials out of the public issue. For an exposed credential,
-revoke it through the issuing service immediately.
+Choose **Report a vulnerability** in the Security tab. If that option is
+missing, open an issue asking only for a private channel. Never post
+sensitive details, affected paths, reproduction steps or credentials in a
+public issue. Revoke exposed credentials immediately through the issuer.
 
-In the private report identify the revision, affected component, expected and
-observed behavior and a minimal sanitized reproduction. For a scientific error
-with no security impact use the physics issue template instead.
+In private, identify the revision and component. Describe what you expected
+and what happened. Include a minimal example with sensitive data removed.
 
-## Reviewing contributions
+Use the physics issue template for scientific errors with no security impact.
 
-* Prefer an isolated, patched environment with resource limits and no private
-  keys, cloud credentials, mounted personal directories or write access to the
-  repository. Use GitHub-hosted runners for public pull requests.
-* Avoid privileged workflows for code from forks. Keep workflow token access
-  read-only. Check changes to dependencies, actions, cache inputs, parsers,
-  file paths, subprocesses and proof verification before running them.
+## Review contributions
+
+* Use an isolated, patched environment with resource limits. Keep private
+  keys, cloud credentials, personal directories and repository write access
+  out of that environment. Use GitHub-hosted runners for public pull requests.
+* Avoid privileged workflows for code from forks. Give workflow tokens
+  read-only access. Before you run a change, review dependencies, actions,
+  cache inputs, parsers, file paths, subprocesses and proof checks.
 * Parse research files locally under an unprivileged account. Do not compile
-  downloaded TeX, execute notebooks or import untrusted Python modules to
-  extract their text. Verify the expected origin, version and digest. A
-  matching digest checks identity and makes no security guarantee.
-* Check staged files and commit metadata before sharing a branch. Avoid
-  including source text or private paths in logs, issue reports and fixtures.
+  downloaded TeX, run notebooks or import untrusted Python modules to extract
+  text. Check the origin, version and digest. A matching digest confirms file
+  identity. The file may still be unsafe.
+* Check staged files and commit metadata before sharing a branch. Leave
+  source text and private paths out of logs, issue reports and test data.

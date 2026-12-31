@@ -1,10 +1,10 @@
 # Additional quantum manuscripts and transcriptions
 
-The [inventory](../sources/archives.jsonl) contains **104 distinct arXiv papers**
-with a `quant-ph` category. Each paper has one indexed edition, either archived
-TeX, a PDF or a converted English Typst text. The [importer](../sources/archives.py)
-verified 169 files totaling 142,867,369 bytes. No paper ID or file digest
-overlapped the other collections at the time of the replay.
+The [inventory](../sources/archives.jsonl) lists 104 arXiv papers in `quant-ph`.
+Each has one indexed edition, either archived TeX, a PDF or an English Typst
+transcription. The [importer](../sources/archives.py) verified 169 files
+totaling 142,867,369 bytes. At import time, none of the other collections
+had the same paper identifiers or file digests.
 
 | Edition and host | Papers | Files | Passages | Citation occurrences |
 | --- | ---: | ---: | ---: | ---: |
@@ -37,7 +37,7 @@ and experimental fitting procedures remain outside these theorem statements.
 ## Replay
 
 Load the [arXiv metadata](../literature/README.md#reproduce-the-indexed-collection)
-and install Poppler’s `pdftotext`. From the repository root, run
+and install Poppler's `pdftotext`. From the repository root, run
 
 ```sh
 python3 -m sources.archives --fetch
@@ -48,8 +48,8 @@ python3 -m unittest sources.test_archives
 ```
 
 Use `--only 2109.08033 1303.0733` for the two TeX examples above. Omit
-`--fetch` to use only the local cache. Each verified edition is committed
-separately, so rerunning the command resumes a partial import. The default
+`--fetch` to read the local cache. The importer saves one verified edition
+at a time. Run the command again to resume an interrupted import. The default
 cache is `literature/.cache/archives`. Pass `--cache DIRECTORY` or `--db PATH`
 to use other locations. The read-only `--check` verifies the cache, source
 identity and installed edition. For an offline reparse, use `--force`.
@@ -65,7 +65,7 @@ and PDF page numbers count from the start of the file.
 ## Evidence and limitations
 
 * **TeX.** All 12 submissions have an arXiv identifier in their folder name
-  and a matching normalized title near the start of the actual text.
+  and a matching normalized title near the start of the text.
   TeX and bibliography files are indexed without figures or style files.
   Original submission versions remain unknown.
 * **PDF.** Thirty-one have a dated arXiv stamp. Fourteen have a matching
@@ -87,7 +87,7 @@ and PDF page numbers count from the start of the file.
   Authors, equations, figures and reference fields can change in conversion.
   Check any mathematical claim against the original source before citing it.
 
-The upstream inventory’s abbreviated SHA-1 values differ from all 46
+The upstream inventory's abbreviated SHA-1 values differ from all 46
 current Typst files. The repository records [whitespace edits][style]
 and [typesetting changes][typesetting] after the [inventory commit][initial].
 The importer uses the CSV only for identity and location. It checks the

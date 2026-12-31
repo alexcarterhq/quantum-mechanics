@@ -168,14 +168,12 @@ def links() -> str:
         groups.setdefault(claim["id"].split(".")[0], []).append(claim)
     lines = [
         "# Physics claims and their sources", "",
-        "Each entry pairs a reading passage with a mathematical statement and its assumptions. "
-        "Some entries strengthen the source result or work out a specific prediction. "
-        "Postulates specify the physical model. The Lean declarations include definitions "
-        "as well as theorems.", "",
-        "The [machine-readable ledger](claims.json) pins file hashes, line ranges, PDF pages "
-        "and HTML fragments. "
-        "See the [verification instructions](README.md#checking-the-claims) for source "
-        "and compiler checks.", "",
+        "Each entry lists a claim, its assumptions, the source passage and the corresponding "
+        "Lean definitions and theorems. Postulates describe the physical model. "
+        "Some proofs strengthen a result in the source or derive a prediction for a particular case.", "",
+        "Use [claims.json](claims.json) to check the file hash and locate the lines, PDF pages "
+        "or HTML fragments. The [verification guide](README.md#checking-the-claims) explains "
+        "how to check the sources and run Lean.", "",
     ]
     for group, items in groups.items():
         lines += [f"## {group.capitalize()}", ""]

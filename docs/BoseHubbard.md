@@ -1,10 +1,13 @@
 # Bose–Hubbard dynamics without a particle cutoff
 
-Import [`QM.BoseHubbard`](../QM/BoseHubbard.lean). In the namespace
-`QM.BoseHubbard`, $I$ is any finite set of sites. The [bosonic Hilbert
-space](Boson.md) $\ell^2(\mathbb N^I)$ includes all occupation numbers.
-The Hermitian one-body matrix $A$ and the real pair energies $U_i$ are
-in energy units. The evolution uses $\hbar>0$ and the sign $e^{-iHt/\hbar}$.
+Each site in a finite set $I$ can hold any number of bosons. A site with
+$n_i$ particles has $n_i(n_i-1)/2$ unordered pairs. Each pair contributes
+the real energy $U_i$.
+
+Import [`QM.BoseHubbard`](../QM/BoseHubbard.lean) and open its namespace.
+The Hamiltonian acts on the [bosonic Hilbert space](Boson.md)
+$\ell^2(\mathbb N^I)$. The Hermitian matrix $A$ gives the one-body energies
+and hopping amplitudes. We use $\hbar>0$ and the evolution $e^{-iHt/\hbar}$.
 
 $$
 H=\sum_{i,j} A_{ij} a_i^\dagger a_j+
@@ -12,9 +15,8 @@ H=\sum_{i,j} A_{ij} a_i^\dagger a_j+
 $$
 
 For real hopping $-J$ on an undirected graph, one edge contributes
-$-J(a_i^\dagger a_j+a_j^\dagger a_i)$. The diagonal of $A$ allows
-site energies. An occupation $n_i$ contributes exactly
-$n_i(n_i-1)/2$ unordered pairs at site $i$.
+$-J(a_i^\dagger a_j+a_j^\dagger a_i)$. The diagonal of $A$ gives
+the site energies.
 
 ## The operator and its domain
 

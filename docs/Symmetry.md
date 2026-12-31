@@ -1,8 +1,8 @@
 # Quantum symmetries and time reversal
 
-Consider a spin prepared along $+z$ in a field coupled to $\sigma_x$.
-Time reversal sends the spin to $-z$. It also reverses the sign of the
-field coupling. For $H_\omega=\hbar\omega\sigma_x/2$ the resulting prediction is
+Prepare a spin along $+z$ in a field that couples to $\sigma_x$.
+Time reversal flips the spin to $-z$ and changes the sign of the field
+coupling. For $H_\omega=\hbar\omega\sigma_x/2$ the two evolutions satisfy
 
 $$
 \Theta U_\omega(t)x=U_{-\omega}(-t)\Theta x,\qquad
@@ -10,8 +10,8 @@ $$
 $$
 
 [`spin_evolution`](../QM/Symmetry.lean) uses the [spin Hamiltonian](../QM/Spin.lean)
-and the [bounded operator exponential](../QM/Dynamics.lean). The declarations in
-this chapter live in `QM.Symmetry`. Time is real, $\hbar>0$ is arbitrary and
+and the [bounded operator exponential](../QM/Dynamics.lean). Use the names in
+`QM.Symmetry`. Time is real, $\hbar>0$ is arbitrary and
 the complex inner product is linear in its second argument.
 
 ## Measurement statistics

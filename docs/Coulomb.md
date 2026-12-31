@@ -1,17 +1,17 @@
-# Hydrogen on three-dimensional space
+# Hydrogen in three dimensions
 
-For a particle of mass $m>0$ with no spin degree of freedom and an
-attractive point potential $V(x)=-k/|x|$, $k>0$, the self-adjoint Hamiltonian
-on $L^2(\mathbb R^3,\mathbb C)$ has spectrum
+Consider a spinless particle of mass $m>0$ in the attractive potential
+$V(x)=-k/|x|$ with $k>0$. The self-adjoint Hamiltonian on
+$L^2(\mathbb R^3,\mathbb C)$ has spectrum
 
 $$
 \sigma(H)=\left\{-\frac{\mathrm{Ry}}{N^2}:N=1,2,\ldots\right\}
    \ \cup\ [0,\infty),\qquad \mathrm{Ry}=\frac{mk^2}{2\hbar^2}.
 $$
 
-Every negative spectral value is an eigenvalue of complex multiplicity
-$N^2$. The entire half-line $[0,\infty)$ is continuous spectrum, including
-the threshold at zero. Self-adjointness excludes residual spectrum and
+The eigenspace at $-\mathrm{Ry}/N^2$ has complex dimension $N^2$.
+The continuous spectrum covers $[0,\infty)$, including zero.
+Self-adjointness excludes residual spectrum and
 nonreal spectral values. The [spectral type theorem](../QM/Coulomb/SpectralType.lean)
 proves that the continuum is purely absolutely continuous.
 
@@ -111,9 +111,9 @@ $$
 $$
 
 The zeros of the polynomial cancel the inverse-distance bound on the
-vertical edges. Crucially, the right side is independent of $\delta$.
+vertical edges. The right side is independent of $\delta$.
 
-### From dilations to probabilities
+### Probability bounds for dilated states
 
 For real $r$ the spatial dilation $D_r x(q)=x(rq)$ contracts the norm
 when $r\geq1$. The [scaled equation](../QM/Coulomb/AC/Scale.lean) is
@@ -182,7 +182,7 @@ The relative bound controls this norm on the recentered packet. This gives
 [normalized approximate eigenvectors](../QM/Coulomb/Continuum.lean)
 with arbitrarily small $\|(H-E)\psi\|$.
 
-To exclude genuine eigenvectors at these energies, set
+To rule out eigenvectors at these energies, set
 $D_s\psi(x)=\psi(sx)$ for $s>0$. The [dilation identity](../QM/Coulomb/Virial.lean)
 on $D(H)$ reads
 
@@ -438,7 +438,7 @@ for both quantities in this model.
 
 The average uses $t=T u$ with $u$ uniformly distributed on $(0,1]$,
 equivalent to averaging from zero to $T$ for $T>0$. Both signs of $T$
-are covered. [Wiener’s theorem](../QM/Spectral/Wiener.lean) holds here
+are covered. [Wiener's theorem](../QM/Spectral/Wiener.lean) holds here
 for any self-adjoint Hamiltonian. At fixed energies $E,F$, the time
 average of the relative phase tends to zero unless $E=F$. Dominated
 convergence therefore leaves just the mass of the diagonal for the

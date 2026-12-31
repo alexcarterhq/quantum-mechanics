@@ -1,10 +1,10 @@
 # Laboratory papers and curated public PDFs
 
-The [inventory](../sources/labs.tsv) adds **84 distinct arXiv papers**
-across 1,275 nonempty PDF pages. Of these, 79 have a `quant-ph` category.
-Five matched the broader [reading criteria](../literature/README.md).
-The archive contains 224 page-level references to 195 distinct arXiv IDs.
-The total size of the pinned PDFs is 187,144,042 bytes.
+The [inventory](../sources/labs.tsv) lists 84 arXiv papers. Of these, 79 have
+a `quant-ph` category. The other five meet the broader
+[reading criteria](../literature/README.md). The PDFs total 187,144,042 bytes.
+Their 1,275 nonempty pages contain 224 references to 195 distinct arXiv
+identifiers.
 
 | Host | Provenance | Papers | Pages | Dated arXiv stamps | DOIs recorded |
 | --- | --- | ---: | ---: | ---: | ---: |
@@ -32,7 +32,7 @@ The lab collection gives independent examples. In [QuantumDynamics.jl,
 p6, Eq. (10)](https://doi.org/10.1063/5.0151483) (`lab/2303.11781`),
 choose zero Hamiltonian and a single jump operator √(γ/2) Z for γ ≥ 0.
 Since Z² = I, the dissipator reduces to γ(ZρZ − ρ)/2 as in
-`QM.Dephasing.master_equation`. In the [Kwiat group’s Bell experiment,
+`QM.Dephasing.master_equation`. In the [Kwiat group's Bell experiment,
 p3, Eq. (5)](https://doi.org/10.1103/PhysRevX.5.041052) (`lab/1506.01649`),
 the CHSH combination E₁₁ + E₁₂ + E₂₁ − E₂₂ agrees with [`QM.Bell.chsh`](../QM/Bell.lean).
 The passage gives the local bound 2 and the quantum bound 2√2.
@@ -40,7 +40,7 @@ The passage gives the local bound 2 and the quantum bound 2√2.
 ## Replay and lookup
 
 After [loading the metadata](../literature/README.md#reproduce-the-indexed-collection),
-install Poppler’s `pdftotext` if necessary and run from the repository root.
+install Poppler's `pdftotext` if necessary and run from the repository root.
 
 ```sh
 python3 -m sources.labs --fetch
@@ -52,7 +52,7 @@ python3 -m unittest sources.test_labs
 
 The source key is `lab/` plus the unversioned identifier for either provenance.
 For example, `lab/quant-ph/0303038` indexes `quant-ph-0303038.pdf`. The
-original repository path is in the inventory’s `path` column. Page locators
+original repository path is in the inventory's `path` column. Page locators
 are `p1`, `p2` and so on. Use the PDF to check mathematical symbols and column
 order because text extraction can distort both.
 
@@ -74,12 +74,12 @@ unstamped PDFs from the curated bibliography must also match 200 consecutive
 normalized characters of the indexed abstract. When recorded, a DOI was
 checked on the first page.
 
-This distinction matters even for short, uncommon titles. Paul Kwiat’s
+This distinction matters even for short, uncommon titles. Paul Kwiat's
 [Hyper-entangled states](https://doi.org/10.1080/09500349708231877) and
 [quant-ph/9711020](https://arxiv.org/abs/quant-ph/9711020) have identical
 normalized titles and different authors. The importer excludes this pairing.
 
-The inventory’s `provenance` column distinguishes lab sites from curated public
+The inventory's `provenance` column distinguishes lab sites from curated public
 PDFs. Its `rights` column records explicit first-page licenses where available.
 The license notices are [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 for `1506.01649`, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

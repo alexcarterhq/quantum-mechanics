@@ -1,8 +1,11 @@
 # A coherent oscillator in the number basis
 
-Import [`QM.Coherent`](../QM/Coherent.lean). All names below are in the
-namespace `QM.Coherent`. The Hilbert space `Space` is complex
-$\ell^2(\mathbb N)$. The inner product is linear in its second argument.
+A number measurement on a coherent state has a Poisson distribution.
+Two coherent states with different labels still have nonzero overlap.
+
+Import [`QM.Coherent`](../QM/Coherent.lean) and open its namespace.
+The Hilbert space `Space` is complex $\ell^2(\mathbb N)$.
+The inner product is linear in its second argument.
 
 ## State, measurements and overlap
 
@@ -18,8 +21,7 @@ $$
 `norm_state` by the exponential series. `poisson_weight` and
 `poisson_hasSum` give the Born weights and their total mass.
 `number_mean` and `number_variance` prove that the mean and variance
-of occupation both equal $\mu$. These are convergence statements for
-the full series. `state_zero_label` identifies the vacuum at $\alpha=0$.
+of occupation both equal $\mu$. The proofs sum the full series. `state_zero_label` identifies the vacuum at $\alpha=0$.
 
 `overlap` computes the complex inner product, including its phase.
 `overlap_sq` and `nonorthogonal` give

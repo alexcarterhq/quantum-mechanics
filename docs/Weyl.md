@@ -1,10 +1,9 @@
 # The Weyl relation on the line
 
-A position translation and a momentum kick both preserve probability. Their
-order matters when two paths interfere. A loop of these operations changes
-the phase by $pa/\hbar$. If one path takes this loop and the other is a
-reference, the two output probabilities of an ideal balanced interferometer
-are
+Reversing the order of a translation by $a$ and a momentum kick $p$
+changes the phase without changing any single-path probability.
+Apply the closed sequence below to one arm of a balanced interferometer.
+The relative phase $pa/\hbar$ gives the output probabilities
 
 $$
 P_+=\frac{1+\cos(pa/\hbar)}2,\qquad
@@ -96,10 +95,9 @@ W(a,p)^{-1}=W(-a,-p).
 $$
 
 `displacement_jointly_continuous` proves continuity in both parameters
-and the input vector together. The position detector is transported by
-$a$. `born_displacement` gives the
-pushforward measure. `displacement_position_projection` additionally
-identifies the accepted part of the wavefunction before renormalization.
+and the input vector together. The displacement shifts the position detector
+by $a$. The theorem `born_displacement` gives the pushforward measure.
+The theorem `displacement_position_projection` identifies the accepted part of the wavefunction before renormalization.
 
 In frequency space, a kick shifts cyclic frequency by
 $\delta=p/(2\pi\hbar)$. With $\mathsf p(k)=2\pi\hbar k$, the corresponding

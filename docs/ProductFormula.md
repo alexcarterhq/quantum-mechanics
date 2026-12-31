@@ -1,9 +1,9 @@
 # Approximating dynamics and repeated measurements
 
-For a spin with $H=X+Z$ in units where $\hbar=1$, how close can a sequence of
-pulses along the separate axes come to the desired evolution at $t=1$?
-[The spin calculation](../QM/ProductFormula/Spin.lean) proves that ten
-steps give the following guarantees.
+Suppose you want to evolve a spin under $H=X+Z$ for $t=1$ with
+$\hbar=1$, but you can pulse only one axis at a time. Splitting each
+$X$ pulse around the $Z$ pulse reduces the error bound by a factor of 20.
+[The proof for ten steps](../QM/ProductFormula/Spin.lean) gives these bounds.
 
 | Pulse order within a step | Operator norm error bound | Probability error bound |
 |---|---:|---:|
@@ -11,8 +11,7 @@ steps give the following guarantees.
 | $X/2$ then $Z$ then $X/2$ | $1/200$ | $1/100$ |
 
 Here $X/2$ means half the duration of an $X$ pulse. The bounds hold for
-every input state and every final detector. They are upper limits on the
-error. The actual value can be smaller.
+every input state and every final detector. The errors may be smaller.
 
 ## General bounds
 

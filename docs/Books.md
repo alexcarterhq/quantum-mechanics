@@ -1,6 +1,10 @@
 # Two open physics textbooks
 
-The [reading registry](../sources/reading.json) selects 51 source files and 6,333 passages from two books. Both selections preserve equations and the original locations of the surrounding prose. The tables below compare specific textbook statements with Lean declarations. Follow the declaration link for the precise hypotheses. Reading a passage does not certify the argument in that passage.
+The [reading list](../sources/reading.json) covers 51 files and 6,333 passages
+in two textbooks. The index preserves equations and the location of the
+surrounding text. The tables below link each passage to a Lean declaration.
+Compare the hypotheses in Lean with the assumptions in the book. Lean checks
+the formal proof only.
 
 ## Find an equation
 
