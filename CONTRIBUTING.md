@@ -48,6 +48,15 @@ Replace `QM.Measurement` with your module for a quick iteration. Run
   contributions use [Apache-2.0](LICENSE). Preserve credits and modification
   notes for adapted material. See [NOTICE](NOTICE).
 
+## Before pushing
+
+Run `git diff --cached --check` and `python3 scripts/check_public.py` after
+staging. The latter scans the complete Git index, including blobs whose
+working copies changed after staging. It flags common token patterns,
+unsupported file types, symlinks, oversized files and local data directories.
+Review every commit in the branch as well. The script can miss credentials
+and does not inspect history, untracked files or the legal status of text.
+
 ## Maintainer review
 
 Read the diff including manifests, imports, build configuration, verification

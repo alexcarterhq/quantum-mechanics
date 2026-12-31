@@ -30,6 +30,8 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - name: Review indexed files for local data and credentials
+        run: python3 scripts/check_public.py
       - name: Install Poppler and the pinned Elan release
         working-directory: ${{ runner.temp }}
         shell: bash
