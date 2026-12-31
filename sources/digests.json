@@ -1,0 +1,18 @@
+{
+  "documents": {
+    "rows": 6978,
+    "sha256": "a40c63f86d8aa22d03e3d3c5f1cb86d444ca34bc4da329c1af26354942dba9c6"
+  },
+  "files": {
+    "rows": 8741,
+    "sha256": "fb085477b20b5b1e8e05853e67ac2748907e5355ca7ce9c1e6fc9f01f9d6c7e1"
+  },
+  "passages": {
+    "rows": 1940470,
+    "sha256": "98da87e1ae1d146bc5e66b07c7d7e8a62def4f1aef62afcf076c9e312de0501a"
+  },
+  "citations": {
+    "rows": 41313,
+    "sha256": "e5bb5a16a56e4d26f6ee7abd63d5576af4a532c1c3cb89477bb2067e26f40d53"
+  }
+}

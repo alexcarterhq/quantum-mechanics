@@ -1,0 +1,63 @@
+[
+  {
+    "source": "dirac",
+    "authors": "P. A. M. Dirac",
+    "title": "The Principles of Quantum Mechanics",
+    "edition": "4th edition, Clarendon Press, 1958",
+    "topics": [
+      "state vectors and superposition",
+      "observables",
+      "transformation theory",
+      "equations of motion"
+    ]
+  },
+  {
+    "source": "von-neumann",
+    "authors": "John von Neumann",
+    "title": "Mathematical Foundations of Quantum Mechanics",
+    "edition": "English translation by Robert T. Beyer, Princeton University Press, 1955",
+    "topics": [
+      "Hilbert spaces",
+      "statistical operators",
+      "spectral measurements"
+    ]
+  },
+  {
+    "source": "sakurai",
+    "authors": "J. J. Sakurai and Jim Napolitano",
+    "title": "Modern Quantum Mechanics",
+    "edition": "3rd edition, Cambridge University Press, 2020",
+    "topics": [
+      "sequential measurements",
+      "spin dynamics",
+      "angular momentum",
+      "hydrogen"
+    ]
+  },
+  {
+    "source": "hall",
+    "authors": "Brian C. Hall",
+    "title": "Quantum Theory for Mathematicians",
+    "edition": "Graduate Texts in Mathematics 267, Springer, 2013",
+    "url": "https://doi.org/10.1007/978-1-4614-7116-5",
+    "topics": [
+      "self-adjoint operators",
+      "spectral theory",
+      "position and momentum",
+      "uncertainty"
+    ]
+  },
+  {
+    "source": "teschl",
+    "authors": "Gerald Teschl",
+    "title": "Mathematical Methods in Quantum Mechanics: With Applications to Schrödinger Operators",
+    "edition": "2nd edition, Graduate Studies in Mathematics 157, American Mathematical Society, 2014",
+    "url": "https://www.mat.univie.ac.at/~gerald/ftp/book-schroe/",
+    "topics": [
+      "spectral theorem",
+      "Schrödinger operators",
+      "unitary evolution",
+      "scattering"
+    ]
+  }
+]

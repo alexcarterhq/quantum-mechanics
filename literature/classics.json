@@ -1,0 +1,5024 @@
+[
+  {
+    "key": "dirac4",
+    "title": "P. A. M. Dirac, The Principles of Quantum Mechanics, revised 4th ed.",
+    "transcription": "Gauss963",
+    "revision": "180b706406f4400255e2f7c0df1372a0a15ca45c",
+    "chapters": [
+      {
+        "chapter": 1,
+        "sha256": "4df07c7777f9717fd3f1f08b980dcdf921540e2e24eff411f076d67bd523fcdf",
+        "page_markers": [
+          1,
+          22
+        ],
+        "topics": [
+          "position and momentum",
+          "pure and mixed states",
+          "scattering",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              108
+            ],
+            "topics": [
+              "scattering"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              109,
+              196
+            ],
+            "topics": []
+          },
+          {
+            "number": 3,
+            "lines": [
+              197,
+              283
+            ],
+            "topics": [
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              284,
+              415
+            ],
+            "topics": []
+          },
+          {
+            "number": 5,
+            "lines": [
+              416,
+              548
+            ],
+            "topics": [
+              "position and momentum",
+              "pure and mixed states",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              549,
+              686
+            ],
+            "topics": [
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 2,
+        "sha256": "c7eea9dbefe6789842aeafafba72b25250e8b20c2bc1f8b2f356d5d848034097",
+        "page_markers": [
+          23,
+          52
+        ],
+        "topics": [
+          "angular momentum",
+          "operators and spectra",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 7,
+            "lines": [
+              4,
+              172
+            ],
+            "topics": [
+              "angular momentum"
+            ]
+          },
+          {
+            "number": 8,
+            "lines": [
+              173,
+              336
+            ],
+            "topics": [
+              "operators and spectra"
+            ]
+          },
+          {
+            "number": 9,
+            "lines": [
+              337,
+              610
+            ],
+            "topics": []
+          },
+          {
+            "number": 10,
+            "lines": [
+              611,
+              909
+            ],
+            "topics": []
+          },
+          {
+            "number": 11,
+            "lines": [
+              910,
+              1138
+            ],
+            "topics": [
+              "symmetries"
+            ]
+          },
+          {
+            "number": 12,
+            "lines": [
+              1139,
+              1301
+            ],
+            "topics": []
+          },
+          {
+            "number": 13,
+            "lines": [
+              1302,
+              1482
+            ],
+            "topics": []
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "sha256": "7a9279dbd33462de1d25ec93ba354d2a099d9ac2dda34cd60347318591cb09cb",
+        "page_markers": [
+          53,
+          83
+        ],
+        "topics": [
+          "position and momentum"
+        ],
+        "sections": [
+          {
+            "number": 14,
+            "lines": [
+              4,
+              92
+            ],
+            "topics": []
+          },
+          {
+            "number": 15,
+            "lines": [
+              93,
+              202
+            ],
+            "topics": []
+          },
+          {
+            "number": 16,
+            "lines": [
+              203,
+              396
+            ],
+            "topics": []
+          },
+          {
+            "number": 17,
+            "lines": [
+              397,
+              531
+            ],
+            "topics": []
+          },
+          {
+            "number": 18,
+            "lines": [
+              532,
+              614
+            ],
+            "topics": []
+          },
+          {
+            "number": 19,
+            "lines": [
+              615,
+              693
+            ],
+            "topics": []
+          },
+          {
+            "number": 20,
+            "lines": [
+              694,
+              810
+            ],
+            "topics": [
+              "position and momentum"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 4,
+        "sha256": "071c14f20823b4496b0a0b6abbc8053441a3b00021784b318723c02ad64363ec",
+        "page_markers": [
+          84,
+          107
+        ],
+        "topics": [
+          "Fourier",
+          "commutation and uncertainty",
+          "evolution",
+          "position and momentum",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 21,
+            "lines": [
+              4,
+              255
+            ],
+            "topics": [
+              "commutation and uncertainty"
+            ]
+          },
+          {
+            "number": 22,
+            "lines": [
+              256,
+              593
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "evolution",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 23,
+            "lines": [
+              594,
+              750
+            ],
+            "topics": [
+              "Fourier",
+              "commutation and uncertainty",
+              "evolution",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 24,
+            "lines": [
+              751,
+              840
+            ],
+            "topics": [
+              "Fourier",
+              "evolution",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 25,
+            "lines": [
+              841,
+              1067
+            ],
+            "topics": []
+          },
+          {
+            "number": 26,
+            "lines": [
+              1068,
+              1318
+            ],
+            "topics": [
+              "evolution"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 5,
+        "sha256": "ef4d4bf764bb072ecc5704eb2b2a1fa1eff05a0010937282dd4b0ac35288d6e7",
+        "page_markers": [
+          108,
+          135
+        ],
+        "topics": [
+          "angular momentum",
+          "commutation and uncertainty",
+          "evolution",
+          "free particle",
+          "position and momentum"
+        ],
+        "sections": [
+          {
+            "number": 27,
+            "lines": [
+              4,
+              80
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 28,
+            "lines": [
+              81,
+              174
+            ],
+            "topics": [
+              "angular momentum",
+              "commutation and uncertainty",
+              "evolution"
+            ]
+          },
+          {
+            "number": 29,
+            "lines": [
+              175,
+              229
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 30,
+            "lines": [
+              230,
+              325
+            ],
+            "topics": [
+              "evolution",
+              "free particle",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 31,
+            "lines": [
+              326,
+              446
+            ],
+            "topics": [
+              "evolution",
+              "free particle",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 32,
+            "lines": [
+              447,
+              596
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 33,
+            "lines": [
+              597,
+              700
+            ],
+            "topics": [
+              "evolution"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 6,
+        "sha256": "de44fc4dcab2383580b46286a1b8e66f3066ffb48d3d8ff859f8d22d5f6d5523",
+        "page_markers": [
+          136,
+          166
+        ],
+        "topics": [
+          "angular momentum",
+          "commutation and uncertainty",
+          "evolution",
+          "free particle",
+          "hydrogen",
+          "oscillator",
+          "position and momentum",
+          "pure and mixed states",
+          "symmetries",
+          "two levels"
+        ],
+        "sections": [
+          {
+            "number": 34,
+            "lines": [
+              4,
+              183
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "evolution",
+              "oscillator",
+              "position and momentum",
+              "pure and mixed states"
+            ]
+          },
+          {
+            "number": 35,
+            "lines": [
+              184,
+              323
+            ],
+            "topics": [
+              "angular momentum",
+              "commutation and uncertainty",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 36,
+            "lines": [
+              324,
+              488
+            ],
+            "topics": [
+              "angular momentum",
+              "commutation and uncertainty",
+              "evolution",
+              "oscillator",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 37,
+            "lines": [
+              489,
+              612
+            ],
+            "topics": [
+              "angular momentum",
+              "symmetries",
+              "two levels"
+            ]
+          },
+          {
+            "number": 38,
+            "lines": [
+              613,
+              767
+            ],
+            "topics": [
+              "angular momentum",
+              "commutation and uncertainty",
+              "evolution",
+              "free particle",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 39,
+            "lines": [
+              768,
+              837
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "hydrogen",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 40,
+            "lines": [
+              838,
+              1038
+            ],
+            "topics": [
+              "angular momentum",
+              "oscillator"
+            ]
+          },
+          {
+            "number": 41,
+            "lines": [
+              1039,
+              1060
+            ],
+            "topics": [
+              "angular momentum",
+              "hydrogen"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 7,
+        "sha256": "393dcb56c37660aed8a7a0e6432489809b670d1ca0bdf48f177bd25b45eafca7",
+        "page_markers": [
+          167,
+          184
+        ],
+        "topics": [
+          "angular momentum",
+          "evolution",
+          "hydrogen",
+          "perturbation",
+          "scattering"
+        ],
+        "sections": [
+          {
+            "number": 42,
+            "lines": [
+              4,
+              14
+            ],
+            "topics": [
+              "perturbation",
+              "scattering"
+            ]
+          },
+          {
+            "number": 43,
+            "lines": [
+              15,
+              136
+            ],
+            "topics": []
+          },
+          {
+            "number": 44,
+            "lines": [
+              137,
+              271
+            ],
+            "topics": [
+              "evolution"
+            ]
+          },
+          {
+            "number": 45,
+            "lines": [
+              272,
+              336
+            ],
+            "topics": []
+          },
+          {
+            "number": 46,
+            "lines": [
+              337,
+              402
+            ],
+            "topics": []
+          },
+          {
+            "number": 47,
+            "lines": [
+              403,
+              481
+            ],
+            "topics": [
+              "angular momentum",
+              "hydrogen",
+              "perturbation"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 8,
+        "sha256": "e37d3b3496a87f6673989c8f600806cc585046f26f6f2a41321e3b309672f788",
+        "page_markers": [
+          185,
+          206
+        ],
+        "topics": [
+          "evolution",
+          "free particle",
+          "position and momentum",
+          "scattering"
+        ],
+        "sections": [
+          {
+            "number": 48,
+            "lines": [
+              4,
+              24
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum",
+              "scattering"
+            ]
+          },
+          {
+            "number": 49,
+            "lines": [
+              25,
+              176
+            ],
+            "topics": [
+              "free particle",
+              "scattering"
+            ]
+          },
+          {
+            "number": 50,
+            "lines": [
+              177,
+              381
+            ],
+            "topics": [
+              "scattering"
+            ]
+          },
+          {
+            "number": 51,
+            "lines": [
+              382,
+              443
+            ],
+            "topics": [
+              "position and momentum",
+              "scattering"
+            ]
+          },
+          {
+            "number": 52,
+            "lines": [
+              444,
+              533
+            ],
+            "topics": [
+              "scattering"
+            ]
+          },
+          {
+            "number": 53,
+            "lines": [
+              534,
+              591
+            ],
+            "topics": [
+              "scattering"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 9,
+        "sha256": "bf06bccedfb8718d83d77265795c701506d4ceaf5bfea7ce4ca48cf227ebf8da",
+        "page_markers": [
+          207,
+          224
+        ],
+        "topics": [
+          "angular momentum",
+          "commutation and uncertainty",
+          "evolution",
+          "identical particles",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 54,
+            "lines": [
+              4,
+              77
+            ],
+            "topics": [
+              "evolution",
+              "identical particles",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 55,
+            "lines": [
+              78,
+              133
+            ],
+            "topics": [
+              "symmetries"
+            ]
+          },
+          {
+            "number": 56,
+            "lines": [
+              134,
+              190
+            ],
+            "topics": [
+              "evolution",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 57,
+            "lines": [
+              191,
+              260
+            ],
+            "topics": []
+          },
+          {
+            "number": 58,
+            "lines": [
+              261,
+              386
+            ],
+            "topics": [
+              "angular momentum",
+              "commutation and uncertainty",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 10,
+        "sha256": "3768985c58539a376e6408cfc68c2450690de886d470b975dadc5ff3abcf2d90",
+        "page_markers": [
+          225,
+          252
+        ],
+        "topics": [
+          "commutation and uncertainty",
+          "evolution",
+          "identical particles",
+          "oscillator",
+          "pure and mixed states",
+          "scattering",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 59,
+            "lines": [
+              4,
+              143
+            ],
+            "topics": [
+              "identical particles",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 60,
+            "lines": [
+              144,
+              438
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "identical particles",
+              "oscillator",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 61,
+            "lines": [
+              439,
+              598
+            ],
+            "topics": [
+              "identical particles",
+              "oscillator",
+              "pure and mixed states"
+            ]
+          },
+          {
+            "number": 62,
+            "lines": [
+              599,
+              794
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "identical particles"
+            ]
+          },
+          {
+            "number": 63,
+            "lines": [
+              795,
+              1052
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "evolution",
+              "oscillator",
+              "scattering"
+            ]
+          },
+          {
+            "number": 64,
+            "lines": [
+              1053,
+              1251
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "scattering"
+            ]
+          },
+          {
+            "number": 65,
+            "lines": [
+              1252,
+              1479
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "identical particles",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 11,
+        "sha256": "dc90035e95a3169523b1280b4e414f600e70d51c23a60d0b3fb577392e85b500",
+        "page_markers": [
+          253,
+          275
+        ],
+        "topics": [
+          "angular momentum",
+          "commutation and uncertainty",
+          "evolution",
+          "free particle",
+          "hydrogen",
+          "identical particles",
+          "position and momentum",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 66,
+            "lines": [
+              4,
+              54
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 67,
+            "lines": [
+              55,
+              146
+            ],
+            "topics": [
+              "free particle",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 68,
+            "lines": [
+              147,
+              271
+            ],
+            "topics": [
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 69,
+            "lines": [
+              272,
+              347
+            ],
+            "topics": [
+              "evolution"
+            ]
+          },
+          {
+            "number": 70,
+            "lines": [
+              348,
+              465
+            ],
+            "topics": [
+              "angular momentum",
+              "commutation and uncertainty",
+              "evolution",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 71,
+            "lines": [
+              466,
+              563
+            ],
+            "topics": [
+              "angular momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 72,
+            "lines": [
+              564,
+              736
+            ],
+            "topics": [
+              "hydrogen"
+            ]
+          },
+          {
+            "number": 73,
+            "lines": [
+              737,
+              774
+            ],
+            "topics": [
+              "identical particles",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 12,
+        "sha256": "cfa17ed1fde1a5980f81656c1880db401f1969910f00ec82fdc38eba47739bef",
+        "page_markers": [
+          276,
+          312
+        ],
+        "topics": [
+          "Fourier",
+          "commutation and uncertainty",
+          "evolution",
+          "hydrogen",
+          "identical particles",
+          "oscillator",
+          "position and momentum",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 74,
+            "lines": [
+              5,
+              151
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "evolution",
+              "oscillator"
+            ]
+          },
+          {
+            "number": 75,
+            "lines": [
+              152,
+              249
+            ],
+            "topics": [
+              "Fourier",
+              "evolution"
+            ]
+          },
+          {
+            "number": 76,
+            "lines": [
+              250,
+              454
+            ],
+            "topics": [
+              "Fourier",
+              "evolution"
+            ]
+          },
+          {
+            "number": 77,
+            "lines": [
+              455,
+              606
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 78,
+            "lines": [
+              607,
+              844
+            ],
+            "topics": [
+              "identical particles",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 79,
+            "lines": [
+              845,
+              990
+            ],
+            "topics": [
+              "evolution"
+            ]
+          },
+          {
+            "number": 80,
+            "lines": [
+              991,
+              1153
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 81,
+            "lines": [
+              1154,
+              1240
+            ],
+            "topics": [
+              "evolution",
+              "identical particles"
+            ]
+          },
+          {
+            "number": 82,
+            "lines": [
+              1241,
+              1267
+            ],
+            "topics": [
+              "evolution",
+              "hydrogen"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "shankar2",
+    "title": "R. Shankar, Principles of Quantum Mechanics, 2nd ed.",
+    "transcription": "Gauss963",
+    "revision": "b99a2ef67257057f4d185c74ea524d18caaebe92",
+    "chapters": [
+      {
+        "chapter": 1,
+        "sha256": "dadae3e4a6b906357abcbd7df774e9bc94d9ae7929a6b419741ed6e133c7fdde",
+        "page_markers": [
+          1,
+          73
+        ],
+        "topics": [
+          "Fourier",
+          "angular momentum",
+          "evolution",
+          "pure and mixed states",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              7,
+              185
+            ],
+            "topics": []
+          },
+          {
+            "number": 2,
+            "lines": [
+              186,
+              285
+            ],
+            "topics": [
+              "symmetries"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              286,
+              445
+            ],
+            "topics": []
+          },
+          {
+            "number": 4,
+            "lines": [
+              446,
+              466
+            ],
+            "topics": []
+          },
+          {
+            "number": 5,
+            "lines": [
+              467,
+              536
+            ],
+            "topics": []
+          },
+          {
+            "number": 6,
+            "lines": [
+              537,
+              763
+            ],
+            "topics": []
+          },
+          {
+            "number": 7,
+            "lines": [
+              764,
+              789
+            ],
+            "topics": []
+          },
+          {
+            "number": 8,
+            "lines": [
+              790,
+              1405
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "pure and mixed states",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 9,
+            "lines": [
+              1406,
+              1471
+            ],
+            "topics": []
+          },
+          {
+            "number": 10,
+            "lines": [
+              1472,
+              1826
+            ],
+            "topics": [
+              "Fourier",
+              "evolution"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 2,
+        "sha256": "e7864103f16bf34a04b5e6ba797dae7a94840286add9bc975f58c65272b0ede2",
+        "page_markers": [
+          75,
+          106
+        ],
+        "topics": [
+          "angular momentum",
+          "evolution",
+          "oscillator",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              9,
+              176
+            ],
+            "topics": [
+              "angular momentum",
+              "oscillator",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              177,
+              207
+            ],
+            "topics": []
+          },
+          {
+            "number": 3,
+            "lines": [
+              208,
+              240
+            ],
+            "topics": []
+          },
+          {
+            "number": 4,
+            "lines": [
+              241,
+              246
+            ],
+            "topics": []
+          },
+          {
+            "number": 5,
+            "lines": [
+              247,
+              351
+            ],
+            "topics": [
+              "oscillator"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              352,
+              369
+            ],
+            "topics": []
+          },
+          {
+            "number": 7,
+            "lines": [
+              370,
+              541
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution"
+            ]
+          },
+          {
+            "number": 8,
+            "lines": [
+              542,
+              695
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "oscillator",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "sha256": "8b706956b43293abfc9a2245b32a6e66fb4d24817ca7ef1acaad0f1ea465261b",
+        "page_markers": [
+          107,
+          113
+        ],
+        "topics": [
+          "angular momentum",
+          "position and momentum"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              7,
+              29
+            ],
+            "topics": [
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              30,
+              61
+            ],
+            "topics": []
+          },
+          {
+            "number": 3,
+            "lines": [
+              62,
+              96
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              97,
+              104
+            ],
+            "topics": []
+          },
+          {
+            "number": 5,
+            "lines": [
+              105,
+              112
+            ],
+            "topics": [
+              "position and momentum"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 4,
+        "sha256": "68f67f33295b1f3b16dfb78b65d935c0206942667715c4666e48340c2543c0ce",
+        "page_markers": [
+          115,
+          150
+        ],
+        "topics": [
+          "Fourier",
+          "angular momentum",
+          "commutation and uncertainty",
+          "evolution",
+          "hydrogen",
+          "oscillator",
+          "position and momentum",
+          "pure and mixed states",
+          "scattering",
+          "statistics",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              7,
+              41
+            ],
+            "topics": [
+              "evolution",
+              "pure and mixed states",
+              "statistics"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              42,
+              616
+            ],
+            "topics": [
+              "Fourier",
+              "angular momentum",
+              "commutation and uncertainty",
+              "evolution",
+              "position and momentum",
+              "pure and mixed states",
+              "scattering",
+              "statistics",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              617,
+              780
+            ],
+            "topics": [
+              "evolution",
+              "hydrogen",
+              "oscillator",
+              "position and momentum",
+              "pure and mixed states",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 5,
+        "sha256": "2d6a046c4ab2ddc540b2ee3dc9c128a8ff6de6338abf8a5e919d3bb077e690eb",
+        "page_markers": [
+          151,
+          178
+        ],
+        "topics": [
+          "Fourier",
+          "barrier",
+          "commutation and uncertainty",
+          "evolution",
+          "free particle",
+          "oscillator",
+          "position and momentum",
+          "scattering",
+          "square well",
+          "statistics",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              7,
+              150
+            ],
+            "topics": [
+              "evolution",
+              "free particle",
+              "position and momentum",
+              "statistics"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              151,
+              300
+            ],
+            "topics": [
+              "barrier",
+              "commutation and uncertainty",
+              "evolution",
+              "free particle",
+              "position and momentum",
+              "square well",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              301,
+              366
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              367,
+              544
+            ],
+            "topics": [
+              "Fourier",
+              "evolution",
+              "free particle",
+              "position and momentum",
+              "scattering"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              545,
+              551
+            ],
+            "topics": [
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              552,
+              607
+            ],
+            "topics": [
+              "free particle",
+              "oscillator",
+              "position and momentum"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 6,
+        "sha256": "cb92c13e91b9ee2a48d2ccaf84602959c1c713dbd36d5631752921b8ed734dea",
+        "page_markers": [
+          179,
+          184
+        ],
+        "topics": [
+          "evolution",
+          "position and momentum",
+          "statistics"
+        ],
+        "sections": []
+      },
+      {
+        "chapter": 7,
+        "sha256": "2c69efac70d26b90a53c29a63d981b3680a74d5b208671cc5c9e4f85361b6734",
+        "page_markers": [
+          185,
+          221
+        ],
+        "topics": [
+          "Fourier",
+          "angular momentum",
+          "commutation and uncertainty",
+          "evolution",
+          "oscillator",
+          "position and momentum",
+          "pure and mixed states",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              5,
+              56
+            ],
+            "topics": [
+              "oscillator",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              57,
+              79
+            ],
+            "topics": []
+          },
+          {
+            "number": 3,
+            "lines": [
+              80,
+              381
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "evolution",
+              "oscillator",
+              "position and momentum",
+              "pure and mixed states",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              382,
+              733
+            ],
+            "topics": [
+              "Fourier",
+              "angular momentum",
+              "commutation and uncertainty",
+              "oscillator",
+              "position and momentum",
+              "pure and mixed states",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              734,
+              844
+            ],
+            "topics": [
+              "oscillator"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 8,
+        "sha256": "2d991b026bc05b036b8b0eb0097fa4f3371c9c858a8b01bc86dd1c3993e5fa20",
+        "page_markers": [
+          223,
+          235
+        ],
+        "topics": [
+          "evolution",
+          "free particle",
+          "oscillator",
+          "pure and mixed states"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              6,
+              26
+            ],
+            "topics": []
+          },
+          {
+            "number": 2,
+            "lines": [
+              27,
+              55
+            ],
+            "topics": [
+              "free particle"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              56,
+              77
+            ],
+            "topics": [
+              "free particle"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              78,
+              134
+            ],
+            "topics": [
+              "free particle"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              135,
+              186
+            ],
+            "topics": [
+              "evolution",
+              "pure and mixed states"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              187,
+              268
+            ],
+            "topics": [
+              "evolution",
+              "free particle",
+              "oscillator"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 9,
+        "sha256": "b32c495cb83252e0b638d9c1ee01d6f30dda7b0066375bed73a76e31c97e3b5b",
+        "page_markers": [
+          237,
+          246
+        ],
+        "topics": [
+          "commutation and uncertainty",
+          "hydrogen",
+          "oscillator",
+          "position and momentum",
+          "statistics",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              5,
+              14
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "statistics"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              15,
+              74
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "statistics"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              75,
+              110
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "oscillator",
+              "position and momentum",
+              "statistics"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              111,
+              203
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "hydrogen",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              204,
+              221
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "hydrogen",
+              "position and momentum"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 10,
+        "sha256": "a56b144b62943401f116d556cadf1c18acc9b62d16cac9468f0fdf1d7e224ab6",
+        "page_markers": [
+          247,
+          278
+        ],
+        "topics": [
+          "Fourier",
+          "angular momentum",
+          "commutation and uncertainty",
+          "evolution",
+          "free particle",
+          "hydrogen",
+          "identical particles",
+          "oscillator",
+          "position and momentum",
+          "pure and mixed states",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              5,
+              276
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "evolution",
+              "free particle",
+              "oscillator",
+              "position and momentum",
+              "pure and mixed states"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              277,
+              311
+            ],
+            "topics": [
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              312,
+              698
+            ],
+            "topics": [
+              "Fourier",
+              "angular momentum",
+              "evolution",
+              "hydrogen",
+              "identical particles",
+              "position and momentum",
+              "pure and mixed states",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 11,
+        "sha256": "73018ee7de4ae8f8a18d03064e4fb182aca7b1b81dc4fc5164d7028a3e77cea6",
+        "page_markers": [
+          279,
+          303
+        ],
+        "topics": [
+          "angular momentum",
+          "commutation and uncertainty",
+          "evolution",
+          "free particle",
+          "hydrogen",
+          "oscillator",
+          "position and momentum",
+          "pure and mixed states",
+          "square well",
+          "statistics",
+          "symmetries",
+          "tensors and subsystems"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              5,
+              14
+            ],
+            "topics": [
+              "symmetries"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              15,
+              393
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "evolution",
+              "free particle",
+              "hydrogen",
+              "position and momentum",
+              "pure and mixed states",
+              "statistics",
+              "tensors and subsystems"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              394,
+              435
+            ],
+            "topics": [
+              "evolution",
+              "hydrogen",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              436,
+              534
+            ],
+            "topics": [
+              "oscillator",
+              "position and momentum",
+              "square well",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              535,
+              585
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 12,
+        "sha256": "c480088176060a87a5a55bd4c694b196a6f6fc0a20777b659296b37106a23142",
+        "page_markers": [
+          305,
+          352
+        ],
+        "topics": [
+          "angular momentum",
+          "commutation and uncertainty",
+          "evolution",
+          "free particle",
+          "hydrogen",
+          "identical particles",
+          "oscillator",
+          "position and momentum",
+          "pure and mixed states",
+          "scattering",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              7,
+              36
+            ],
+            "topics": []
+          },
+          {
+            "number": 2,
+            "lines": [
+              37,
+              210
+            ],
+            "topics": [
+              "angular momentum",
+              "commutation and uncertainty",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              211,
+              341
+            ],
+            "topics": [
+              "angular momentum",
+              "oscillator",
+              "position and momentum",
+              "pure and mixed states",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              342,
+              442
+            ],
+            "topics": [
+              "angular momentum",
+              "commutation and uncertainty",
+              "identical particles",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              443,
+              956
+            ],
+            "topics": [
+              "angular momentum",
+              "commutation and uncertainty",
+              "oscillator",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              957,
+              1290
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "free particle",
+              "hydrogen",
+              "oscillator",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 13,
+        "sha256": "c3c131061bf60da6b2100eb02bc3423dbeb3740952f247279a749458ec01ad04",
+        "page_markers": [
+          353,
+          371
+        ],
+        "topics": [
+          "angular momentum",
+          "evolution",
+          "hydrogen",
+          "position and momentum",
+          "pure and mixed states",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              5,
+              149
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "hydrogen",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              150,
+              180
+            ],
+            "topics": [
+              "angular momentum",
+              "hydrogen",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              181,
+              338
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "hydrogen",
+              "position and momentum",
+              "pure and mixed states"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              339,
+              368
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "hydrogen",
+              "position and momentum",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 14,
+        "sha256": "a4ed5cb4fd2901de5daf44f931fdab44d0ca666484540d81fcb0734c7ca65c08",
+        "page_markers": [
+          373,
+          401
+        ],
+        "topics": [
+          "angular momentum",
+          "commutation and uncertainty",
+          "evolution",
+          "hydrogen",
+          "position and momentum",
+          "pure and mixed states",
+          "spin measurements",
+          "statistics",
+          "two levels"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              5,
+              16
+            ],
+            "topics": [
+              "evolution"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              17,
+              23
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              24,
+              318
+            ],
+            "topics": [
+              "angular momentum",
+              "commutation and uncertainty",
+              "position and momentum",
+              "pure and mixed states",
+              "two levels"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              319,
+              567
+            ],
+            "topics": [
+              "angular momentum",
+              "commutation and uncertainty",
+              "evolution",
+              "pure and mixed states",
+              "statistics",
+              "two levels"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              568,
+              651
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "hydrogen",
+              "position and momentum",
+              "spin measurements",
+              "two levels"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 15,
+        "sha256": "fee4dba33ad4855b345863c21328700882f6cca1f1f5288941a266b8e2197be3",
+        "page_markers": [
+          403,
+          427
+        ],
+        "topics": [
+          "angular momentum",
+          "free particle",
+          "hydrogen",
+          "oscillator",
+          "position and momentum",
+          "pure and mixed states",
+          "symmetries",
+          "two levels"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              5,
+              125
+            ],
+            "topics": [
+              "angular momentum",
+              "hydrogen",
+              "position and momentum",
+              "pure and mixed states",
+              "symmetries",
+              "two levels"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              126,
+              324
+            ],
+            "topics": [
+              "angular momentum",
+              "symmetries",
+              "two levels"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              325,
+              469
+            ],
+            "topics": [
+              "angular momentum",
+              "oscillator",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              470,
+              607
+            ],
+            "topics": [
+              "angular momentum",
+              "free particle",
+              "hydrogen",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 16,
+        "sha256": "058d716532e2073bb6239a953990162a780c28d8101732d09ae1b21e3974f492",
+        "page_markers": [
+          429,
+          449
+        ],
+        "topics": [
+          "angular momentum",
+          "barrier",
+          "evolution",
+          "free particle",
+          "hydrogen",
+          "oscillator",
+          "position and momentum",
+          "pure and mixed states",
+          "square well",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              5,
+              131
+            ],
+            "topics": [
+              "angular momentum",
+              "hydrogen",
+              "position and momentum",
+              "pure and mixed states",
+              "square well",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              132,
+              430
+            ],
+            "topics": [
+              "angular momentum",
+              "barrier",
+              "evolution",
+              "free particle",
+              "hydrogen",
+              "oscillator",
+              "position and momentum",
+              "pure and mixed states",
+              "square well"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 17,
+        "sha256": "94c134eeea803b286e26186408fe8c33056817e4384ca1896f23b6a5f6522012",
+        "page_markers": [
+          451,
+          471
+        ],
+        "topics": [
+          "angular momentum",
+          "hydrogen",
+          "oscillator",
+          "perturbation",
+          "position and momentum",
+          "pure and mixed states",
+          "statistics",
+          "symmetries",
+          "two levels"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              5,
+              66
+            ],
+            "topics": [
+              "hydrogen",
+              "perturbation",
+              "pure and mixed states",
+              "statistics"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              67,
+              307
+            ],
+            "topics": [
+              "angular momentum",
+              "hydrogen",
+              "oscillator",
+              "perturbation",
+              "position and momentum",
+              "pure and mixed states",
+              "symmetries",
+              "two levels"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              308,
+              450
+            ],
+            "topics": [
+              "angular momentum",
+              "hydrogen",
+              "perturbation",
+              "position and momentum",
+              "statistics",
+              "two levels"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 18,
+        "sha256": "f4639be93a1b3f94808deabebb5e862dd8e335f09cda8610d3a8ac4a80d7a3e7",
+        "page_markers": [
+          473,
+          521
+        ],
+        "topics": [
+          "Fourier",
+          "angular momentum",
+          "commutation and uncertainty",
+          "evolution",
+          "free particle",
+          "hydrogen",
+          "identical particles",
+          "oscillator",
+          "perturbation",
+          "position and momentum",
+          "pure and mixed states",
+          "square well",
+          "statistics",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              5,
+              18
+            ],
+            "topics": [
+              "evolution",
+              "hydrogen",
+              "perturbation"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              19,
+              214
+            ],
+            "topics": [
+              "Fourier",
+              "evolution",
+              "hydrogen",
+              "oscillator",
+              "perturbation",
+              "pure and mixed states",
+              "square well",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              215,
+              390
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "evolution",
+              "perturbation",
+              "pure and mixed states",
+              "statistics"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              391,
+              567
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              568,
+              1037
+            ],
+            "topics": [
+              "Fourier",
+              "angular momentum",
+              "commutation and uncertainty",
+              "evolution",
+              "free particle",
+              "hydrogen",
+              "identical particles",
+              "oscillator",
+              "position and momentum",
+              "pure and mixed states",
+              "statistics",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 19,
+        "sha256": "15c94a5990dca2fd8420be2c136ca1248b73e2a370afe3918e9b6ded954cb556",
+        "page_markers": [
+          523,
+          561
+        ],
+        "topics": [
+          "Fourier",
+          "angular momentum",
+          "commutation and uncertainty",
+          "evolution",
+          "free particle",
+          "hydrogen",
+          "identical particles",
+          "perturbation",
+          "position and momentum",
+          "pure and mixed states",
+          "scattering",
+          "square well",
+          "symmetries",
+          "two levels"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              5,
+              19
+            ],
+            "topics": [
+              "scattering"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              20,
+              128
+            ],
+            "topics": [
+              "free particle",
+              "perturbation",
+              "position and momentum",
+              "pure and mixed states",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              129,
+              244
+            ],
+            "topics": [
+              "Fourier",
+              "angular momentum",
+              "hydrogen",
+              "identical particles",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              245,
+              470
+            ],
+            "topics": [
+              "Fourier",
+              "evolution",
+              "free particle",
+              "hydrogen",
+              "perturbation",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              471,
+              696
+            ],
+            "topics": [
+              "angular momentum",
+              "commutation and uncertainty",
+              "evolution",
+              "free particle",
+              "position and momentum",
+              "scattering",
+              "square well"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              697,
+              847
+            ],
+            "topics": [
+              "evolution",
+              "hydrogen",
+              "identical particles",
+              "position and momentum",
+              "scattering",
+              "symmetries",
+              "two levels"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 20,
+        "sha256": "c7616ec37c2fe2c9e2dcffbfe90c7f00dd1e5bc85d4009e68afdffcae4e755f6",
+        "page_markers": [
+          563,
+          579
+        ],
+        "topics": [
+          "angular momentum",
+          "evolution",
+          "free particle",
+          "hydrogen",
+          "identical particles",
+          "position and momentum",
+          "pure and mixed states",
+          "scattering",
+          "symmetries",
+          "two levels"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              9,
+              79
+            ],
+            "topics": [
+              "evolution",
+              "free particle",
+              "position and momentum",
+              "pure and mixed states",
+              "symmetries",
+              "two levels"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              80,
+              249
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "free particle",
+              "hydrogen",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              250,
+              348
+            ],
+            "topics": [
+              "evolution",
+              "free particle",
+              "identical particles",
+              "scattering"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 21,
+        "sha256": "3317bfc010d5f67073901a62dfa24f287a0a8eb0c50a1b8c2ad72cb8f4fc4a14",
+        "page_markers": [
+          581,
+          653
+        ],
+        "topics": [
+          "Fourier",
+          "angular momentum",
+          "commutation and uncertainty",
+          "evolution",
+          "free particle",
+          "hydrogen",
+          "identical particles",
+          "oscillator",
+          "perturbation",
+          "position and momentum",
+          "pure and mixed states",
+          "square well",
+          "statistics",
+          "symmetries",
+          "tensors and subsystems",
+          "two levels"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              27,
+              700
+            ],
+            "topics": [
+              "angular momentum",
+              "commutation and uncertainty",
+              "evolution",
+              "free particle",
+              "hydrogen",
+              "identical particles",
+              "oscillator",
+              "position and momentum",
+              "pure and mixed states",
+              "square well",
+              "symmetries",
+              "two levels"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              701,
+              1136
+            ],
+            "topics": [
+              "angular momentum",
+              "commutation and uncertainty",
+              "evolution",
+              "free particle",
+              "hydrogen",
+              "oscillator",
+              "perturbation",
+              "position and momentum",
+              "pure and mixed states",
+              "symmetries",
+              "two levels"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              1137,
+              1554
+            ],
+            "topics": [
+              "Fourier",
+              "identical particles",
+              "oscillator",
+              "pure and mixed states",
+              "statistics",
+              "tensors and subsystems",
+              "two levels"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              1555,
+              1567
+            ],
+            "topics": [
+              "evolution",
+              "identical particles",
+              "perturbation",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              1568,
+              1596
+            ],
+            "topics": [
+              "symmetries"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "landau3",
+    "title": "L. D. Landau and E. M. Lifshitz, Quantum Mechanics (Non-Relativistic Theory), 3rd ed.",
+    "transcription": "Gauss963",
+    "revision": "fe8ab768a660a2c96674062525a0100b86424aba",
+    "chapters": [
+      {
+        "chapter": 1,
+        "sha256": "a8e4169154c0aed5e4a13ef05b1b220de7b4b8fb1580ae37ede31628540f6f30",
+        "page_markers": [
+          1,
+          24
+        ],
+        "topics": [
+          "commutation and uncertainty",
+          "evolution",
+          "position and momentum",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              60
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "evolution"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              61,
+              93
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              94,
+              193
+            ],
+            "topics": [
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              194,
+              243
+            ],
+            "topics": [
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              244,
+              330
+            ],
+            "topics": [
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              331,
+              358
+            ],
+            "topics": [
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 7,
+            "lines": [
+              359,
+              409
+            ],
+            "topics": [
+              "position and momentum",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 2,
+        "sha256": "19bb00ef2dfa522b1b71dc798dc0fb8961e5440876af35aebbac90d810427470",
+        "page_markers": [
+          25,
+          49
+        ],
+        "topics": [
+          "commutation and uncertainty",
+          "evolution",
+          "position and momentum",
+          "pure and mixed states"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              22
+            ],
+            "topics": [
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              23,
+              53
+            ],
+            "topics": [
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              54,
+              107
+            ],
+            "topics": [
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              108,
+              203
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              204,
+              257
+            ],
+            "topics": [
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              258,
+              286
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 7,
+            "lines": [
+              287,
+              346
+            ],
+            "topics": [
+              "position and momentum",
+              "pure and mixed states"
+            ]
+          },
+          {
+            "number": 8,
+            "lines": [
+              347,
+              435
+            ],
+            "topics": [
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 9,
+            "lines": [
+              436,
+              504
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "position and momentum"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 3,
+        "sha256": "431073b118a7c4aa3c15dafdd7d4026bb6de8007fa81d28098eb1375ad78822d",
+        "page_markers": [
+          50,
+          81
+        ],
+        "topics": [
+          "barrier",
+          "commutation and uncertainty",
+          "evolution",
+          "free particle",
+          "identical particles",
+          "position and momentum",
+          "scattering",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              74
+            ],
+            "topics": [
+              "evolution",
+              "free particle",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              75,
+              115
+            ],
+            "topics": [
+              "evolution",
+              "free particle",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              116,
+              174
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              175,
+              214
+            ],
+            "topics": [
+              "evolution",
+              "identical particles",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              215,
+              282
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              283,
+              372
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "evolution",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 7,
+            "lines": [
+              373,
+              557
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "evolution",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 8,
+            "lines": [
+              558,
+              605
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 9,
+            "lines": [
+              606,
+              742
+            ],
+            "topics": [
+              "barrier",
+              "evolution",
+              "position and momentum",
+              "scattering"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 4,
+        "sha256": "b62f201f0ae4f24836d7ca20631a362cb1a90119eb5044678e940c3625651ad2",
+        "page_markers": [
+          82,
+          101
+        ],
+        "topics": [
+          "angular momentum",
+          "commutation and uncertainty",
+          "position and momentum",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              86
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              87,
+              154
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              155,
+              213
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              214,
+              291
+            ],
+            "topics": [
+              "angular momentum",
+              "commutation and uncertainty",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              292,
+              331
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              332,
+              388
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 5,
+        "sha256": "5b05ba59876e332bad536964c7bf00ef6f50e826a62adddbc8b675f2781dbe33",
+        "page_markers": [
+          102,
+          132
+        ],
+        "topics": [
+          "angular momentum",
+          "evolution",
+          "free particle",
+          "hydrogen",
+          "position and momentum",
+          "scattering",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              73
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "free particle",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              74,
+              231
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "free particle",
+              "position and momentum",
+              "scattering"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              232,
+              279
+            ],
+            "topics": [
+              "angular momentum",
+              "free particle",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              280,
+              335
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              336,
+              591
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "hydrogen",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              592,
+              661
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 6,
+        "sha256": "a7a61c7507c6dbd107188c7b1067048e813685c0917e3cfb9347aa033480a89e",
+        "page_markers": [
+          133,
+          163
+        ],
+        "topics": [
+          "angular momentum",
+          "commutation and uncertainty",
+          "evolution",
+          "free particle",
+          "hydrogen",
+          "oscillator",
+          "perturbation",
+          "position and momentum",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              132
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "oscillator",
+              "perturbation",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              133,
+              219
+            ],
+            "topics": [
+              "perturbation",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              220,
+              308
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              309,
+              421
+            ],
+            "topics": [
+              "angular momentum",
+              "hydrogen",
+              "perturbation",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              422,
+              467
+            ],
+            "topics": []
+          },
+          {
+            "number": 6,
+            "lines": [
+              468,
+              511
+            ],
+            "topics": [
+              "evolution",
+              "free particle",
+              "perturbation",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 7,
+            "lines": [
+              512,
+              549
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "free particle",
+              "perturbation"
+            ]
+          },
+          {
+            "number": 8,
+            "lines": [
+              550,
+              630
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "evolution",
+              "perturbation",
+              "position and momentum",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 7,
+        "sha256": "9e5105aeaf42297b5f9bd661958475cf20ea5dc4e8e971055649356238c9317f",
+        "page_markers": [
+          164,
+          198
+        ],
+        "topics": [
+          "angular momentum",
+          "barrier",
+          "evolution",
+          "oscillator",
+          "perturbation",
+          "position and momentum",
+          "pure and mixed states",
+          "scattering",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              81
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              82,
+              132
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              133,
+              230
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "oscillator",
+              "position and momentum",
+              "pure and mixed states",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              231,
+              304
+            ],
+            "topics": [
+              "evolution",
+              "perturbation",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              305,
+              433
+            ],
+            "topics": [
+              "angular momentum",
+              "barrier",
+              "evolution",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              434,
+              542
+            ],
+            "topics": [
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 7,
+            "lines": [
+              543,
+              632
+            ],
+            "topics": [
+              "angular momentum",
+              "barrier",
+              "perturbation",
+              "position and momentum",
+              "scattering"
+            ]
+          },
+          {
+            "number": 8,
+            "lines": [
+              633,
+              708
+            ],
+            "topics": [
+              "barrier",
+              "evolution",
+              "oscillator",
+              "position and momentum",
+              "scattering"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 8,
+        "sha256": "e0defefcd848a410eab042ce8afdcb8fba2cf3c633144587d9842d927d2293e6",
+        "page_markers": [
+          199,
+          226
+        ],
+        "topics": [
+          "angular momentum",
+          "commutation and uncertainty",
+          "position and momentum",
+          "pure and mixed states",
+          "symmetries",
+          "two levels"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              67
+            ],
+            "topics": [
+              "angular momentum",
+              "commutation and uncertainty",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              68,
+              142
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "two levels"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              143,
+              229
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              230,
+              331
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries",
+              "two levels"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              332,
+              448
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries",
+              "two levels"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              449,
+              492
+            ],
+            "topics": [
+              "position and momentum",
+              "pure and mixed states",
+              "symmetries",
+              "two levels"
+            ]
+          },
+          {
+            "number": 7,
+            "lines": [
+              493,
+              543
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 9,
+        "sha256": "d2f7fe9668b6c43f9f08be2e7825bbc34e04d05762b28f9adc3428fb87dd3622",
+        "page_markers": [
+          227,
+          250
+        ],
+        "topics": [
+          "angular momentum",
+          "commutation and uncertainty",
+          "evolution",
+          "free particle",
+          "identical particles",
+          "position and momentum",
+          "pure and mixed states",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              55
+            ],
+            "topics": [
+              "commutation and uncertainty",
+              "identical particles",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              56,
+              140
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "identical particles",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              141,
+              253
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "identical particles",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              254,
+              361
+            ],
+            "topics": [
+              "free particle",
+              "identical particles",
+              "position and momentum",
+              "pure and mixed states",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              362,
+              419
+            ],
+            "topics": [
+              "identical particles",
+              "position and momentum",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 10,
+        "sha256": "36711e51af70af2442db2fa1ac61b8b70661c958464450964ce5e299cc6e46c2",
+        "page_markers": [
+          251,
+          299
+        ],
+        "topics": [
+          "angular momentum",
+          "barrier",
+          "evolution",
+          "hydrogen",
+          "identical particles",
+          "perturbation",
+          "position and momentum",
+          "pure and mixed states",
+          "symmetries",
+          "two levels"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              25
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "identical particles",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              26,
+              107
+            ],
+            "topics": [
+              "angular momentum",
+              "hydrogen",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              108,
+              133
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "hydrogen",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              134,
+              211
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "hydrogen",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              212,
+              325
+            ],
+            "topics": [
+              "symmetries"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              326,
+              345
+            ],
+            "topics": [
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 7,
+            "lines": [
+              346,
+              414
+            ],
+            "topics": [
+              "angular momentum",
+              "hydrogen",
+              "position and momentum",
+              "pure and mixed states"
+            ]
+          },
+          {
+            "number": 8,
+            "lines": [
+              415,
+              597
+            ],
+            "topics": [
+              "angular momentum",
+              "hydrogen",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 9,
+            "lines": [
+              598,
+              634
+            ],
+            "topics": [
+              "angular momentum",
+              "hydrogen",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 10,
+            "lines": [
+              635,
+              731
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries",
+              "two levels"
+            ]
+          },
+          {
+            "number": 11,
+            "lines": [
+              732,
+              834
+            ],
+            "topics": [
+              "angular momentum",
+              "hydrogen",
+              "perturbation",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 12,
+            "lines": [
+              835,
+              1033
+            ],
+            "topics": [
+              "angular momentum",
+              "barrier",
+              "evolution",
+              "hydrogen",
+              "perturbation",
+              "position and momentum",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 11,
+        "sha256": "8f5563277b6b85898cac987872a8faf55d43938267db7de81931090910348766",
+        "page_markers": [
+          300,
+          355
+        ],
+        "topics": [
+          "angular momentum",
+          "evolution",
+          "hydrogen",
+          "identical particles",
+          "oscillator",
+          "perturbation",
+          "position and momentum",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              44
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              45,
+              97
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "perturbation",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              98,
+              202
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              203,
+              303
+            ],
+            "topics": [
+              "evolution",
+              "hydrogen",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              304,
+              412
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "oscillator",
+              "perturbation",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              413,
+              465
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 7,
+            "lines": [
+              466,
+              556
+            ],
+            "topics": [
+              "angular momentum",
+              "perturbation",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 8,
+            "lines": [
+              557,
+              590
+            ],
+            "topics": [
+              "angular momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 9,
+            "lines": [
+              591,
+              628
+            ],
+            "topics": [
+              "angular momentum",
+              "identical particles",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 10,
+            "lines": [
+              629,
+              703
+            ],
+            "topics": [
+              "angular momentum",
+              "perturbation",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 11,
+            "lines": [
+              704,
+              753
+            ],
+            "topics": [
+              "angular momentum",
+              "perturbation",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 12,
+            "lines": [
+              754,
+              805
+            ],
+            "topics": [
+              "angular momentum",
+              "perturbation",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 13,
+            "lines": [
+              806,
+              991
+            ],
+            "topics": [
+              "angular momentum",
+              "hydrogen",
+              "perturbation",
+              "position and momentum",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 12,
+        "sha256": "edfb37220fc2fe8aee8304c14b937b84d26c81565e80920f07dc620be4679088",
+        "page_markers": [
+          356,
+          397
+        ],
+        "topics": [
+          "angular momentum",
+          "evolution",
+          "identical particles",
+          "position and momentum",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              63
+            ],
+            "topics": [
+              "symmetries"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              64,
+              111
+            ],
+            "topics": [
+              "evolution",
+              "identical particles",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              112,
+              259
+            ],
+            "topics": [
+              "symmetries"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              260,
+              401
+            ],
+            "topics": [
+              "symmetries"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              402,
+              527
+            ],
+            "topics": [
+              "symmetries"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              528,
+              567
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 7,
+            "lines": [
+              568,
+              653
+            ],
+            "topics": [
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 8,
+            "lines": [
+              654,
+              718
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 9,
+            "lines": [
+              719,
+              815
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 13,
+        "sha256": "745f630956274b326e1bcf2a79d2ebb3043932817784f3c12814f0b7d430e663",
+        "page_markers": [
+          398,
+          432
+        ],
+        "topics": [
+          "angular momentum",
+          "barrier",
+          "commutation and uncertainty",
+          "evolution",
+          "hydrogen",
+          "oscillator",
+          "position and momentum",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              135
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              136,
+              180
+            ],
+            "topics": [
+              "oscillator",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              181,
+              244
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              245,
+              455
+            ],
+            "topics": [
+              "angular momentum",
+              "commutation and uncertainty",
+              "evolution",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              456,
+              527
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              528,
+              702
+            ],
+            "topics": [
+              "angular momentum",
+              "barrier",
+              "hydrogen",
+              "position and momentum",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 14,
+        "sha256": "bed84eb024403fb4cee18e81beeeaade75bcc260d8a8144ddcf6094600268dd4",
+        "page_markers": [
+          433,
+          454
+        ],
+        "topics": [
+          "angular momentum",
+          "position and momentum",
+          "symmetries",
+          "tensors and subsystems"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              171
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              172,
+              234
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries",
+              "tensors and subsystems"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              235,
+              349
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              350,
+              376
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              377,
+              420
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 15,
+        "sha256": "840e787096ed47855526009db5592c00491d8e05087fa082484568ece9b809cb",
+        "page_markers": [
+          455,
+          473
+        ],
+        "topics": [
+          "angular momentum",
+          "evolution",
+          "hydrogen",
+          "perturbation",
+          "position and momentum",
+          "precession",
+          "pure and mixed states",
+          "symmetries",
+          "two levels"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              55
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              56,
+              164
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "hydrogen",
+              "perturbation",
+              "position and momentum"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              165,
+              312
+            ],
+            "topics": [
+              "angular momentum",
+              "perturbation",
+              "position and momentum",
+              "precession",
+              "symmetries",
+              "two levels"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              313,
+              352
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              353,
+              387
+            ],
+            "topics": [
+              "position and momentum",
+              "pure and mixed states"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 16,
+        "sha256": "590f388409e34021d61488566b04f274f684dd718a0ffa4cff98866d5c3efa8c",
+        "page_markers": [
+          474,
+          503
+        ],
+        "topics": [
+          "angular momentum",
+          "identical particles",
+          "perturbation",
+          "position and momentum",
+          "scattering",
+          "symmetries",
+          "tensors and subsystems",
+          "two levels"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              72
+            ],
+            "topics": [
+              "angular momentum",
+              "identical particles",
+              "position and momentum",
+              "scattering",
+              "symmetries",
+              "two levels"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              73,
+              156
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              157,
+              349
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              350,
+              446
+            ],
+            "topics": [
+              "angular momentum",
+              "perturbation",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              447,
+              480
+            ],
+            "topics": [
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              481,
+              551
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 7,
+            "lines": [
+              552,
+              590
+            ],
+            "topics": [
+              "angular momentum",
+              "perturbation",
+              "position and momentum",
+              "symmetries",
+              "tensors and subsystems"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 17,
+        "sha256": "59e16b5fc7c8f1d93b777ea403af5c79bcaac6d22f381d6a482497aa653a7878",
+        "page_markers": [
+          504,
+          594
+        ],
+        "topics": [
+          "angular momentum",
+          "barrier",
+          "evolution",
+          "free particle",
+          "hydrogen",
+          "identical particles",
+          "perturbation",
+          "position and momentum",
+          "scattering",
+          "spin measurements",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              91
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "free particle",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              92,
+              132
+            ],
+            "topics": [
+              "position and momentum",
+              "scattering"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              133,
+              213
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              214,
+              362
+            ],
+            "topics": [
+              "evolution",
+              "perturbation",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              363,
+              469
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "scattering"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              470,
+              569
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 7,
+            "lines": [
+              570,
+              629
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "position and momentum",
+              "scattering"
+            ]
+          },
+          {
+            "number": 8,
+            "lines": [
+              630,
+              689
+            ],
+            "topics": [
+              "evolution",
+              "perturbation",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 9,
+            "lines": [
+              690,
+              838
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "perturbation",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 10,
+            "lines": [
+              839,
+              1017
+            ],
+            "topics": [
+              "barrier",
+              "evolution",
+              "perturbation",
+              "position and momentum",
+              "scattering"
+            ]
+          },
+          {
+            "number": 11,
+            "lines": [
+              1018,
+              1159
+            ],
+            "topics": [
+              "angular momentum",
+              "barrier",
+              "evolution",
+              "position and momentum",
+              "scattering",
+              "spin measurements"
+            ]
+          },
+          {
+            "number": 12,
+            "lines": [
+              1160,
+              1258
+            ],
+            "topics": [
+              "angular momentum",
+              "barrier",
+              "evolution",
+              "perturbation",
+              "position and momentum",
+              "scattering"
+            ]
+          },
+          {
+            "number": 13,
+            "lines": [
+              1259,
+              1318
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 14,
+            "lines": [
+              1319,
+              1382
+            ],
+            "topics": [
+              "angular momentum",
+              "perturbation",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 15,
+            "lines": [
+              1383,
+              1429
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "identical particles",
+              "perturbation",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 16,
+            "lines": [
+              1430,
+              1511
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 17,
+            "lines": [
+              1512,
+              1617
+            ],
+            "topics": [
+              "free particle",
+              "hydrogen",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 18,
+            "lines": [
+              1618,
+              1723
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 19,
+            "lines": [
+              1724,
+              1832
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "position and momentum",
+              "scattering"
+            ]
+          }
+        ]
+      },
+      {
+        "chapter": 18,
+        "sha256": "72d15eff3c27f7aad19c5831c03bba187cfb2c6fa98cd6fa43c28d0db0d96707",
+        "page_markers": [
+          595,
+          650
+        ],
+        "topics": [
+          "angular momentum",
+          "barrier",
+          "evolution",
+          "hydrogen",
+          "perturbation",
+          "position and momentum",
+          "scattering",
+          "symmetries"
+        ],
+        "sections": [
+          {
+            "number": 1,
+            "lines": [
+              4,
+              105
+            ],
+            "topics": [
+              "angular momentum",
+              "perturbation",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 2,
+            "lines": [
+              106,
+              150
+            ],
+            "topics": [
+              "angular momentum",
+              "barrier",
+              "evolution",
+              "hydrogen",
+              "position and momentum",
+              "scattering"
+            ]
+          },
+          {
+            "number": 3,
+            "lines": [
+              151,
+              226
+            ],
+            "topics": [
+              "angular momentum",
+              "perturbation",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 4,
+            "lines": [
+              227,
+              357
+            ],
+            "topics": [
+              "angular momentum",
+              "position and momentum",
+              "scattering",
+              "symmetries"
+            ]
+          },
+          {
+            "number": 5,
+            "lines": [
+              358,
+              394
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum",
+              "scattering"
+            ]
+          },
+          {
+            "number": 6,
+            "lines": [
+              395,
+              496
+            ],
+            "topics": [
+              "angular momentum",
+              "evolution",
+              "position and momentum",
+              "scattering"
+            ]
+          },
+          {
+            "number": 7,
+            "lines": [
+              497,
+              684
+            ],
+            "topics": [
+              "angular momentum",
+              "hydrogen",
+              "perturbation",
+              "position and momentum",
+              "scattering"
+            ]
+          },
+          {
+            "number": 8,
+            "lines": [
+              685,
+              769
+            ],
+            "topics": [
+              "hydrogen",
+              "position and momentum",
+              "scattering"
+            ]
+          },
+          {
+            "number": 9,
+            "lines": [
+              770,
+              821
+            ],
+            "topics": [
+              "perturbation",
+              "scattering"
+            ]
+          },
+          {
+            "number": 10,
+            "lines": [
+              822,
+              920
+            ],
+            "topics": [
+              "perturbation",
+              "position and momentum",
+              "scattering"
+            ]
+          },
+          {
+            "number": 11,
+            "lines": [
+              921,
+              1037
+            ],
+            "topics": [
+              "evolution",
+              "position and momentum",
+              "scattering"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

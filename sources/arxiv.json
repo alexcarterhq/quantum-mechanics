@@ -1,0 +1,1513 @@
+{
+  "via": "arXiv API via Sider Scholar",
+  "observed": "2026-12-29",
+  "description": "Selected native metadata. The versioned identifiers identify API records, not reviewed full texts.",
+  "papers": [
+    {
+      "id": "1111.3328v3",
+      "title": "On the reality of the quantum state",
+      "authors": [
+        "Matthew F. Pusey",
+        "Jonathan Barrett",
+        "Terry Rudolph"
+      ],
+      "published": "2011-11-14T19:10:37Z"
+    },
+    {
+      "id": "2411.14941v1",
+      "title": "Completeness of Energy Eigenfunctions for the Reflectionless Potential in Quantum Mechanics",
+      "authors": [
+        "F. Erman",
+        "O. T. Turgut"
+      ],
+      "published": "2024-11-22T13:53:55Z"
+    },
+    {
+      "id": "1912.02324v3",
+      "title": "Non-asymptotic quantum metrology",
+      "authors": [
+        "Jesús Rubio"
+      ],
+      "published": "2019-12-05T00:39:15Z"
+    },
+    {
+      "id": "1704.07375v1",
+      "title": "Extended Nonlocal Games",
+      "authors": [
+        "Vincent Russo"
+      ],
+      "published": "2017-04-24T15:56:01Z"
+    },
+    {
+      "id": "2510.08672v1",
+      "title": "A Formalization of the Generalized Quantum Stein's Lemma in Lean",
+      "authors": [
+        "Alex Meiburg",
+        "Leonardo A. Lessa",
+        "Rodolfo R. Soldati"
+      ],
+      "published": "2025-10-09T17:41:13Z"
+    },
+    {
+      "id": "2405.08863v1",
+      "title": "HepLean: Digitalising high energy physics",
+      "authors": [
+        "Joseph Tooby-Smith"
+      ],
+      "published": "2024-05-14T18:00:01Z"
+    },
+    {
+      "id": "2607.05492v1",
+      "title": "Lean-Quantum: Toward AI-Assisted Formalization of Quantum Information",
+      "authors": [
+        "Kazumi Kasaura",
+        "Kei Tsukamoto",
+        "Kento Mori",
+        "Risa Mizuno",
+        "Takahiro Namatame",
+        "Yuta Oriike",
+        "Masaya Taniguchi",
+        "Sho Sonoda",
+        "Hayata Yamasaki"
+      ],
+      "published": "2026-07-06T18:00:00Z"
+    },
+    {
+      "id": "2012.14490v3",
+      "title": "Self-adjointness in Quantum Mechanics: a pedagogical path",
+      "authors": [
+        "Andrea Cintio",
+        "Alessandro Michelangeli"
+      ],
+      "published": "2020-12-28T21:19:33Z"
+    },
+    {
+      "id": "1402.5537v3",
+      "title": "On Self-adjoint extensions and symmetries in Quantum Mechanics",
+      "authors": [
+        "Alberto Ibort",
+        "Fernando Lledó",
+        "Juan Manuel Pérez-Pardo"
+      ],
+      "published": "2014-02-22T18:05:34Z"
+    },
+    {
+      "id": "2103.01080v3",
+      "title": "Observables in Quantum Mechanics and the Importance of Self-adjointness",
+      "authors": [
+        "Tajron Jurić"
+      ],
+      "published": "2021-03-01T15:48:19Z"
+    },
+    {
+      "id": "quant-ph/0103153v1",
+      "title": "Self-adjoint extensions of operators and the teaching of quantum mechanics",
+      "authors": [
+        "Guy Bonneau",
+        "Jacques Faraut",
+        "Galliano Valent"
+      ],
+      "published": "2001-03-28T13:32:21Z"
+    },
+    {
+      "id": "0708.0866v3",
+      "title": "Singular Potentials in Quantum Mechanics and Ambiguity in the Self-Adjoint Hamiltonian",
+      "authors": [
+        "Tamás Fülöp"
+      ],
+      "published": "2007-08-07T03:00:20Z"
+    },
+    {
+      "id": "1905.03332v4",
+      "title": "The Born rule",
+      "authors": [
+        "Yurii V. Brezhnev"
+      ],
+      "published": "2019-05-06T13:39:35Z"
+    },
+    {
+      "id": "1202.2728v2",
+      "title": "Born Rule and Noncontextual Probability",
+      "authors": [
+        "Fabrizio Logiurato",
+        "Augusto Smerzi"
+      ],
+      "published": "2012-02-13T13:46:59Z"
+    },
+    {
+      "id": "1912.09906v1",
+      "title": "Born's rule and measurement",
+      "authors": [
+        "Arnold Neumaier"
+      ],
+      "published": "2019-12-20T16:09:17Z"
+    },
+    {
+      "id": "2302.02086v1",
+      "title": "The Born Rule -- Axiom or Result?",
+      "authors": [
+        "Jay Lawrence",
+        "Philip Goyal"
+      ],
+      "published": "2023-02-04T04:08:47Z"
+    },
+    {
+      "id": "quant-ph/0609185v3",
+      "title": "Heisenberg's Uncertainty Principle",
+      "authors": [
+        "P. Busch",
+        "T. Heinonen",
+        "P. Lahti"
+      ],
+      "published": "2006-09-25T12:27:15Z"
+    },
+    {
+      "id": "quant-ph/0107001v2",
+      "title": "Position measuring interactions and the Heisenberg uncertainty principle",
+      "authors": [
+        "Masanao Ozawa"
+      ],
+      "published": "2001-06-30T00:54:06Z"
+    },
+    {
+      "id": "quant-ph/9501022v1",
+      "title": "Analysis of the Stern-Gerlach Measurement",
+      "authors": [
+        "A. Venugopalan",
+        "Deepak Kumar",
+        "R. Ghosh"
+      ],
+      "published": "1995-01-27T16:51:09Z"
+    },
+    {
+      "id": "1506.04632v3",
+      "title": "Stern-Gerlach Experiment with Higher Spins",
+      "authors": [
+        "Bayram Tekin"
+      ],
+      "published": "2015-06-15T15:27:27Z"
+    },
+    {
+      "id": "quant-ph/0010079v1",
+      "title": "Semiclassical description of Stern-Gerlach experiments",
+      "authors": [
+        "S. Cruz-Barrios",
+        "J. Gomez-Camacho"
+      ],
+      "published": "2000-10-23T09:42:46Z"
+    },
+    {
+      "id": "1707.06794v3",
+      "title": "$L^p$-Spectrum of the Schrödinger Operator with Inverted Harmonic Oscillator Potential",
+      "authors": [
+        "Felix Finster",
+        "J. M. Isidro"
+      ],
+      "published": "2017-07-21T08:29:04Z"
+    },
+    {
+      "id": "1005.3971v1",
+      "title": "The su(1,1) dynamical algebra from the Schrödinger ladder operators for N-dimensional systems: hydrogen atom, Mie-type potential, harmonic oscillator and pseudo-harmonic oscillator",
+      "authors": [
+        "D. Martinez",
+        "J. C. Flores-Urbina",
+        "R. D. Mota",
+        "V. D. Granados"
+      ],
+      "published": "2010-05-21T14:43:53Z"
+    },
+    {
+      "id": "1901.04405v2",
+      "title": "Quadratization in discrete optimization and quantum mechanics",
+      "authors": [
+        "Nike Dattani"
+      ],
+      "published": "2019-01-14T17:06:40Z"
+    },
+    {
+      "id": "2612.29586v1",
+      "title": "Unitary evolution, determinism and reversibility, and entropy conservation",
+      "authors": [
+        "Gabriele Carcassi",
+        "Tobias Thrien",
+        "Christine A. Aidala"
+      ],
+      "published": "2026-12-17T19:42:24Z"
+    },
+    {
+      "id": "2003.11007v2",
+      "title": "The four postulates of quantum mechanics are three",
+      "authors": [
+        "Gabriele Carcassi",
+        "Lorenzo Maccone",
+        "Christine A. Aidala"
+      ],
+      "published": "2020-03-24T17:50:15Z"
+    },
+    {
+      "id": "2201.11842v3",
+      "title": "On the reality of the quantum state once again: A no-go theorem for $ψ$-ontic models",
+      "authors": [
+        "Gabriele Carcassi",
+        "Andrea Oldofredi",
+        "Christine A. Aidala"
+      ],
+      "published": "2022-01-27T22:55:23Z"
+    },
+    {
+      "id": "2206.10667v1",
+      "title": "On the Common Logical Structure of Classical and Quantum Mechanics",
+      "authors": [
+        "Andrea Oldofredi",
+        "Gabriele Carcassi",
+        "Christine A. Aidala"
+      ],
+      "published": "2022-06-21T18:31:53Z"
+    },
+    {
+      "id": "2308.06669v3",
+      "title": "The unphysicality of Hilbert spaces",
+      "authors": [
+        "Gabriele Carcassi",
+        "Francisco Calderon",
+        "Christine A. Aidala"
+      ],
+      "published": "2023-08-13T03:03:22Z"
+    },
+    {
+      "id": "2311.01951v1",
+      "title": "How quantum mechanics requires non-additive measures",
+      "authors": [
+        "Gabriele Carcassi",
+        "Christine A. Aidala"
+      ],
+      "published": "2023-11-03T14:46:55Z"
+    },
+    {
+      "id": "2411.00972v3",
+      "title": "Classical mechanics as the high-entropy limit of quantum mechanics",
+      "authors": [
+        "Gabriele Carcassi",
+        "Manuele Landini",
+        "Christine A. Aidala"
+      ],
+      "published": "2024-11-01T18:48:04Z"
+    },
+    {
+      "id": "2507.09738v1",
+      "title": "Response to \"Are Hilbert Spaces Unphysical? Hardly, My Dear!''",
+      "authors": [
+        "Gabriele Carcassi",
+        "Robert Rozite",
+        "Christine A. Aidala"
+      ],
+      "published": "2025-07-13T18:30:25Z"
+    },
+    {
+      "id": "2507.11735v1",
+      "title": "Non-additive measures for quantum probability?",
+      "authors": [
+        "Gabriele Carcassi",
+        "Christine A. Aidala"
+      ],
+      "published": "2025-07-15T21:05:28Z"
+    },
+    {
+      "id": "2405.10899v1",
+      "title": "Witnessing Entanglement and Quantum Correlations in Condensed Matter: A Review",
+      "authors": [
+        "Pontus Laurell",
+        "Allen Scheie",
+        "Elbio Dagotto",
+        "D. Alan Tennant"
+      ],
+      "published": "2024-05-17T16:36:56Z"
+    },
+    {
+      "id": "2406.15615v1",
+      "title": "On the Multiplicity of Density Operator Representation",
+      "authors": [
+        "Gianfranco Cariolaro",
+        "Edi Ruffa"
+      ],
+      "published": "2024-06-21T19:31:02Z"
+    },
+    {
+      "id": "2401.07302v1",
+      "title": "Quantum information processing with superconducting circuits: realizing and characterizing quantum gates and algorithms in open quantum systems",
+      "authors": [
+        "Hamid Sakhouf"
+      ],
+      "published": "2024-01-14T14:31:17Z"
+    },
+    {
+      "id": "0712.0149v1",
+      "title": "The Quantum Measurement Problem: State of Play",
+      "authors": [
+        "David Wallace"
+      ],
+      "published": "2007-12-03T19:06:54Z"
+    },
+    {
+      "id": "0804.4849v1",
+      "title": "Macroscopic observables and the Born rule",
+      "authors": [
+        "N. P. Landsman"
+      ],
+      "published": "2008-04-30T15:51:43Z"
+    },
+    {
+      "id": "0809.1714v3",
+      "title": "Heisenberg's uncertainty principle for simultaneous measurement of positive-operator-valued measures",
+      "authors": [
+        "Takayuki Miyadera",
+        "Hideki Imai"
+      ],
+      "published": "2008-09-10T07:59:06Z"
+    },
+    {
+      "id": "1107.2138v4",
+      "title": "Understanding quantum measurement from the solution of dynamical models",
+      "authors": [
+        "Armen E. Allahverdyan",
+        "Roger Balian",
+        "Theo M. Nieuwenhuizen"
+      ],
+      "published": "2011-07-11T20:37:59Z"
+    },
+    {
+      "id": "1305.1280v2",
+      "title": "The Pilot-Wave Perspective on Spin",
+      "authors": [
+        "Travis Norsen"
+      ],
+      "published": "2013-05-06T19:21:56Z"
+    }
+  ],
+  "additional_observations": [
+    {
+      "observed": "2026-12-31",
+      "selection": "Coulomb partial waves and scattering",
+      "method": "arxiv_search",
+      "papers": [
+        {
+          "id": "quant-ph/0010078v1",
+          "title": "On the partial wave amplitude of Coulomb scattering in three dimensions",
+          "authors": [
+            "Qiong-gui Lin"
+          ],
+          "published": "2000-10-22T09:18:38Z"
+        },
+        {
+          "id": "quant-ph/0310019v1",
+          "title": "A note on Coulomb scattering amplitude",
+          "authors": [
+            "Zafar Ahmed"
+          ],
+          "published": "2003-10-03T12:10:25Z"
+        },
+        {
+          "id": "2207.08784v1",
+          "title": "Unitarizing non-relativistic Coulomb scattering",
+          "authors": [
+            "J. A. Oller"
+          ],
+          "published": "2022-07-18T17:40:57Z"
+        },
+        {
+          "id": "1112.6170v1",
+          "title": "Two-body Coulomb scattering and complex scaling",
+          "authors": [
+            "I. Hornyak",
+            "A. T. Kruppa"
+          ],
+          "published": "2011-12-28T19:09:37Z"
+        },
+        {
+          "id": "2211.02084v1",
+          "title": "Unitarizing infinite-range forces: Graviton-graviton scattering, the graviball, and Coulomb scattering",
+          "authors": [
+            "J. A. Oller"
+          ],
+          "published": "2022-11-03T18:29:20Z"
+        },
+        {
+          "id": "1502.03419v1",
+          "title": "Relativistic Coulomb scattering of spinless bosons",
+          "authors": [
+            "M. G. Garcia",
+            "A. S. de Castro"
+          ],
+          "published": "2015-02-11T20:02:48Z"
+        },
+        {
+          "id": "1003.0330v1",
+          "title": "The impact of sharp screening on the Coulomb scattering problem in three dimensions",
+          "authors": [
+            "S L Yakovlev",
+            "M V Volkov",
+            "E Yarevsky",
+            "N Elander"
+          ],
+          "published": "2010-03-01T12:50:02Z"
+        },
+        {
+          "id": "1704.04305v3",
+          "title": "Prediction of deviations from the Rutherford formula for low-energy Coulomb scattering of wavepackets",
+          "authors": [
+            "Scott E. Hoffmann"
+          ],
+          "published": "2017-04-14T00:07:21Z"
+        },
+        {
+          "id": "2002.02047v1",
+          "title": "Measurability of Coulomb wavepacket scattering effects",
+          "authors": [
+            "Scott E. Hoffmann"
+          ],
+          "published": "2020-02-06T01:01:28Z"
+        },
+        {
+          "id": "2010.12459v2",
+          "title": "Unitarization of infinite-range forces: graviton-graviton scattering",
+          "authors": [
+            "Diego Blas",
+            "Jorge Martin Camalich",
+            "Jose Antonio Oller"
+          ],
+          "published": "2020-10-23T14:57:42Z"
+        }
+      ]
+    },
+    {
+      "observed": "2026-12-31",
+      "selection": "Articles cited in the theorem ledger",
+      "method": "arxiv_work_info",
+      "papers": [
+        {
+          "id": "2201.13310v2",
+          "title": "Lectures on entanglement in quantum field theory",
+          "authors": [
+            "Horacio Casini",
+            "Marina Huerta"
+          ],
+          "published": "2022-01-31T16:02:17Z"
+        },
+        {
+          "id": "quant-ph/0407116v1",
+          "title": "Bell-Type Quantum Field Theories",
+          "authors": [
+            "Detlef Duerr",
+            "Sheldon Goldstein",
+            "Roderich Tumulka",
+            "Nino Zanghi"
+          ],
+          "published": "2004-07-15T13:08:26Z"
+        },
+        {
+          "id": "1902.00967v2",
+          "title": "Lecture Notes on the Theory of Open Quantum Systems",
+          "authors": [
+            "Daniel A. Lidar"
+          ],
+          "published": "2019-02-03T21:09:32Z"
+        },
+        {
+          "id": "2510.05794v1",
+          "title": "Implementation of multiparticle quantum speed limits on observables",
+          "authors": [
+            "Rui-Heng Miao",
+            "Zhao-Di Liu",
+            "Chen-Xi Ning",
+            "Yu-Cong Hu",
+            "Hao Zhang",
+            "Chuan-Feng Li",
+            "Guang-Can Guo"
+          ],
+          "published": "2025-10-07T11:11:24Z"
+        },
+        {
+          "id": "2504.07931v2",
+          "title": "Quantum Speed Limit and Optimal Evolution Time in Driven-dissipative Systems",
+          "authors": [
+            "Sarfraj Fency",
+            "Riddhi Chatterjee",
+            "Rangeet Bhattacharyya"
+          ],
+          "published": "2025-04-10T17:46:43Z"
+        },
+        {
+          "id": "quant-ph/9504016v1",
+          "title": "The classical limit of quantum theory",
+          "authors": [
+            "R. F. Werner"
+          ],
+          "published": "1995-04-24T07:11:55Z"
+        },
+        {
+          "id": "1607.03236v3",
+          "title": "Sequential measurements, disturbance and property testing",
+          "authors": [
+            "Aram W. Harrow",
+            "Cedric Yen-Yu Lin",
+            "Ashley Montanaro"
+          ],
+          "published": "2016-07-12T06:23:54Z"
+        },
+        {
+          "id": "2404.11272v1",
+          "title": "Diagonalizing the Jaynes-Cummings Hamiltonian and Jaynes-Cummings coherent states",
+          "authors": [
+            "Stephen M. Barnett",
+            "Bryan J. Dalton"
+          ],
+          "published": "2024-04-17T11:23:32Z"
+        },
+        {
+          "id": "1809.07287v1",
+          "title": "A Physical Perspective on Control Points and Polar Forms: Bézier Curves, Angular Momentum and Harmonic Oscillators",
+          "authors": [
+            "Márton Vaitkus"
+          ],
+          "published": "2018-09-19T16:30:13Z"
+        },
+        {
+          "id": "2409.08032v2",
+          "title": "Near-optimal coherent state discrimination via continuously labelled non-Gaussian measurements",
+          "authors": [
+            "James Moran",
+            "Spiros Kechrimparis",
+            "Hyukjoon Kwon"
+          ],
+          "published": "2024-09-12T13:25:59Z"
+        },
+        {
+          "id": "0911.2201v1",
+          "title": "Quantum Zeno effect and dynamics",
+          "authors": [
+            "Paolo Facchi",
+            "Marilena Ligabò"
+          ],
+          "published": "2009-11-11T18:39:50Z"
+        },
+        {
+          "id": "1902.02110v6",
+          "title": "Classical and quantum speed limits",
+          "authors": [
+            "Katarzyna Bolonek-Lason",
+            "Joanna Gonera",
+            "Piotr Kosinski"
+          ],
+          "published": "2019-02-06T11:02:51Z"
+        },
+        {
+          "id": "quant-ph/0612187v1",
+          "title": "Perspectives on the quantum Zeno paradox",
+          "authors": [
+            "W. M. Itano"
+          ],
+          "published": "2006-12-21T18:04:38Z"
+        },
+        {
+          "id": "1506.01649v2",
+          "title": "Exploring the limits of quantum nonlocality with entangled photons",
+          "authors": [
+            "Bradley G. Christensen",
+            "Yeong-Cherng Liang",
+            "Nicolas Brunner",
+            "Nicolas Gisin",
+            "Paul G. Kwiat"
+          ],
+          "published": "2015-06-04T16:44:40Z"
+        },
+        {
+          "id": "0901.0534v3",
+          "title": "Simple pulses for elimination of leakage in weakly nonlinear qubits",
+          "authors": [
+            "F. Motzoi",
+            "J. M. Gambetta",
+            "P. Rebentrost",
+            "F. K. Wilhelm"
+          ],
+          "published": "2009-01-05T18:37:39Z"
+        },
+        {
+          "id": "quant-ph/0603175v3",
+          "title": "Bounds for the adiabatic approximation with applications to quantum computation",
+          "authors": [
+            "Sabine Jansen",
+            "Mary-Beth Ruskai",
+            "Ruedi Seiler"
+          ],
+          "published": "2006-03-20T17:07:32Z"
+        },
+        {
+          "id": "1608.08025v2",
+          "title": "Digital-analog quantum simulation of generalized Dicke models with superconducting circuits",
+          "authors": [
+            "Lucas Lamata"
+          ],
+          "published": "2016-08-29T12:42:26Z"
+        },
+        {
+          "id": "1605.03590v2",
+          "title": "Elucidating Reaction Mechanisms on Quantum Computers",
+          "authors": [
+            "Markus Reiher",
+            "Nathan Wiebe",
+            "Krysta M Svore",
+            "Dave Wecker",
+            "Matthias Troyer"
+          ],
+          "published": "2016-05-11T20:00:05Z"
+        },
+        {
+          "id": "2109.08033v2",
+          "title": "Bootstrap Method in Harmonic Oscillator",
+          "authors": [
+            "Yu Aikawa",
+            "Takeshi Morita",
+            "Kota Yoshimura"
+          ],
+          "published": "2021-09-16T14:54:32Z"
+        },
+        {
+          "id": "1303.0733v1",
+          "title": "Cavity Optomechanics",
+          "authors": [
+            "Markus Aspelmeyer",
+            "Tobias J. Kippenberg",
+            "Florian Marquardt"
+          ],
+          "published": "2013-03-04T15:43:13Z"
+        },
+        {
+          "id": "2401.10077v3",
+          "title": "On the locality of qubit encodings of local fermionic modes",
+          "authors": [
+            "Tommaso Guaita"
+          ],
+          "published": "2024-01-18T15:46:00Z"
+        },
+        {
+          "id": "2506.22310v1",
+          "title": "Trainability of Parametrised Linear Combinations of Unitaries",
+          "authors": [
+            "Nikhil Khatri",
+            "Stefan Zohren",
+            "Gabriel Matos"
+          ],
+          "published": "2025-06-27T15:20:00Z"
+        },
+        {
+          "id": "2505.05411v1",
+          "title": "Quantum Simulation of Dynamical Response Functions of Equilibrium States",
+          "authors": [
+            "Esther Cruz",
+            "Dominik S. Wild",
+            "Mari Carmen Bañuls",
+            "J. Ignacio Cirac"
+          ],
+          "published": "2025-05-08T16:52:11Z"
+        },
+        {
+          "id": "2509.25815v2",
+          "title": "Physically-Motivated Guiding States for Local Hamiltonians",
+          "authors": [
+            "Gabriel Waite",
+            "Karl Lin",
+            "Samuel J Elman",
+            "Michael J Bremner"
+          ],
+          "published": "2025-09-30T05:47:13Z"
+        },
+        {
+          "id": "hep-th/9302097v1",
+          "title": "An Introduction into the Feynman Path Integral",
+          "authors": [
+            "Christian Grosche"
+          ],
+          "published": "1993-02-20T14:14:00Z"
+        },
+        {
+          "id": "1007.1493v2",
+          "title": "A proof of the generalized second law for rapidly-evolving Rindler horizons",
+          "authors": [
+            "Aron C. Wall"
+          ],
+          "published": "2010-07-09T02:02:31Z"
+        },
+        {
+          "id": "1609.01287v2",
+          "title": "Holographic Entanglement Entropy",
+          "authors": [
+            "Mukund Rangamani",
+            "Tadashi Takayanagi"
+          ],
+          "published": "2016-09-05T20:00:02Z"
+        },
+        {
+          "id": "2402.10730v1",
+          "title": "Quantum switch as a thermodynamic resource in the context of passive states",
+          "authors": [
+            "Otavio A. D. Molitor",
+            "Łukasz Rudnicki"
+          ],
+          "published": "2024-02-16T14:47:41Z"
+        },
+        {
+          "id": "2510.08265v1",
+          "title": "Work distribution of quantum fields in static curved spacetimes",
+          "authors": [
+            "Rafael L. S. Costa",
+            "Marcos L. W. Basso",
+            "Jonas Maziero",
+            "Lucas C. Céleri"
+          ],
+          "published": "2025-10-09T14:20:59Z"
+        },
+        {
+          "id": "2409.04550v4",
+          "title": "Solving Free Fermion Problems on a Quantum Computer",
+          "authors": [
+            "Maarten Stroeks",
+            "Daan Lenterman",
+            "Barbara Terhal",
+            "Yaroslav Herasymenko"
+          ],
+          "published": "2024-09-06T18:25:03Z"
+        },
+        {
+          "id": "1511.07548v1",
+          "title": "An Invitation to Quantum Incompatibility",
+          "authors": [
+            "Teiko Heinosaari",
+            "Takayuki Miyadera",
+            "Mario Ziman"
+          ],
+          "published": "2015-11-24T02:59:43Z"
+        },
+        {
+          "id": "2509.11785v2",
+          "title": "Understanding Quantum Instruments Through the Analysis of $C^*$-Convexity and Their Marginals",
+          "authors": [
+            "B. V. Rajarama Bhat",
+            "Arghya Chongdar",
+            " Sruthymurali"
+          ],
+          "published": "2025-09-15T11:10:49Z"
+        },
+        {
+          "id": "quant-ph/9906023v3",
+          "title": "Classical interventions in quantum systems. I. The measuring process",
+          "authors": [
+            "Asher Peres"
+          ],
+          "published": "1999-06-07T14:42:05Z"
+        },
+        {
+          "id": "1412.2409v3",
+          "title": "Von Neumann Was Not a Quantum Bayesian",
+          "authors": [
+            "Blake C. Stacey"
+          ],
+          "published": "2014-12-07T22:52:57Z"
+        },
+        {
+          "id": "2604.01026v1",
+          "title": "Error bounds for splitting methods in unitary problems",
+          "authors": [
+            "Fernando Casas",
+            "Ander Murua"
+          ],
+          "published": "2026-04-01T15:33:05Z"
+        },
+        {
+          "id": "2512.04066v2",
+          "title": "Instantaneous Sobolev Regularization for Dissipative Bosonic Dynamics",
+          "authors": [
+            "Pablo Costa Rico",
+            "Paul Gondolf",
+            "Tim Möbus"
+          ],
+          "published": "2025-12-03T18:48:55Z"
+        },
+        {
+          "id": "2609.07464v1",
+          "title": "$L^p$ bounds for wave operators with critical electromagnetic potentials",
+          "authors": [
+            "Piero D'Ancona",
+            "Xitao Gao",
+            "Junyong Zhang"
+          ],
+          "published": "2026-09-07T13:16:13Z"
+        },
+        {
+          "id": "1910.13487v3",
+          "title": "Explicit Diagonalization of Pair Interaction Models",
+          "authors": [
+            "Yasumichi Matsuzawa",
+            "Itaru Sasaki",
+            "Kyosuke Usami"
+          ],
+          "published": "2019-10-29T19:20:37Z"
+        },
+        {
+          "id": "2406.02256v2",
+          "title": "Integrated density of states for the Poisson point interactions on $\\mathbf{R}^3$",
+          "authors": [
+            "Masahiro Kaminaga",
+            "Takuya Mine",
+            "Fumihiko Nakano"
+          ],
+          "published": "2024-06-04T12:22:10Z"
+        },
+        {
+          "id": "2604.16118v1",
+          "title": "Low-rank eigenvalue solvers for block-sparse matrix product states",
+          "authors": [
+            "Markus Bachmayr",
+            "Sebastian Krämer",
+            "Max Pfeffer"
+          ],
+          "published": "2026-04-17T14:54:05Z"
+        },
+        {
+          "id": "2402.11014v2",
+          "title": "Neural-network quantum states for many-body physics",
+          "authors": [
+            "Matija Medvidović",
+            "Javier Robledo Moreno"
+          ],
+          "published": "2024-02-16T19:00:01Z"
+        },
+        {
+          "id": "quant-ph/0305007v2",
+          "title": "Quantum Physics of Simple Optical Instruments",
+          "authors": [
+            "Ulf Leonhardt"
+          ],
+          "published": "2003-05-01T12:47:48Z"
+        },
+        {
+          "id": "1605.08506v3",
+          "title": "Generalized concurrence in boson sampling",
+          "authors": [
+            "Seungbeom Chin",
+            "Joonsuk Huh"
+          ],
+          "published": "2016-05-27T04:55:28Z"
+        },
+        {
+          "id": "2412.18664v2",
+          "title": "Laplace expansions and tree decompositions: A faster polytime algorithm for shallow nearest-neighbour Boson Sampling",
+          "authors": [
+            "Samo Novák",
+            "Raúl García-Patrón"
+          ],
+          "published": "2024-12-24T19:34:26Z"
+        },
+        {
+          "id": "1605.04316v2",
+          "title": "Locating the quantum critical point of the Bose-Hubbard model through singularities of simple observables",
+          "authors": [
+            "Mateusz Łącki",
+            "Bogdan Damski",
+            "Jakub Zakrzewski"
+          ],
+          "published": "2016-05-13T20:00:17Z"
+        },
+        {
+          "id": "2005.00314v3",
+          "title": "Thermal bosons in 3d optical lattices via tensor networks",
+          "authors": [
+            "Saeed S. Jahromi",
+            "Roman Orus"
+          ],
+          "published": "2020-05-01T11:11:41Z"
+        },
+        {
+          "id": "2406.07305v1",
+          "title": "No-broadcasting characterizes operational contextuality",
+          "authors": [
+            "Pauli Jokinen",
+            "Mirjam Weilenmann",
+            "Martin Plávala",
+            "Juha-Pekka Pellonpää",
+            "Jukka Kiukas",
+            "Roope Uola"
+          ],
+          "published": "2024-06-11T14:33:06Z"
+        },
+        {
+          "id": "2109.00548v2",
+          "title": "Quantum Many-Body Scars and Hilbert Space Fragmentation: A Review of Exact Results",
+          "authors": [
+            "Sanjay Moudgalya",
+            "B. Andrei Bernevig",
+            "Nicolas Regnault"
+          ],
+          "published": "2021-09-01T18:00:02Z"
+        },
+        {
+          "id": "2307.16327v1",
+          "title": "Properties of Sequential Products",
+          "authors": [
+            "Stanley Gudder"
+          ],
+          "published": "2023-07-30T21:48:07Z"
+        },
+        {
+          "id": "0807.4878v1",
+          "title": "Introduction to Hubbard Model and Exact Diagonalization",
+          "authors": [
+            "S. A. Jafari"
+          ],
+          "published": "2008-07-30T15:02:05Z"
+        },
+        {
+          "id": "2307.15177v2",
+          "title": "Assessing quantum dot SWAP gate fidelity using tensor network methods",
+          "authors": [
+            "Jacob R. Taylor",
+            "Nathan L. Foulk",
+            "Sankar Das Sarma"
+          ],
+          "published": "2023-07-27T20:11:51Z"
+        },
+        {
+          "id": "2111.15591v1",
+          "title": "The Deep Space Quantum Link: Prospective Fundamental Physics Experiments using Long-Baseline Quantum Optics",
+          "authors": [
+            "Makan Mohageg",
+            "Luca Mazzarella",
+            "Dmitry V. Strekalov",
+            "Nan Yu",
+            "Aileen Zhai",
+            "Spencer Johnson",
+            "Charis Anastopoulos",
+            "Jason Gallicchio",
+            "Bei Lok Hu",
+            "Thomas Jennewein",
+            "Shih-Yuin Lin",
+            "Alexander Ling",
+            "Christoph Marquardt",
+            "Matthias Meister",
+            "Albert Roura",
+            "Lisa Wörner",
+            "Wolfgang P. Schleich",
+            "Raymond Newell",
+            "Christian Schubert",
+            "Giuseppe Vallone",
+            "Paolo Villoresi",
+            "Paul Kwiat"
+          ],
+          "published": "2021-11-30T17:35:05Z"
+        }
+      ]
+    },
+    {
+      "observed": "2026-12-31",
+      "selection": "Article IDs proposed in the citation review",
+      "method": "arxiv_work_info",
+      "papers": [
+        {
+          "id": "0707.0401v3",
+          "title": "J.S. Bell's Concept of Local Causality",
+          "authors": [
+            "Travis Norsen"
+          ],
+          "published": "2007-07-03T12:21:19Z"
+        },
+        {
+          "id": "1810.09934v3",
+          "title": "Inflationary Cosmology: From Theory to Observations",
+          "authors": [
+            "J. Alberto Vazquez",
+            "Luis E. Padilla",
+            "Tonatiuh Matos"
+          ],
+          "published": "2018-10-10T06:38:16Z"
+        },
+        {
+          "id": "2405.12288v2",
+          "title": "Dynamical suppression of many-body non-Hermitian skin effect in Anyonic systems",
+          "authors": [
+            "Yi Qin",
+            "Ching Hua Lee",
+            "Linhu Li"
+          ],
+          "published": "2024-05-20T18:00:12Z"
+        },
+        {
+          "id": "hep-ph/0109166v1",
+          "title": "Particle Physics Experiments at JLC",
+          "authors": [
+            " ACFA Linear Collider Working Group"
+          ],
+          "published": "2001-09-19T13:57:08Z"
+        },
+        {
+          "id": "quant-ph/0006043v2",
+          "title": "Hidden-variable theorems for real experiments",
+          "authors": [
+            "Christoph Simon",
+            "Caslav Brukner",
+            "Anton Zeilinger"
+          ],
+          "published": "2000-06-08T18:31:46Z"
+        },
+        {
+          "id": "0811.0810v2",
+          "title": "De Broglie-Bohm Pilot-Wave Theory: Many Worlds in Denial?",
+          "authors": [
+            "Antony Valentini"
+          ],
+          "published": "2008-11-05T20:34:46Z"
+        },
+        {
+          "id": "1503.06237v2",
+          "title": "Holographic quantum error-correcting codes: Toy models for the bulk/boundary correspondence",
+          "authors": [
+            "Fernando Pastawski",
+            "Beni Yoshida",
+            "Daniel Harlow",
+            "John Preskill"
+          ],
+          "published": "2015-03-20T21:56:06Z"
+        },
+        {
+          "id": "1503.08825v1",
+          "title": "Comments on the Necessity and Implications of State-Dependence in the Black Hole Interior",
+          "authors": [
+            "Kyriakos Papadodimas",
+            "Suvrat Raju"
+          ],
+          "published": "2015-03-30T20:00:23Z"
+        },
+        {
+          "id": "1504.05537v2",
+          "title": "Longitudinal nonlocality in the string S-matrix",
+          "authors": [
+            "Matthew Dodelson",
+            "Eva Silverstein"
+          ],
+          "published": "2015-04-21T18:27:38Z"
+        },
+        {
+          "id": "1504.05536v1",
+          "title": "String-theoretic breakdown of effective field theory near black hole horizons",
+          "authors": [
+            "Matthew Dodelson",
+            "Eva Silverstein"
+          ],
+          "published": "2015-04-21T18:27:36Z"
+        },
+        {
+          "id": "1505.05515v1",
+          "title": "Integral Geometry and Holography",
+          "authors": [
+            "Bartlomiej Czech",
+            "Lampros Lamprou",
+            "Samuel McCandlish",
+            "James Sully"
+          ],
+          "published": "2015-05-20T20:01:13Z"
+        },
+        {
+          "id": "1505.07839v1",
+          "title": "The Holographic Entropy Cone",
+          "authors": [
+            "Ning Bao",
+            "Sepehr Nezami",
+            "Hirosi Ooguri",
+            "Bogdan Stoica",
+            "James Sully",
+            "Michael Walter"
+          ],
+          "published": "2015-05-28T20:01:24Z"
+        },
+        {
+          "id": "1506.01337v2",
+          "title": "Violations of the Born rule in cool state-dependent horizons",
+          "authors": [
+            "Donald Marolf",
+            "Joseph Polchinski"
+          ],
+          "published": "2015-06-03T18:00:56Z"
+        },
+        {
+          "id": "1506.06195v1",
+          "title": "Mutual information and the F-theorem",
+          "authors": [
+            "Horacio Casini",
+            "Marina Huerta",
+            "Robert C. Myers",
+            "Alexandre Yale"
+          ],
+          "published": "2015-06-20T02:33:54Z"
+        },
+        {
+          "id": "1508.00897v2",
+          "title": "Canonical Energy is Quantum Fisher Information",
+          "authors": [
+            "Nima Lashkari",
+            "Mark Van Raamsdonk"
+          ],
+          "published": "2015-08-04T20:05:15Z"
+        },
+        {
+          "id": "1511.05179v2",
+          "title": "Shape Dependence of Entanglement Entropy in Conformal Field Theories",
+          "authors": [
+            "Thomas Faulkner",
+            "Robert G. Leigh",
+            "Onkar Parrikar"
+          ],
+          "published": "2015-11-16T21:10:43Z"
+        },
+        {
+          "id": "1601.01694v3",
+          "title": "Holographic duality from random tensor networks",
+          "authors": [
+            "Patrick Hayden",
+            "Sepehr Nezami",
+            "Xiao-Liang Qi",
+            "Nathaniel Thomas",
+            "Michael Walter",
+            "Zhao Yang"
+          ],
+          "published": "2016-01-07T21:00:25Z"
+        },
+        {
+          "id": "1601.05416v3",
+          "title": "Reconstruction of Bulk Operators within the Entanglement Wedge in Gauge-Gravity Duality",
+          "authors": [
+            "Xi Dong",
+            "Daniel Harlow",
+            "Aron C. Wall"
+          ],
+          "published": "2016-01-20T21:00:01Z"
+        },
+        {
+          "id": "1604.03110v2",
+          "title": "A Stereoscopic Look into the Bulk",
+          "authors": [
+            "Bartlomiej Czech",
+            "Lampros Lamprou",
+            "Samuel McCandlish",
+            "Benjamin Mosk",
+            "James Sully"
+          ],
+          "published": "2016-04-11T20:00:02Z"
+        },
+        {
+          "id": "1605.01075v1",
+          "title": "Gravitational Positive Energy Theorems from Information Inequalities",
+          "authors": [
+            "Nima Lashkari",
+            "Jennifer Lin",
+            "Hirosi Ooguri",
+            "Bogdan Stoica",
+            "Mark Van Raamsdonk"
+          ],
+          "published": "2016-05-03T20:11:55Z"
+        },
+        {
+          "id": "1605.09396v2",
+          "title": "Entanglement Entropy and Duality",
+          "authors": [
+            "Djordje Radicevic"
+          ],
+          "published": "2016-05-30T20:00:32Z"
+        },
+        {
+          "id": "1606.03307v2",
+          "title": "Entanglement, Holography and Causal Diamonds",
+          "authors": [
+            "Jan de Boer",
+            "Felix M. Haehl",
+            "Michal P. Heller",
+            "Robert C. Myers"
+          ],
+          "published": "2016-06-10T13:09:10Z"
+        },
+        {
+          "id": "1607.00390v2",
+          "title": "The g-theorem and quantum information theory",
+          "authors": [
+            "Horacio Casini",
+            "Ignacio Salazar Landea",
+            "Gonzalo Torroba"
+          ],
+          "published": "2016-07-01T20:00:11Z"
+        },
+        {
+          "id": "1607.03901v2",
+          "title": "The Ryu-Takayanagi Formula from Quantum Error Correction",
+          "authors": [
+            "Daniel Harlow"
+          ],
+          "published": "2016-07-13T20:00:02Z"
+        },
+        {
+          "id": "1607.07506v1",
+          "title": "Deriving covariant holographic entanglement",
+          "authors": [
+            "Xi Dong",
+            "Aitor Lewkowycz",
+            "Mukund Rangamani"
+          ],
+          "published": "2016-07-25T23:40:52Z"
+        },
+        {
+          "id": "1608.02040v2",
+          "title": "A Toy Model of Entwinement",
+          "authors": [
+            "Jennifer Lin"
+          ],
+          "published": "2016-08-05T23:15:57Z"
+        },
+        {
+          "id": "1608.05101v3",
+          "title": "On entanglement spreading in chaotic systems",
+          "authors": [
+            "Márk Mezei",
+            "Douglas Stanford"
+          ],
+          "published": "2016-08-17T20:54:24Z"
+        },
+        {
+          "id": "1706.00023v3",
+          "title": "Low Depth Quantum Simulation of Electronic Structure",
+          "authors": [
+            "Ryan Babbush",
+            "Nathan Wiebe",
+            "Jarrod McClean",
+            "James McClain",
+            "Hartmut Neven",
+            "Garnet Kin-Lic Chan"
+          ],
+          "published": "2017-05-31T18:00:26Z"
+        },
+        {
+          "id": "quant-ph/0011046v2",
+          "title": "Quantum Algorithmic Entropy",
+          "authors": [
+            "Peter Gacs"
+          ],
+          "published": "2000-11-12T20:22:12Z"
+        },
+        {
+          "id": "quant-ph/0507223v1",
+          "title": "Generalized concurrence and limits of separability for two qutrits",
+          "authors": [
+            "César Herreño-Fierro",
+            "J. R. Luthra"
+          ],
+          "published": "2005-07-22T20:17:26Z"
+        },
+        {
+          "id": "quant-ph/0001106v1",
+          "title": "Quantum Computation by Adiabatic Evolution",
+          "authors": [
+            "Edward Farhi",
+            "Jeffrey Goldstone",
+            "Sam Gutmann",
+            "Michael Sipser"
+          ],
+          "published": "2000-01-28T22:12:03Z"
+        },
+        {
+          "id": "cond-mat/0211635v1",
+          "title": "Conductance of a hydrogen molecule",
+          "authors": [
+            "J. Heurich",
+            "F. Pauly",
+            "J. C. Cuevas",
+            "W. Wenzel",
+            "Gerd Schoen"
+          ],
+          "published": "2002-11-27T18:08:30Z"
+        },
+        {
+          "id": "2307.11071v2",
+          "title": "KAM, Lyapunov exponents, and the Spectral Dichotomy for typical one-frequency Schrodinger operators",
+          "authors": [
+            "Artur Avila"
+          ],
+          "published": "2023-07-20T17:53:20Z"
+        },
+        {
+          "id": "0804.2509v1",
+          "title": "Infinite size density matrix renormalization group, revisited",
+          "authors": [
+            "I. P. McCulloch"
+          ],
+          "published": "2008-04-16T19:02:06Z"
+        },
+        {
+          "id": "1601.02165v1",
+          "title": "Z$_{2}$ spin liquid phase on the kagome lattice: a new saddle point",
+          "authors": [
+            "Tao Li"
+          ],
+          "published": "2016-01-09T23:15:55Z"
+        },
+        {
+          "id": "2106.12627v4",
+          "title": "Provably efficient machine learning for quantum many-body problems",
+          "authors": [
+            "Hsin-Yuan Huang",
+            "Richard Kueng",
+            "Giacomo Torlai",
+            "Victor V. Albert",
+            "John Preskill"
+          ],
+          "published": "2021-06-23T18:52:44Z"
+        },
+        {
+          "id": "1902.04057v3",
+          "title": "Deep autoregressive models for the efficient variational simulation of many-body quantum systems",
+          "authors": [
+            "Or Sharir",
+            "Yoav Levine",
+            "Noam Wies",
+            "Giuseppe Carleo",
+            "Amnon Shashua"
+          ],
+          "published": "2019-02-11T18:58:39Z"
+        },
+        {
+          "id": "2604.24337v3",
+          "title": "New non-Euclidean neural quantum states from hyperbolic Lorentz recurrent architectures",
+          "authors": [
+            "H. L. Dao"
+          ],
+          "published": "2026-04-27T11:27:32Z"
+        },
+        {
+          "id": "quant-ph/0607151v1",
+          "title": "The sum-over-histories formulation of quantum computing",
+          "authors": [
+            "Ben Rudiak-Gould"
+          ],
+          "published": "2006-07-21T12:41:58Z"
+        },
+        {
+          "id": "cond-mat/0201100v1",
+          "title": "Ultracold dipolar gases - a challenge for experiments and theory",
+          "authors": [
+            "M. Baranov",
+            "L. Dobrek",
+            "K. Goral",
+            "L. Santos",
+            "M. Lewenstein"
+          ],
+          "published": "2002-01-08T20:16:39Z"
+        }
+      ]
+    },
+    {
+      "observed": "2026-12-31",
+      "selection": "Lindblad dynamics and scattering theory",
+      "method": "arxiv_work_info",
+      "papers": [
+        {
+          "id": "1204.2016v1",
+          "title": "Simple Derivation of the Lindblad Equation",
+          "authors": [
+            "Philip Pearle"
+          ],
+          "published": "2012-04-10T00:28:19Z"
+        },
+        {
+          "id": "1612.09512v3",
+          "title": "Efficient Quantum Algorithms for Simulating Lindblad Evolution",
+          "authors": [
+            "Richard Cleve",
+            "Chunhao Wang"
+          ],
+          "published": "2016-12-30T15:57:09Z"
+        },
+        {
+          "id": "2408.13601v1",
+          "title": "Full- and low-rank exponential Euler integrators for the Lindblad equation",
+          "authors": [
+            "Hao Chen",
+            "Alfio Borzì",
+            "Denis Janković",
+            "Jean-Gabriel Hartmann",
+            "Paul-Antoine Hervieux"
+          ],
+          "published": "2024-08-24T15:11:28Z"
+        },
+        {
+          "id": "2501.09607v6",
+          "title": "A posteriori error estimates for the Lindblad master equation",
+          "authors": [
+            "Paul-Louis Etienney",
+            "Rémi Robin",
+            "Pierre Rouchon"
+          ],
+          "published": "2025-01-16T15:26:06Z"
+        },
+        {
+          "id": "2606.28054v3",
+          "title": "Static features from mixing in short- and long-range Lindbladians: Markov property and correlations",
+          "authors": [
+            "Paul Rosa-Ruiz",
+            "Matteo Scandi",
+            "Ángela Capel",
+            "Álvaro M. Alhambra"
+          ],
+          "published": "2026-06-26T12:56:57Z"
+        },
+        {
+          "id": "2504.04883v2",
+          "title": "How Far do Lindbladians Go?",
+          "authors": [
+            "Jihong Cai",
+            "Advith Govindarajan",
+            "Marius Junge"
+          ],
+          "published": "2025-04-07T09:48:16Z"
+        },
+        {
+          "id": "2205.13204v1",
+          "title": "Scattering Theory in Quantum Mechanical Problems",
+          "authors": [
+            "Dmitri Yafaev"
+          ],
+          "published": "2022-05-26T07:44:02Z"
+        }
+      ]
+    }
+  ],
+  "missing_citation_checks": [
+    {
+      "observed": "2026-12-31",
+      "requested": "0701.0401",
+      "status": "error",
+      "message": "Paper not found",
+      "method": "arxiv_work_info",
+      "proposed_id": "0707.0401"
+    },
+    {
+      "observed": "2026-12-31",
+      "requested": "hep-ex/0109166",
+      "status": "error",
+      "message": "Paper not found",
+      "method": "arxiv_work_info",
+      "proposed_id": "hep-ph/0109166"
+    },
+    {
+      "observed": "2026-12-31",
+      "requested": "quant-ph/0811081",
+      "status": "error",
+      "message": "Paper not found",
+      "method": "arxiv_work_info",
+      "proposed_id": "0811.0810"
+    }
+  ]
+}

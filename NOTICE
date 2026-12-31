@@ -1,0 +1,13 @@
+Quantum mechanics in Lean 4
+
+The original code and documentation are licensed under Apache-2.0.
+The files QM/Coulomb/SharpBound.lean and QM/Coulomb/Fischer.lean include
+adaptations of work by Daniel Leonforte, Copyright (c) 2026 Daniel Leonforte.
+Their headers identify the changes and the upstream Physlib sources.
+See third_party/Physlib-LICENSE and https://github.com/leanprover-community/physlib.
+
+Third-party papers, books and datasets referenced by the manifests retain
+their own terms. A citation, digest or download link grants no additional
+permission to redistribute a source. The sample catalog uses original text
+for its search fixtures. The article titles, authors and identifiers refer
+to the cited works.

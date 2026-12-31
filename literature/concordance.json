@@ -1,0 +1,676 @@
+{
+  "inventory_sha256": "75948e0d928d40616f7001baf11727b3c11165f64407744366ea75473f08f67c",
+  "readings": [
+    {
+      "id": "hydrogen-levels",
+      "title": "Hydrogen energies",
+      "sections": [
+        {
+          "edition": "dirac4",
+          "chapter": 6,
+          "section": 39,
+          "cue": "hydrogen"
+        },
+        {
+          "edition": "shankar2",
+          "chapter": 13,
+          "section": 1,
+          "cue": "hydrogen"
+        },
+        {
+          "edition": "landau3",
+          "chapter": 5,
+          "section": 5,
+          "cue": "hydrogen"
+        }
+      ],
+      "hypotheses": "Use the spinless three-dimensional Coulomb model. The principal number is N = n + 1 with n natural. The negative-energy and eigenvalue statements require attractive coupling k > 0.",
+      "result": "The values −Ry/N² exhaust the point spectrum of the self-adjoint Hamiltonian. Every nonnegative energy is in its continuous spectrum.",
+      "scope": "The energy formula gives the candidate values. A complete family at fixed energy excludes additional eigenstates. The nonnegative result includes zero and makes no assertion about absolute continuity.",
+      "declarations": [
+        {
+          "name": "QM.Coulomb.energy_formula",
+          "module": "QM.Coulomb.Hydrogen",
+          "signature": "QM.Coulomb.energy_formula : ∀ (H : QuantumMechanics.HydrogenAtom 3) (n : ℕ), H.energyLevel n = -H.rydbergEnergy / (↑n + 1) ^ 2"
+        },
+        {
+          "name": "QM.Coulomb.energy_negative",
+          "module": "QM.Coulomb.Hydrogen",
+          "signature": "QM.Coulomb.energy_negative : ∀ (H : QuantumMechanics.HydrogenAtom 3), 0 < H.k → ∀ (n : ℕ), H.energyLevel n < 0"
+        },
+        {
+          "name": "QM.Coulomb.level_mem_pointSpectrum",
+          "module": "QM.Coulomb.Ground",
+          "signature": "QM.Coulomb.level_mem_pointSpectrum : ∀ (H : QuantumMechanics.HydrogenAtom 3), 0 < H.k → ∀ (n : ℕ), ↑(H.energyLevel n) ∈ (QM.Coulomb.hamiltonian H).pointSpectrum"
+        },
+        {
+          "name": "QM.Coulomb.point_spectrum",
+          "module": "QM.Coulomb.Quantization",
+          "signature": "QM.Coulomb.point_spectrum : ∀ (H : QuantumMechanics.HydrogenAtom 3), 0 < H.k → (QM.Coulomb.hamiltonian H).pointSpectrum = Set.range fun n => ↑(H.energyLevel n)"
+        },
+        {
+          "name": "QM.Coulomb.nonnegative_continuous",
+          "module": "QM.Coulomb.ScatteringSpectrum",
+          "signature": "QM.Coulomb.nonnegative_continuous : ∀ (H : QuantumMechanics.HydrogenAtom 3) {E : ℝ}, 0 < H.k → 0 ≤ E → ↑E ∈ (QM.Coulomb.hamiltonian H).continuousSpectrum"
+        }
+      ]
+    },
+    {
+      "id": "hydrogen-multiplicity",
+      "title": "Hydrogen degeneracy",
+      "sections": [
+        {
+          "edition": "shankar2",
+          "chapter": 13,
+          "section": 2,
+          "cue": "hydrogen"
+        }
+      ],
+      "hypotheses": "Take the spinless three-dimensional Coulomb Hamiltonian with k > 0. Use distinct natural indices when comparing levels.",
+      "result": "At principal number N = n + 1 the full eigenspace at −Ry/N² is the span of the explicit orbital modes and has complex dimension N². Distinct levels are orthogonal and the ground state is simple.",
+      "scope": "Constructing the modes gives a lower bound. The exhaustion argument and orthogonal decomposition give equality, with spin omitted.",
+      "declarations": [
+        {
+          "name": "QM.Coulomb.bound_subspace",
+          "module": "QM.Coulomb.Hydrogen",
+          "signature": "QM.Coulomb.bound_subspace : ∀ (H : QuantumMechanics.HydrogenAtom 3), 0 < H.k → ∀ (n : ℕ), ∃ V, Module.finrank ℂ ↥V = (n + 1) ^ 2 ∧ ∀ v ∈ V, ∃ (hv : v ∈ (QM.Coulomb.hamiltonian H).domain), ↑(QM.Coulomb.hamiltonian H) ⟨v, hv⟩ = ↑(H.energyLevel n) • v"
+        },
+        {
+          "name": "QM.Coulomb.levels_orthogonal",
+          "module": "QM.Coulomb.Hydrogen",
+          "signature": "QM.Coulomb.levels_orthogonal : ∀ (H : QuantumMechanics.HydrogenAtom 3), 0 < H.k → ∀ {n m : ℕ}, n ≠ m → ∀ (v w : ↥(QM.Coulomb.hamiltonian H).domain), ↑(QM.Coulomb.hamiltonian H) v = ↑(H.energyLevel n) • ↑v → ↑(QM.Coulomb.hamiltonian H) w = ↑(H.energyLevel m) • ↑w → inner ℂ ↑v ↑w = 0"
+        },
+        {
+          "name": "QM.Coulomb.eigenspace_eq_modes",
+          "module": "QM.Coulomb.Multiplicity",
+          "signature": "QM.Coulomb.eigenspace_eq_modes : ∀ (H : QuantumMechanics.HydrogenAtom 3) (hk : 0 < H.k) (n : ℕ), QM.Coulomb.eigenspace H (H.energyLevel n) = QM.Coulomb.modeSpan H hk n"
+        },
+        {
+          "name": "QM.Coulomb.multiplicity",
+          "module": "QM.Coulomb.Multiplicity",
+          "signature": "QM.Coulomb.multiplicity : ∀ (H : QuantumMechanics.HydrogenAtom 3), 0 < H.k → ∀ (n : ℕ), Module.finrank ℂ ↥(QM.Coulomb.eigenspace H (H.energyLevel n)) = (n + 1) ^ 2"
+        },
+        {
+          "name": "QM.Coulomb.ground_simple",
+          "module": "QM.Coulomb.Multiplicity",
+          "signature": "QM.Coulomb.ground_simple : ∀ (H : QuantumMechanics.HydrogenAtom 3), 0 < H.k → Module.finrank ℂ ↥(QM.Coulomb.eigenspace H (-H.rydbergEnergy)) = 1"
+        }
+      ]
+    },
+    {
+      "id": "hydrogen-ground",
+      "title": "Hydrogen ground energy and the variational principle",
+      "sections": [
+        {
+          "edition": "shankar2",
+          "chapter": 13,
+          "section": 1,
+          "cue": "hydrogen"
+        },
+        {
+          "edition": "landau3",
+          "chapter": 5,
+          "section": 5,
+          "cue": "hydrogen"
+        }
+      ],
+      "hypotheses": "Use k > 0 and the self-adjoint closure on L²(ℝ³). Trial states for the numerical range are unit vectors in its operator domain.",
+      "result": "The minimum expectation and the least point of the real spectrum both equal −Ry.",
+      "scope": "This strengthens the lowest entry of the textbook level formula by bounding arbitrary domain vectors. It uses no assumption that the listed bound states span the space.",
+      "declarations": [
+        {
+          "name": "QM.Coulomb.ground_variational",
+          "module": "QM.Coulomb.Ground",
+          "signature": "QM.Coulomb.ground_variational : ∀ (H : QuantumMechanics.HydrogenAtom 3), 0 < H.k → IsLeast (LinearPMap.IsSymmetric.realNumericalRange (QM.Coulomb.hamiltonian H)) (-H.rydbergEnergy)"
+        },
+        {
+          "name": "QM.Coulomb.ground_spectrum",
+          "module": "QM.Coulomb.Ground",
+          "signature": "QM.Coulomb.ground_spectrum : ∀ (H : QuantumMechanics.HydrogenAtom 3), 0 < H.k → IsLeast {E | ↑E ∈ (QM.Coulomb.hamiltonian H).spectrum} (-H.rydbergEnergy)"
+        }
+      ]
+    },
+    {
+      "id": "stationary",
+      "title": "Stationary states and sharp energy",
+      "sections": [
+        {
+          "edition": "dirac4",
+          "chapter": 5,
+          "section": 29,
+          "cue": "evolution"
+        }
+      ],
+      "hypotheses": "Let H be self-adjoint on a complex Hilbert space. The evolution statement takes an eigenvector in the domain, real E and positive ℏ. The law statement starts with a unit vector.",
+      "result": "An energy eigenvector evolves by a phase. The energy distribution is the unit point mass at E exactly when the state is a domain eigenvector at E.",
+      "scope": "The converse derives domain membership from the probability law. It does not assign a normalized state to a generalized eigenfunction.",
+      "declarations": [
+        {
+          "name": "QM.Spectral.evolve_eigenvector",
+          "module": "QM.Energy",
+          "signature": "@QM.Spectral.evolve_eigenvector : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [inst_2 : CompleteSpace H] (T : H →ₗ.[ℂ] H) (sa : IsSelfAdjoint T) (h : QM.Hbar) (x : ↥T.domain) (E : ℝ), ↑T x = ↑E • ↑x → ∀ (t : ℝ), (QM.Spectral.evolve T sa h t) ↑x = QM.Spectral.phase h E t • ↑x"
+        },
+        {
+          "name": "QM.Spectral.law_dirac_iff",
+          "module": "QM.Energy",
+          "signature": "@QM.Spectral.law_dirac_iff : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [inst_2 : CompleteSpace H] (T : H →ₗ.[ℂ] H) (sa : IsSelfAdjoint T) (x : H) (hx : ‖x‖ = 1) (E : ℝ), ↑(QM.Spectral.energyLaw T sa x hx) = MeasureTheory.Measure.dirac E ↔ ∃ (h : x ∈ T.domain), ↑T ⟨x, h⟩ = ↑E • x"
+        }
+      ]
+    },
+    {
+      "id": "free",
+      "title": "Free particle on the line",
+      "sections": [
+        {
+          "edition": "dirac4",
+          "chapter": 5,
+          "section": 30,
+          "cue": "free particle"
+        },
+        {
+          "edition": "shankar2",
+          "chapter": 5,
+          "section": 1,
+          "cue": "free particle"
+        }
+      ],
+      "hypotheses": "Use L²(ℝ) with positive mass and ℏ. Applying momentum twice requires the vector and its first momentum image to be in the momentum domain.",
+      "result": "The Hamiltonian has exactly this domain and acts as P²/(2m). Its spectrum and continuous spectrum are both [0,∞).",
+      "scope": "The continuous-spectrum statement includes zero. The result concerns the full line, with no confining boundaries.",
+      "declarations": [
+        {
+          "name": "QM.Wave.FreeParticle.mem_hamiltonian_iff_momentum_sq",
+          "module": "QM.Wave.Kinetic",
+          "signature": "QM.Wave.FreeParticle.mem_hamiltonian_iff_momentum_sq : ∀ (P : QM.Wave.FreeParticle) (ψ : ↥QM.Wave.Hilbert), ψ ∈ P.hamiltonian.op.domain ↔ ∃ (hψ : ψ ∈ P.momentumOperator.domain), ↑P.momentumOperator ⟨ψ, hψ⟩ ∈ P.momentumOperator.domain"
+        },
+        {
+          "name": "QM.Wave.FreeParticle.hamiltonian_eq_momentum_sq",
+          "module": "QM.Wave.Kinetic",
+          "signature": "QM.Wave.FreeParticle.hamiltonian_eq_momentum_sq : ∀ (P : QM.Wave.FreeParticle) {ψ : ↥QM.Wave.Hilbert} (hψ : ψ ∈ P.momentumOperator.domain) (h₂ : ↑P.momentumOperator ⟨ψ, hψ⟩ ∈ P.momentumOperator.domain), ↑P.hamiltonian.op ⟨ψ, ⋯⟩ = (↑(2 * P.mass))⁻¹ • ↑P.momentumOperator ⟨↑P.momentumOperator ⟨ψ, hψ⟩, h₂⟩"
+        },
+        {
+          "name": "QM.Wave.FreeParticle.hamiltonian_spectrum",
+          "module": "QM.Wave.ContinuousSpectrum",
+          "signature": "QM.Wave.FreeParticle.hamiltonian_spectrum : ∀ (P : QM.Wave.FreeParticle), P.hamiltonian.op.spectrum = Complex.ofReal '' Set.Ici 0"
+        },
+        {
+          "name": "QM.Wave.FreeParticle.hamiltonian_continuousSpectrum",
+          "module": "QM.Wave.ContinuousSpectrum",
+          "signature": "QM.Wave.FreeParticle.hamiltonian_continuousSpectrum : ∀ (P : QM.Wave.FreeParticle), P.hamiltonian.op.continuousSpectrum = Complex.ofReal '' Set.Ici 0"
+        }
+      ]
+    },
+    {
+      "id": "well",
+      "title": "Infinite square well",
+      "sections": [
+        {
+          "edition": "shankar2",
+          "chapter": 5,
+          "section": 2,
+          "cue": "square well"
+        }
+      ],
+      "hypotheses": "Let the interval have length L > 0, with positive mass m and ℏ. The wall statement takes a vector in the Hamiltonian domain.",
+      "result": "The spectrum consists of the simple levels ℏ²π²(n+1)²/(2mL²). Each domain vector has a C¹ representative vanishing at both walls.",
+      "scope": "Pointwise wall values refer to this representative. The underlying L² vector is an equivalence class.",
+      "declarations": [
+        {
+          "name": "QM.Wave.Well.energy_formula",
+          "module": "QM.Wave.Well",
+          "signature": "QM.Wave.Well.energy_formula : ∀ (Q : QM.Wave.Well) (n : ℕ), Q.energy n = Q.hbar ^ 2 * Real.pi ^ 2 * (↑n + 1) ^ 2 / (2 * Q.mass * Q.length ^ 2)"
+        },
+        {
+          "name": "QM.Wave.Well.dirichlet",
+          "module": "QM.Wave.Dirichlet",
+          "signature": "QM.Wave.Well.dirichlet : ∀ (Q : QM.Wave.Well) (ψ : ↥Q.hamiltonian.op.domain), ∃ f, ContDiff ℝ 1 f ∧ ↑↑↑ψ =ᵐ[Q.measure] f ∧ f 0 = 0 ∧ f Q.length = 0"
+        },
+        {
+          "name": "QM.Wave.Well.eigenspace_simple",
+          "module": "QM.Wave.Well",
+          "signature": "QM.Wave.Well.eigenspace_simple : ∀ (Q : QM.Wave.Well) (n : ℕ) (ψ : ↥Q.hamiltonian.op.domain), ↑Q.hamiltonian.op ψ = ↑(Q.energy n) • ↑ψ → ↑ψ = inner ℂ (Q.vector n) ↑ψ • Q.vector n"
+        },
+        {
+          "name": "QM.Wave.Well.spectrum",
+          "module": "QM.Wave.Spectrum",
+          "signature": "QM.Wave.Well.spectrum : ∀ (Q : QM.Wave.Well), Q.hamiltonian.op.spectrum = Set.range fun n => ↑(Q.energy n)"
+        }
+      ]
+    },
+    {
+      "id": "oscillator",
+      "title": "Harmonic oscillator",
+      "sections": [
+        {
+          "edition": "dirac4",
+          "chapter": 6,
+          "section": 34,
+          "cue": "oscillator"
+        },
+        {
+          "edition": "shankar2",
+          "chapter": 7,
+          "section": 3,
+          "cue": "oscillator"
+        },
+        {
+          "edition": "shankar2",
+          "chapter": 7,
+          "section": 4,
+          "cue": "oscillator"
+        },
+        {
+          "edition": "landau3",
+          "chapter": 3,
+          "section": 7,
+          "cue": "commutation and uncertainty"
+        }
+      ],
+      "hypotheses": "Take a one-dimensional oscillator with positive mass, ℏ and frequency ω. The zero-point bound requires a normalized vector in the Hamiltonian domain.",
+      "result": "The energy basis gives a simple spectrum ℏω(n+½). Every allowed expectation is at least ℏω/2.",
+      "scope": "The Lean Hamiltonian is defined through the energy basis. Both coordinate and energy-basis treatments motivate the spectral statements.",
+      "declarations": [
+        {
+          "name": "QM.Wave.Oscillator.eigenvalue_iff",
+          "module": "QM.Wave.Oscillator",
+          "signature": "QM.Wave.Oscillator.eigenvalue_iff : ∀ (Q : QM.Wave.Oscillator) (z : ℂ), (∃ ψ, ↑ψ ≠ 0 ∧ ↑Q.hamiltonian.op ψ = z • ↑ψ) ↔ ∃ n, ↑(Q.energy n) = z"
+        },
+        {
+          "name": "QM.Wave.Oscillator.eigenspace_simple",
+          "module": "QM.Wave.Oscillator",
+          "signature": "QM.Wave.Oscillator.eigenspace_simple : ∀ (Q : QM.Wave.Oscillator) (n : ℕ) (ψ : ↥Q.hamiltonian.op.domain), ↑Q.hamiltonian.op ψ = ↑(Q.energy n) • ↑ψ → ↑ψ = inner ℂ (Q.system.modes n) ↑ψ • Q.system.modes n"
+        },
+        {
+          "name": "QM.Wave.Oscillator.zero_point_bound",
+          "module": "QM.Wave.Oscillator",
+          "signature": "QM.Wave.Oscillator.zero_point_bound : ∀ (Q : QM.Wave.Oscillator) (ψ : ↥Q.hamiltonian.op.domain), ‖↑ψ‖ = 1 → Q.hbar * Q.omega / 2 ≤ (inner ℂ (↑ψ) (↑Q.hamiltonian.op ψ)).re"
+        },
+        {
+          "name": "QM.Wave.Oscillator.spectrum",
+          "module": "QM.Wave.Spectrum",
+          "signature": "QM.Wave.Oscillator.spectrum : ∀ (Q : QM.Wave.Oscillator), Q.hamiltonian.op.spectrum = Set.range fun n => ↑(Q.energy n)"
+        }
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "title": "Position and momentum uncertainty",
+      "sections": [
+        {
+          "edition": "dirac4",
+          "chapter": 4,
+          "section": 24,
+          "cue": "position and momentum"
+        },
+        {
+          "edition": "shankar2",
+          "chapter": 9,
+          "section": 2,
+          "cue": "commutation and uncertainty"
+        },
+        {
+          "edition": "landau3",
+          "chapter": 2,
+          "section": 9,
+          "cue": "commutation and uncertainty"
+        }
+      ],
+      "hypotheses": "Use position X and momentum P on the line. The commutator acts on Schwartz functions. The inequality takes a unit vector in Dom X ∩ Dom P.",
+      "result": "On the common core, XP − PX = iℏI. The variance product is at least Cov(X,P)² + (ℏ/2)² on the larger intersection domain.",
+      "scope": "The variance inequality does not require the two operator products on the input state. Ignoring the square of the covariance gives the usual lower bound.",
+      "declarations": [
+        {
+          "name": "QM.Wave.FreeParticle.canonical_commutation",
+          "module": "QM.Wave.Uncertainty",
+          "signature": "QM.Wave.FreeParticle.canonical_commutation : ∀ (P : QM.Wave.FreeParticle) (f : SchwartzMap ℝ ℂ), ↑QM.Wave.position ⟨↑P.momentumOperator ⟨f.toLp 2 MeasureTheory.volume, ⋯⟩, ⋯⟩ - ↑P.momentumOperator ⟨↑QM.Wave.position ⟨f.toLp 2 MeasureTheory.volume, ⋯⟩, ⋯⟩ = (Complex.I * ↑P.hbar) • f.toLp 2 MeasureTheory.volume"
+        },
+        {
+          "name": "QM.Wave.FreeParticle.full_uncertainty",
+          "module": "QM.Wave.WeakCCR",
+          "signature": "QM.Wave.FreeParticle.full_uncertainty : ∀ (P : QM.Wave.FreeParticle) {ψ : ↥QM.Wave.Hilbert} (hx : ψ ∈ QM.Wave.position.domain) (hp : ψ ∈ P.momentumOperator.domain), ‖ψ‖ = 1 → QM.Wave.position.covariance P.momentumOperator ⟨ψ, hx⟩ hp ^ 2 + (P.hbar / 2) ^ 2 ≤ QM.Wave.position.variance ⟨ψ, hx⟩ * P.momentumOperator.variance ⟨ψ, hp⟩"
+        }
+      ]
+    },
+    {
+      "id": "gaussian",
+      "title": "Minimum uncertainty Gaussian",
+      "sections": [
+        {
+          "edition": "shankar2",
+          "chapter": 9,
+          "section": 3,
+          "cue": "commutation and uncertainty"
+        }
+      ],
+      "hypotheses": "Use the normalized centered Gaussian on the line with σ > 0 and ℏ > 0.",
+      "result": "The standard deviations are σ and ℏ/(2σ), and their product is ℏ/2.",
+      "scope": "These identities exhibit a saturating family. They do not classify every equality case.",
+      "declarations": [
+        {
+          "name": "QM.Wave.FreeParticle.gaussian_position_sd",
+          "module": "QM.Wave.Gaussian",
+          "signature": "QM.Wave.FreeParticle.gaussian_position_sd : ∀ (P : QM.Wave.FreeParticle) {σ : ℝ} (hσ : 0 < σ), QM.Wave.position.standardDeviation ⟨P.gaussian hσ, ⋯⟩ = σ"
+        },
+        {
+          "name": "QM.Wave.FreeParticle.gaussian_momentum_sd",
+          "module": "QM.Wave.Gaussian",
+          "signature": "QM.Wave.FreeParticle.gaussian_momentum_sd : ∀ (P : QM.Wave.FreeParticle) {σ : ℝ} (hσ : 0 < σ), P.momentumOperator.standardDeviation ⟨P.gaussian hσ, ⋯⟩ = P.hbar / (2 * σ)"
+        },
+        {
+          "name": "QM.Wave.FreeParticle.gaussian_uncertainty",
+          "module": "QM.Wave.Gaussian",
+          "signature": "QM.Wave.FreeParticle.gaussian_uncertainty : ∀ (P : QM.Wave.FreeParticle) {σ : ℝ} (hσ : 0 < σ), QM.Wave.position.standardDeviation ⟨P.gaussian hσ, ⋯⟩ * P.momentumOperator.standardDeviation ⟨P.gaussian hσ, ⋯⟩ = P.hbar / 2"
+        }
+      ]
+    },
+    {
+      "id": "mixed",
+      "title": "Mixtures and density operators",
+      "sections": [
+        {
+          "edition": "landau3",
+          "chapter": 2,
+          "section": 7,
+          "cue": "pure and mixed states"
+        }
+      ],
+      "hypotheses": "Take a complex Hilbert space, two states, a mixing probability p in [0,1] and a measurement effect. The trace identity uses a density operator.",
+      "result": "The Born probability of a mixture is the corresponding weighted average. For a density operator ρ and effect E the probability equals the real part of Tr(ρE).",
+      "scope": "The analytic formulation includes trace-class density operators in infinite dimension.",
+      "declarations": [
+        {
+          "name": "QM.Measurement.born_mix",
+          "module": "QM.Measurement",
+          "signature": "@QM.Measurement.born_mix : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [inst_2 : CompleteSpace H] (ω σ : (ProbabilisticTheory.quantum H).State) (p : ↑unitInterval) (e : ↑(ProbabilisticTheory.quantum H).Effect), QM.Measurement.born (Channel.mix ω σ p) e = ↑p * QM.Measurement.born ω e + (1 - ↑p) * QM.Measurement.born σ e"
+        },
+        {
+          "name": "QM.Measurement.born_density",
+          "module": "QM.Measurement",
+          "signature": "@QM.Measurement.born_density : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [inst_2 : CompleteSpace H] (ρ : QuantumMechanics.DensityOperator H) (e : ↑(ProbabilisticTheory.quantum H).Effect), QM.Measurement.born ρ.toState e = (ContinuousLinearMap.TraceClass.trace (ContinuousLinearMap.TraceClass.mulRight ↑↑e ↑ρ)).re"
+        }
+      ]
+    },
+    {
+      "id": "projective",
+      "title": "Probabilities and repeated projective measurements",
+      "sections": [
+        {
+          "edition": "shankar2",
+          "chapter": 4,
+          "section": 1,
+          "cue": "statistics"
+        }
+      ],
+      "hypotheses": "Take a projective measurement and unit vector. The sum rule uses a finite family of outcomes. Ideal selective repetition requires strictly positive weight on the first branch.",
+      "result": "Projection weights give the event law. The finite weights sum to one and an immediate repeat of the selected event is certain.",
+      "scope": "The state update is part of the model. An outcome of weight zero has no normalized selected branch.",
+      "declarations": [
+        {
+          "name": "QM.Projective.Family.normalized",
+          "module": "QM.Projection",
+          "signature": "@QM.Projective.Family.normalized : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [inst_2 : CompleteSpace H] {ι : Type u_2} [inst_3 : Fintype ι] (M : QM.Projective.Family ι H) {x : H}, ‖x‖ = 1 → ∑ i, QM.Projective.weight (M.event i) x = 1"
+        },
+        {
+          "name": "QM.Projective.certain_on_repeat",
+          "module": "QM.Projection",
+          "signature": "@QM.Projective.certain_on_repeat : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {P : H →L[ℂ] H} [inst_2 : CompleteSpace H], IsStarProjection P → ∀ (x : H) (h : 0 < QM.Projective.weight P x), QM.Projective.weight P (QM.Projective.select P x h) = 1"
+        },
+        {
+          "name": "QM.Measurement.law_projective",
+          "module": "QM.Measurement",
+          "signature": "@QM.Measurement.law_projective : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [inst_2 : CompleteSpace H] {X : Type u_2} [inst_3 : MeasurableSpace X] (M : (ProbabilisticTheory.quantum H).Measurement X), M.IsProjective → ∀ (x : H) (hx : ‖x‖ = 1) (s : ProbabilisticTheory.Classical.Event X), (↑(QM.Measurement.law M (QM.Measurement.ketDensity x hx))).real ↑s = ‖↑↑(M.effect s) x‖ ^ 2"
+        }
+      ]
+    },
+    {
+      "id": "exchange",
+      "title": "Identical particles and Slater determinants",
+      "sections": [
+        {
+          "edition": "shankar2",
+          "chapter": 10,
+          "section": 3,
+          "cue": "identical particles"
+        }
+      ],
+      "hypotheses": "Use finitely many particle labels. Exclusion assumes an antisymmetric wavefunction. The Slater overlap formula also takes a finite one-particle basis.",
+      "result": "Coinciding one-particle labels give zero amplitude for distinct fermions. The overlap of two Slater states equals the determinant of the one-particle overlap matrix.",
+      "scope": "Antisymmetry is assumed. The determinant identity is a finite-basis calculation.",
+      "declarations": [
+        {
+          "name": "QM.Identical.exclusion",
+          "module": "QM.Identical",
+          "signature": "@QM.Identical.exclusion : ∀ {ι : Type u_1} {X : Type u_2} [inst : Fintype ι] [inst_1 : DecidableEq ι] {ψ : (ι → X) → ℂ}, QM.Identical.Fermionic ψ → ∀ (p : ι → X) {i j : ι}, i ≠ j → p i = p j → ψ p = 0"
+        },
+        {
+          "name": "QM.Identical.slater_overlap",
+          "module": "QM.Identical",
+          "signature": "@QM.Identical.slater_overlap : ∀ {ι : Type u_1} {X : Type u_2} [inst : Fintype ι] [inst_1 : DecidableEq ι] [inst_2 : Fintype X] (u v : ι → X → ℂ), ∑ p, (starRingEnd ℂ) (QM.Identical.slater u p) * QM.Identical.slater v p = (QM.Identical.overlap u v).det"
+        }
+      ]
+    },
+    {
+      "id": "angular",
+      "title": "Angular momentum eigenvalues",
+      "sections": [
+        {
+          "edition": "landau3",
+          "chapter": 4,
+          "section": 2,
+          "cue": "angular momentum"
+        }
+      ],
+      "hypotheses": "Use the standard finite-dimensional spin representation with n a natural number and j = n/2.",
+      "result": "The Casimir equals j(j+1) times the identity. The z-component has precisely the magnetic numbers j, j−1, …, −j.",
+      "scope": "The operators are dimensionless. Multiply by ℏ for physical angular momentum and by ℏ² for its square.",
+      "declarations": [
+        {
+          "name": "QM.AngularMomentum.standard_Jsq_scalar",
+          "module": "QM.AngularMomentum.Standard",
+          "signature": "QM.AngularMomentum.standard_Jsq_scalar : ∀ (n : ℕ), (PhyslibAlpha.Sl2.AngularMomentumRepresentation.standard n).Jsq = ↑(QM.AngularMomentum.casimir n) • 1"
+        },
+        {
+          "name": "QM.AngularMomentum.spinZ_spectrum",
+          "module": "QM.AngularMomentum.Standard",
+          "signature": "QM.AngularMomentum.spinZ_spectrum : ∀ (n : ℕ) (z : ℂ), (∃ ψ, ψ ≠ 0 ∧ (QM.AngularMomentum.spinZ n) ψ = z • ψ) ↔ ∃ a, z = ↑(QM.AngularMomentum.magnetic a)"
+        }
+      ]
+    },
+    {
+      "id": "spin",
+      "title": "Spin one half and Pauli operators",
+      "sections": [
+        {
+          "edition": "dirac4",
+          "chapter": 6,
+          "section": 37,
+          "cue": "two levels"
+        },
+        {
+          "edition": "shankar2",
+          "chapter": 14,
+          "section": 3,
+          "cue": "two levels"
+        },
+        {
+          "edition": "landau3",
+          "chapter": 8,
+          "section": 2,
+          "cue": "two levels"
+        }
+      ],
+      "hypotheses": "Choose the Z eigenbasis in ℂ². The analyzer example takes a unit axis (x,0,z) and the spinor with real components cos(θ/2), sin(θ/2).",
+      "result": "The Pauli operators obey X² = I and XY = iZ. The two analyzer weights are (1 ± (x sin θ + z cos θ))/2.",
+      "scope": "The example restricts both preparation and measurement to the xz plane.",
+      "declarations": [
+        {
+          "name": "QM.Spin.pauliX_sq",
+          "module": "QM.Spin",
+          "signature": "QM.Spin.pauliX_sq : QM.Spin.pauliX * QM.Spin.pauliX = 1"
+        },
+        {
+          "name": "QM.Spin.pauliX_mul_pauliY",
+          "module": "QM.Spin",
+          "signature": "QM.Spin.pauliX_mul_pauliY : QM.Spin.pauliX * QM.Spin.pauliY = Complex.I • QM.Spin.pauliZ"
+        },
+        {
+          "name": "QM.AngularMomentum.Half.analyzer_probability",
+          "module": "QM.AngularMomentum.Half",
+          "signature": "QM.AngularMomentum.Half.analyzer_probability : ∀ (a : QM.Bell.Setting) (s : Bool) (θ : ℝ), QM.Spin.prob (QM.AngularMomentum.Half.analyzer a s) (QM.AngularMomentum.Half.prepared θ) = (1 + QM.Bell.sign s * (a.x * Real.sin θ + a.z * Real.cos θ)) / 2"
+        }
+      ]
+    },
+    {
+      "id": "precession",
+      "title": "Spin precession in a constant field",
+      "sections": [
+        {
+          "edition": "shankar2",
+          "chapter": 14,
+          "section": 4,
+          "cue": "two levels"
+        }
+      ],
+      "hypotheses": "Start in the positive Z state and set H = ℏωX/2. The Schrödinger equation requires ℏ > 0. Time and signed angular frequency are real.",
+      "result": "The explicit spinor solves the equation and gives the probabilities sin²(ωt/2) for negative Z and (1 − sin(ωt))/2 for positive Y.",
+      "scope": "The sign of the field matters for the Y result. Reversing ω leaves the Z result unchanged.",
+      "declarations": [
+        {
+          "name": "QM.Spin.hasDerivAt_psi",
+          "module": "QM.Spin",
+          "signature": "QM.Spin.hasDerivAt_psi : ∀ (hbar ω t : ℝ), 0 < hbar → HasDerivAt (QM.Spin.psi ω) ((-Complex.I / ↑hbar) • (QM.Spin.hamiltonian hbar ω) (QM.Spin.psi ω t)) t"
+        },
+        {
+          "name": "QM.Spin.prob_zMinus_psi",
+          "module": "QM.Spin",
+          "signature": "QM.Spin.prob_zMinus_psi : ∀ (ω t : ℝ), QM.Spin.prob QM.Spin.zMinus (QM.Spin.psi ω t) = Real.sin (ω * t / 2) ^ 2"
+        },
+        {
+          "name": "QM.Spin.prob_yPlus_psi",
+          "module": "QM.Spin",
+          "signature": "QM.Spin.prob_yPlus_psi : ∀ (ω t : ℝ), QM.Spin.prob QM.Spin.yPlus (QM.Spin.psi ω t) = (1 - Real.sin (ω * t)) / 2"
+        }
+      ]
+    },
+    {
+      "id": "first-order",
+      "title": "First-order stationary perturbation",
+      "sections": [
+        {
+          "edition": "landau3",
+          "chapter": 6,
+          "section": 1,
+          "cue": "perturbation"
+        }
+      ],
+      "hypotheses": "Let A₀ be bounded self-adjoint and V bounded. Assume a real energy E(r) and a branch u(r) solving (A₀+rV)u(r) = E(r)u(r) near zero, with u continuous at zero and ‖u(0)‖ = 1.",
+      "result": "The derivative E′(0) exists and equals the real part of ⟨u(0),Vu(0)⟩.",
+      "scope": "Existence of the local branch is an assumption. Differentiability of the eigenvector, simplicity of the level and self-adjointness of V are unnecessary for this conditional statement.",
+      "declarations": [
+        {
+          "name": "QM.Perturbation.firstOrder_energy",
+          "module": "QM.Perturbation",
+          "signature": "@QM.Perturbation.firstOrder_energy : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [inst_2 : CompleteSpace H] {V : H →L[ℂ] H} {E : ℝ → ℝ} {u : ℝ → H} {A₀ : H →L[ℂ] H}, IsSelfAdjoint A₀ → ContinuousAt u 0 → ‖u 0‖ = 1 → (∀ᶠ (r : ℝ) in nhds 0, (A₀ + r • V) (u r) = ↑(E r) • u r) → HasDerivAt E (inner ℂ (u 0) (V (u 0))).re 0"
+        }
+      ]
+    },
+    {
+      "id": "degenerate",
+      "title": "Degenerate perturbation theory",
+      "sections": [
+        {
+          "edition": "shankar2",
+          "chapter": 17,
+          "section": 3,
+          "cue": "perturbation"
+        }
+      ],
+      "hypotheses": "Let A be a bounded-operator family differentiable at t with derivative V and A(t) self-adjoint. Assume a local real eigenpair branch with u continuous at t and ‖u(t)‖ = 1.",
+      "result": "Against every vector of the unperturbed eigenspace, Vu(t) agrees with u(t) multiplied by the real part of ⟨u(t),Vu(t)⟩.",
+      "scope": "This gives a necessary projected eigen-equation in a degenerate level. It supplies no existence or enumeration of perturbed branches.",
+      "declarations": [
+        {
+          "name": "QM.Perturbation.degenerate_condition",
+          "module": "QM.Perturbation",
+          "signature": "@QM.Perturbation.degenerate_condition : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [inst_2 : CompleteSpace H] {A : ℝ → H →L[ℂ] H} {V : H →L[ℂ] H} {E : ℝ → ℝ} {u : ℝ → H} {t : ℝ} {x : H}, IsSelfAdjoint (A t) → HasDerivAt A V t → ContinuousAt u t → ‖u t‖ = 1 → (∀ᶠ (s : ℝ) in nhds t, (A s) (u s) = ↑(E s) • u s) → (A t) x = ↑(E t) • x → inner ℂ x (V (u t)) = ↑(inner ℂ (u t) (V (u t))).re * inner ℂ x (u t)"
+        }
+      ]
+    },
+    {
+      "id": "switched",
+      "title": "Time-dependent perturbation switched on at zero",
+      "sections": [
+        {
+          "edition": "shankar2",
+          "chapter": 18,
+          "section": 2,
+          "cue": "perturbation"
+        },
+        {
+          "edition": "landau3",
+          "chapter": 6,
+          "section": 3,
+          "cue": "evolution"
+        }
+      ],
+      "hypotheses": "Use a bounded self-adjoint A and its eigenvectors x,y at real energies E_i,E_f, a bounded V and positive ℏ. For the error bound take V self-adjoint and x,y orthogonal unit vectors.",
+      "result": "The first-order amplitude squared contains sinc²((E_f−E_i)t/(2ℏ)). For coupling r the transition probability differs from its quadratic approximation by at most (|r| ‖V‖ |t|/ℏ)³.",
+      "scope": "The result concerns a constant perturbation after the switch. The estimate also applies at resonance.",
+      "declarations": [
+        {
+          "name": "QM.Perturbation.switched_sinc",
+          "module": "QM.Perturbation",
+          "signature": "@QM.Perturbation.switched_sinc : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [inst_2 : CompleteSpace H] (h : QM.Hbar) (A V : H →L[ℂ] H) (x y : H), IsSelfAdjoint A → ∀ {Ei Ef : ℝ}, A x = ↑Ei • x → A y = ↑Ef • y → ∀ (t : ℝ), ‖QM.Perturbation.amplitude h A V x y t‖ ^ 2 = ‖inner ℂ y (V x)‖ ^ 2 * (t / ↑h) ^ 2 * Real.sinc ((Ef - Ei) / ↑h * t / 2) ^ 2"
+        },
+        {
+          "name": "QM.Perturbation.switched_sinc_error",
+          "module": "QM.Perturbation",
+          "signature": "@QM.Perturbation.switched_sinc_error : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [inst_2 : CompleteSpace H] (h : QM.Hbar) (A V : H →L[ℂ] H) (x y : H), IsSelfAdjoint A → IsSelfAdjoint V → ∀ {Ei Ef : ℝ}, A x = ↑Ei • x → A y = ↑Ef • y → ‖x‖ = 1 → ‖y‖ = 1 → inner ℂ y x = 0 → ∀ (t r : ℝ), |‖inner ℂ ((QM.Bounded.evolve h A t) y) ((QM.Bounded.evolve h (A + r • V) t) x)‖ ^ 2 - r ^ 2 * (‖inner ℂ y (V x)‖ ^ 2 * (t / ↑h) ^ 2 * Real.sinc ((Ef - Ei) / ↑h * t / 2) ^ 2)| ≤ (|r| * ‖V‖ / ↑h * |t|) ^ 3"
+        }
+      ]
+    },
+    {
+      "id": "transmission",
+      "title": "Rectangular barrier transmission",
+      "sections": [
+        {
+          "edition": "landau3",
+          "chapter": 3,
+          "section": 9,
+          "cue": "barrier"
+        },
+        {
+          "edition": "shankar2",
+          "chapter": 19,
+          "section": 2,
+          "cue": "scattering"
+        }
+      ],
+      "hypotheses": "Use a one-dimensional rectangular potential of positive width, with positive incident energy E, mass and ℏ. Compare E with the height V₀.",
+      "result": "Reflection and transmission sum to one. Transmission has a hyperbolic-sine formula below the barrier, a separate finite threshold formula and a sine formula above.",
+      "scope": "These are stationary flux ratios. A plane wave incident from one side is not a normalized L² packet.",
+      "declarations": [
+        {
+          "name": "QM.Scattering.Problem.reflection_add_transmission",
+          "module": "QM.Scattering.Transmission",
+          "signature": "QM.Scattering.Problem.reflection_add_transmission : ∀ (P : QM.Scattering.Problem), P.reflection + P.transmission = 1"
+        },
+        {
+          "name": "QM.Scattering.Problem.transmission_below",
+          "module": "QM.Scattering.Transmission",
+          "signature": "QM.Scattering.Problem.transmission_below : ∀ (P : QM.Scattering.Problem), P.E < P.Q.V₀ → P.transmission = (1 + P.Q.V₀ ^ 2 * Real.sinh (P.κ * P.width) ^ 2 / (4 * P.E * (P.Q.V₀ - P.E)))⁻¹"
+        },
+        {
+          "name": "QM.Scattering.Problem.transmission_threshold",
+          "module": "QM.Scattering.Transmission",
+          "signature": "QM.Scattering.Problem.transmission_threshold : ∀ (P : QM.Scattering.Problem), P.E = P.Q.V₀ → P.transmission = (1 + P.Q.m * P.Q.V₀ * P.width ^ 2 / (2 * P.hbar ^ 2))⁻¹"
+        },
+        {
+          "name": "QM.Scattering.Problem.transmission_above",
+          "module": "QM.Scattering.Transmission",
+          "signature": "QM.Scattering.Problem.transmission_above : ∀ (P : QM.Scattering.Problem), P.Q.V₀ < P.E → P.transmission = (1 + P.Q.V₀ ^ 2 * Real.sin (P.p * P.width) ^ 2 / (4 * P.E * (P.E - P.Q.V₀)))⁻¹"
+        }
+      ]
+    }
+  ]
+}

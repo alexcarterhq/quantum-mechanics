@@ -1,0 +1,76 @@
+{
+  "observed": "2026-12-29",
+  "via": "arXiv API via Sider Scholar arxiv_work_info",
+  "lookups": [
+    {
+      "id": "0901.4014",
+      "status": "error",
+      "message": "Paper not found"
+    },
+    {
+      "id": "1005.0836",
+      "status": "error",
+      "message": "Paper not found"
+    },
+    {
+      "id": "1005.0837",
+      "status": "error",
+      "message": "Paper not found"
+    },
+    {
+      "id": "1005.5600",
+      "status": "error",
+      "message": "Paper not found"
+    },
+    {
+      "id": "1005.5618",
+      "status": "error",
+      "message": "Paper not found"
+    },
+    {
+      "id": "1008.3138",
+      "status": "error",
+      "message": "Paper not found"
+    },
+    {
+      "id": "1008.3153",
+      "status": "error",
+      "message": "Paper not found"
+    },
+    {
+      "id": "1105.2364",
+      "status": "error",
+      "message": "Paper not found"
+    },
+    {
+      "id": "1105.2365",
+      "status": "error",
+      "message": "Paper not found"
+    },
+    {
+      "id": "1105.2519",
+      "status": "error",
+      "message": "Paper not found"
+    },
+    {
+      "id": "1105.2536",
+      "status": "error",
+      "message": "Paper not found"
+    },
+    {
+      "id": "1109.0195",
+      "status": "error",
+      "message": "Paper not found"
+    },
+    {
+      "id": "1807.09661",
+      "status": "error",
+      "message": "Paper not found"
+    },
+    {
+      "id": "1807.09765",
+      "status": "error",
+      "message": "Paper not found"
+    }
+  ]
+}
