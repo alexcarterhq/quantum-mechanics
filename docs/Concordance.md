@@ -1,12 +1,14 @@
-# From a textbook section to a Lean theorem
+# Find a theorem by textbook section
 
-The [reviewed concordance](../literature/concordance.json) connects **30
-sections** of Dirac, Shankar and Landau–Lifshitz to **54 Lean theorems**
-through 19 short readings. Each reading gives the physical setup, hypotheses,
-result and limits of the correspondence. Both directions work offline
-with Python 3.11 or newer. No article database is required.
+The [concordance](../literature/concordance.json) links 30 textbook sections
+to 54 Lean theorems. The 19 readings cover the textbooks by Dirac, Shankar
+and Landau–Lifshitz. Each reading gives the physical setup, assumptions and
+result. It also explains where the theorem and the text differ.
 
-## Try hydrogen in both directions
+Search by section or theorem with Python 3.11 or later. Both searches work
+offline without an article database.
+
+## Look up hydrogen by section or theorem
 
 Run these commands from the project root or the extracted reader directory.
 
@@ -17,13 +19,12 @@ python3 -m literature.concordance --edition shankar2 --section 13.2 --types
 python3 -m literature.concordance --theorem QM.Coulomb.bound_subspace
 ```
 
-Dirac §39 leads to the energy formula and the [proof of quantization](../QM/Coulomb/Quantization.lean).
-In the formalization the natural index `n` starts at zero, so the principal
-number is `N = n + 1`. Positive coupling is essential for the attractive
-Hamiltonian. A formula for a number alone would not show that a vector
-in the operator domain has that energy.
+The entry for Dirac §39 links the energy formula to the [proof of quantization](../QM/Coulomb/Quantization.lean).
+Lean indexes levels starting at `n = 0`, so the principal quantum number is
+`N = n + 1`. The attractive Hamiltonian requires positive coupling. The proof
+must also exhibit a nonzero vector in the operator domain with that energy.
 
-Shankar 13.2 leads to [the multiplicity construction](../QM/Coulomb/Hydrogen.lean).
+The entry for Shankar 13.2 links to [the multiplicity construction](../QM/Coulomb/Hydrogen.lean).
 For every positive principal number, the Hamiltonian acts by −Ry/N² on
 a subspace of dimension N². The [exhaustion proof](../QM/Coulomb/Multiplicity.lean)
 identifies this subspace with the full eigenspace. The spinless degeneracy
@@ -56,11 +57,10 @@ python3 -m literature.concordance --edition landau3 --section 6.1 --types
 python3 -m literature.concordance --theorem QM.Perturbation.firstOrder_energy --json
 ```
 
-The last example distinguishes **a continuous eigenvector branch** from
-the differentiability of its energy. For a bounded linear perturbation,
-the theorem assumes a local eigen-equation and continuity of the branch at
-zero, with unit norm there. It derives the energy derivative. Constructing
-the branch is a separate mathematical problem.
+The last example gives the energy derivative for a bounded linear perturbation.
+The theorem assumes an eigenvector branch that satisfies the local
+eigen-equation, varies continuously at zero and has unit norm there.
+You still need to construct that branch.
 
 ## Evidence and checks
 

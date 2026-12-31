@@ -1,20 +1,22 @@
 # The spinful Fermi–Hubbard model
 
-Import [`QM.Hubbard`](../QM/Hubbard.lean). In the namespace
-`QM.Hubbard`, sites form a finite ordered type $I$. The modes are
-ordered first by site, then by spin with $↑$ before $↓$. The [CAR Fock
-space](Fermion.md) uses one basis ket per subset of modes. On $L$ sites
-its dimension is $4^L$ ([`dimension`](../QM/Hubbard/Local.lean)).
-States include the vacuum, both spin species, doubly occupied sites
-and superpositions across particle numbers.
+Each site can be empty, hold one fermion of either spin or hold two
+fermions of opposite spin. The [fermionic Fock space](Fermion.md) for
+$L$ sites has [`dimension`](../QM/Hubbard/Local.lean) $4^L$. A state can
+superpose configurations with different particle numbers.
+
+Import [`QM.Hubbard`](../QM/Hubbard.lean) and open its namespace. Sites
+form a finite ordered type $I$. Order the modes by site, then by spin with
+$↑$ before $↓$. Each subset gives one basis ket. This order fixes the
+signs when using the canonical anticommutation relations, or CAR.
 
 ## The Hamiltonian
 
 A bond list `G` is a finite set of ordered site pairs. To represent an
 undirected simple graph, include each edge once, in either orientation.
-Both directions already contribute to `bond`, whose orientation
-independence is `bond_comm`. Including both orientations counts the
-bond twice. With real hopping $t_{pq}$ and on-site energy $U$,
+The operator `bond` includes hopping in both directions. The theorem
+`bond_comm` shows that reversing an edge leaves the operator unchanged.
+Listing both orientations counts the bond twice. With real hopping $t_{pq}$ and on-site energy $U$,
 
 $$
 H=-\sum_{(p,q)\in G} t_{pq}\sum_{\sigma=\uparrow,\downarrow}
@@ -38,7 +40,7 @@ the pairs on a basis configuration. `no_double_occupation` removes
 the interaction from the instantaneous action on a configuration with
 no such pairs. Hopping can subsequently create double occupancy.
 
-## From electron integrals to on-site repulsion
+## On-site repulsion in the electron integrals
 
 [`electronic_formula`](../QM/Hubbard/Integrals.lean) uses spatial
 integral arrays $A_{pq}$ and $V_{pq,rs}$ and sums the spin indices,

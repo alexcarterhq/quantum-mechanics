@@ -1,19 +1,18 @@
 # Contributing
 
-A good first contribution is a small prediction in [tests/Predictions.lean](tests/Predictions.lean),
-a corrected source locator, or a proof that removes a hypothesis. For a larger
-result, open an issue with the physical question, the proposed Lean signature
-and any prerequisites. Check [the theorem index](literature/Claims.md) first.
+Add a [prediction](tests/Predictions.lean), correct a source reference
+or prove a result under weaker assumptions. Reviews, counterexamples and
+independent calculations also help. Check the [theorem index](literature/Claims.md)
+first. For a larger proof, open an issue with the physical question, proposed
+Lean signature and prerequisites.
 
-## Develop on a branch
+Follow the [code of conduct](CODE_OF_CONDUCT.md). [Report security issues privately](SECURITY.md).
 
-Fork the repository, create a topic branch from `main` and open a pull request
-against `main`. Anyone can review a proposed statement, reproduce a calculation
-or suggest a counterexample. Follow the [code of conduct](CODE_OF_CONDUCT.md).
-For sensitive reports use [SECURITY.md](SECURITY.md).
+## Test a change
 
-Use Elan with the pinned `lean-toolchain` and Python 3.11 or later. With Git
-and Poppler installed, the following checks work without a literature database.
+Fork the repository and branch from `main`. Install Elan, Git, Poppler
+and Python 3.11 or later. Elan reads [lean-toolchain](lean-toolchain).
+Run these commands in the repository root without a literature database.
 
 ```sh
 lake exe cache get
@@ -22,31 +21,52 @@ python3 -m unittest discover -v
 python3 scripts/verify.py
 ```
 
-Replace `QM.Measurement` with your module for a quick iteration. Run
-`python3 scripts/verify.py --replay` for a full kernel replay. See the
-[literature instructions](literature/README.md) for the separate local
-`--corpus` checks. Say which checks ran, including failures or skipped steps.
+Replace `QM.Measurement` with your module. The last command checks the full
+library and reruns the Python tests. Use `python3 scripts/verify.py --replay`
+for independent kernel replay. The `--corpus` checks require a
+[local literature database](literature/README.md).
 
-## Review the physics as well as the proof
+## Document the physics
 
-* State units, normalization, domain and boundary conditions. Distinguish a
-  model assumption from a consequence, especially for unbounded operators.
-  Include a limiting case or a small prediction that would catch a sign,
-  factor of two or convention error.
-* Start a file with `module`, import the minimum prerequisites and add one
-  `public import` in [QM.lean](QM.lean). Keep `autoImplicit = false`. Use
-  explicit hypotheses and kernel-checked proofs. The audit permits only
-  `propext`, `Quot.sound` and `Classical.choice` as transitive axioms.
-* Link major results to named theorems in [checklist.json](checklist.json).
-  For source claims, give an edition or revision, a precise locator and the
-  hypotheses of the proved statement. A mathematical analogy or a different
-  model needs an explicit qualification. Keep [the ledger](literature/claims.json)
-  and its rendered index consistent.
-* Use small synthetic fixtures in tests. Keep papers, book scans, databases,
-  logs, environment files and credentials out of commits. Include only
-  material that you can contribute under the applicable terms. Original
-  contributions use [Apache-2.0](LICENSE). Preserve credits and modification
-  notes for adapted material. See [NOTICE](NOTICE).
+State the units, normalization, operator domains and boundary conditions.
+Separate assumptions from conclusions. Include a limiting case or prediction
+that would catch a sign error, a missing factor of two or a convention change.
+
+Start each new file with `module`. Import only the prerequisites. Add one
+`public import` to [QM.lean](QM.lean). Keep `autoImplicit = false` and make
+hypotheses explicit. Lean's kernel must check every proof. The audit allows
+only `propext`, `Quot.sound` and `Classical.choice`, including in dependencies.
+
+Link major results to named theorems in [checklist.json](checklist.json).
+For source claims, give the edition or revision, exact passage and theorem
+hypotheses. Explain where the models differ. Keep [claims.json](literature/claims.json)
+and the [rendered index](literature/Claims.md) in sync.
+
+## Check what you staged
+
+Run both checks after staging your changes and before committing.
+
+```sh
+git diff --cached --check
+python3 scripts/check_public.py
+```
+
+The second command reads every file in Git's index, even if you edited a
+file again after staging it. It flags common credential patterns, local data
+directories, symlinks, oversized files and unsupported file types.
+
+Review every commit before pushing. The scanner can miss secrets. It skips
+commit history and untracked files and cannot determine redistribution rights.
+
+## Open a pull request
+
+Target `main`. List the checks you ran, their results and any checks you skipped.
+Use small synthetic test files. Leave papers, book scans, databases, logs,
+environment files and credentials out of commits.
+
+Only submit material you have the right to contribute. The project licenses
+original contributions under [Apache-2.0](LICENSE). Keep the credits and
+modification notes for adapted material. See [NOTICE](NOTICE).
 
 ## Before pushing
 
@@ -59,10 +79,12 @@ and does not inspect history, untracked files or the legal status of text.
 
 ## Maintainer review
 
-Read the diff including manifests, imports, build configuration, verification
-scripts and workflow changes before running contributed code. Run unfamiliar
-code only in a disposable environment with no secrets. Review the statement
-and its source independently of the test results. Request changes for weakened
-checks or hidden assumptions. Resolve discussions and obtain maintainer review
-before merging. Ownership rules request review. Their enforcement depends on
-GitHub branch settings.
+Review the entire diff before approving a workflow run or running code
+locally. Check manifests, imports, build settings, verification scripts
+and workflows. Run unfamiliar code in a disposable environment without
+secrets.
+
+Compare the theorem with its source even if the tests pass. Flag weakened
+checks and implicit assumptions. Resolve discussions and obtain maintainer
+review before merging. [CODEOWNERS](.github/CODEOWNERS) requests reviews.
+Branch settings determine whether GitHub requires approval.

@@ -1,93 +1,92 @@
 # Quantum mechanics in Lean 4
 
 This library formalizes selected results in nonrelativistic quantum mechanics.
-It connects the mathematics of observables and evolution to quantitative
-predictions for experiments. See [all modules](QM.lean), the
-[verification checklist](checklist.json) and the [source-to-theorem
-index](literature/Claims.md).
+The Lean proofs specify the model, measurement and operator domains behind
+each prediction.
 
-[Contribute a proof or correction](CONTRIBUTING.md) · [Report a security issue](SECURITY.md) · [Apache-2.0](LICENSE) · [Third-party notices](NOTICE)
+Prepare a particle in the left half of an infinite square well. After a
+quarter of the revival time, the probability of finding it there is
+[exactly 1/2](tests/Predictions.lean#L140-L144). The [proof](QM/Wave/Revival.lean#L412-L445)
+shows why the interference term vanishes. The initial wavefunction and its
+reflection occupy opposite halves of the well.
 
-## Choose a starting point
+[Browse the modules](QM.lean) · [Check the proof requirements](checklist.json) · [Find a theorem by source](literature/Claims.md)
 
-| Question | Where to start |
-|---|---|
-| Which spin results depend on a relative phase? | [Spin experiments](docs/Spin.md), [tomography](docs/Tomography.md), [geometric phase](docs/Adiabatic.md) |
-| How do measurements change the state? | [Born probabilities](QM/Measurement.lean), [projective instruments](QM/Instrument.lean), [POVM dilation](docs/Dilation.md), [compatible measurements](QM/Joint.lean), [sequences](QM/Sequential/Mixed.lean) |
-| What distinguishes entanglement from classical correlation? | [Bell inequalities](docs/Bell.md), [local channels](QM/Composite.lean), [entanglement](QM/Entanglement.lean) |
-| Which states solve the Schrödinger equation? | [Bounded dynamics](QM/Dynamics.lean), [Stone’s theorem](QM/Stone.lean), [spectral energy statistics](QM/Energy.lean), [long-time averages](docs/Spectral.md) |
-| How does an open system evolve? | [Lindblad equation, steady states and measurements](docs/Lindblad.md), [mixed states and spectral laws](docs/Ensembles.md) |
-| How fast can the state change? | [Speed limits](QM/SpeedLimit.lean), [perturbation theory](docs/Perturbation.md), [product formulas and Zeno dynamics](docs/ProductFormula.md) |
-| What happens to a wave packet? | [Position, momentum, the well and oscillator](docs/Wave.md), [Weyl operators](docs/Weyl.md), [coherent states](docs/Coherent.md), [barrier transmission](docs/Scattering.md), [wave operators](docs/WaveOperators.md), [Rutherford cross section](docs/Rutherford.md) |
-| How are atomic and many-particle states constructed? | [Hydrogen spectrum and degeneracy](docs/Coulomb.md), [angular momentum](docs/AngularMomentum.md), [fermions](docs/Fermion.md), [bosonic Fock space](docs/Boson.md) |
-| How does equilibrium constrain the work done on a quantum system? | [Thermal states, fluctuation relations and Fermi gases](docs/Thermal.md), [Planck’s oscillator and blackbody radiation](docs/Planck.md) |
+## Explore the physics
 
-[Prediction checks](tests/Predictions.lean) give small, explicit theorem
-statements. For example, a particle prepared in the left half of the infinite
-well has probability exactly 1/2 of being there after a quarter revival.
-The [general theorem](QM/Wave/Revival.lean) retains the interference term for
-an arbitrary initial state.
-
-The [external formalizations guide](docs/FormalPapers.md) compares 132 relevant
-third-party Lean packages with the topics here. Its upstream reports are
-separate from the declaration counts and proof checks below.
+| Question | Guides and proofs |
+| --- | --- |
+| How does a relative phase affect a spin measurement? | [Spin experiments](docs/Spin.md), [tomography](docs/Tomography.md), [geometric phase](docs/Adiabatic.md) |
+| How does a measurement change the state? | [Born probabilities](QM/Measurement.lean), [projective instruments](QM/Instrument.lean), [measurement dilation](docs/Dilation.md), [compatible measurements](QM/Joint.lean), [sequential measurements](QM/Sequential/Mixed.lean) |
+| Which correlations rule out a local model? | [Bell inequalities](docs/Bell.md), [local channels](QM/Composite.lean), [entanglement](QM/Entanglement.lean) |
+| Which states solve the Schrödinger equation? | [Bounded dynamics](QM/Dynamics.lean), [Stone's theorem](QM/Stone.lean), [energy measurements](QM/Energy.lean), [long-time averages](docs/Spectral.md) |
+| How does an open system evolve? | [Lindblad equation and steady states](docs/Lindblad.md), [mixed states and spectral laws](docs/Ensembles.md) |
+| How fast can a state change? | [Speed limits](QM/SpeedLimit.lean), [perturbation theory](docs/Perturbation.md), [product formulas and Zeno dynamics](docs/ProductFormula.md) |
+| How does a wave packet move? | [Free motion, the well and the oscillator](docs/Wave.md), [Weyl operators](docs/Weyl.md), [coherent states](docs/Coherent.md) |
+| What does a scattering experiment measure? | [Barrier transmission](docs/Scattering.md), [wave operators](docs/WaveOperators.md), [Rutherford cross section](docs/Rutherford.md), [angular redistribution in weak spherical scattering](QM/WaveOperators/AngularTransfer.lean) |
+| Which states of hydrogen stay bound? | [Spectrum and degeneracy](docs/Coulomb.md), [ionization and confinement](docs/Coulomb.md#what-would-a-detector-see-at-late-times), [asymptotic completeness for Coulomb scattering](QM/WaveOperators/DollardCompleteness.lean) |
+| How do you construct a many-particle state? | [Angular momentum](docs/AngularMomentum.md), [fermions](docs/Fermion.md), [bosonic Fock space](docs/Boson.md) |
+| How do particles move between two sites? | [Spin exchange in the Hubbard dimer](docs/Hubbard.md), [Bose–Hubbard dimer dynamics](docs/BoseHubbard.md) |
+| What can you predict at thermal equilibrium? | [Thermal states, work and Fermi gases](docs/Thermal.md), [Planck's oscillator and blackbody radiation](docs/Planck.md) |
 
 ## Build and verify
 
-The [toolchain](lean-toolchain) and [Lake manifest](lake-manifest.json) pin
-Lean, Mathlib and Physlib. With Elan and Python 3.11+ installed, run
+Install Elan, Git, Poppler and Python 3.11 or later. The [toolchain](lean-toolchain)
+and [Lake manifest](lake-manifest.json) specify the versions of Lean, Mathlib
+and Physlib. Run these commands in the repository root.
 
 ```sh
 lake exe cache get
 python3 scripts/verify.py --replay
 ```
 
-The first command retrieves prebuilt Mathlib artifacts. The second builds QM,
-runs the Python tests and Lean examples, checks the
-project declarations for transitive dependencies on unapproved axioms,
-resolves the checklist and claim links, and replays the modules through
-Lean’s kernel. Use `--list declarations.tsv` to export the declaration
-index. After [building the literature database](literature/README.md#reproduce-the-indexed-collection),
-add `--corpus` for the local edition and passage checks.
+Lake downloads prebuilt Mathlib files. The [verification script](scripts/verify.py)
+runs the Python tests, builds the library and checks the Lean examples
+and theorem references. It checks every project declaration for direct
+and indirect dependencies on unapproved axioms.
 
-## Read a paper
+* `--replay` runs an independent kernel check of the compiled proofs.
+* `--list declarations.tsv` exports each declaration's kind, module and name.
+* `--corpus` checks local editions and cited passages. [Build the database](literature/README.md#reproduce-the-indexed-collection) first.
 
-From this directory, with Poppler’s `pdftotext` installed for PDFs, run
+## Look up a paper or textbook
+
+You can read one paper without building the database. Use `--plan` to list
+available files without downloading them. The second command uses Poppler's
+`pdftotext` to read Lemma 15 on page 16.
 
 ```sh
 python3 -m literature lookup 1607.03236v3 --plan
 python3 -m literature lookup 'https://arxiv.org/pdf/1607.03236v3#page=16' --text
 ```
 
-The [reader guide](literature/Lookup.md) explains versions and fallback
-sources. The [coverage report](docs/Arxiv.md) distinguishes the 3,322,331
-arXiv metadata records in the pinned snapshots from the 6,229 distinct
-papers with parsed texts. The 6,978 indexed editions include alternate
-editions and 35 book or lecture sources, including [historical editions](docs/Historical.md),
-[modern textbooks](docs/Books.md) and [course notes](docs/Notes.md).
-The [classic texts index](docs/Classics.md)
-adds navigation by chapter, section and topic. The [concordance](docs/Concordance.md)
-connects 30 sections of Dirac, Shankar and Landau–Lifshitz to 54 Lean
-theorems. Run `python3 -m literature.concordance --edition dirac4 --section 39`
-to explore hydrogen offline. The distributable code includes
-manifests and replay instructions. Manuscripts, local databases and build
-caches stay outside version control.
+The [reader guide](literature/Lookup.md) explains how to select a version.
+The [catalog](docs/Arxiv.md) has metadata for 3,322,331 arXiv papers and
+text for 6,229. Its 6,978 editions include alternate versions and 35 book
+or lecture sources. See [historical editions](docs/Historical.md),
+[modern textbooks](docs/Books.md) and [lecture notes](docs/Notes.md).
+The repository includes [import instructions](literature/README.md).
+Manuscripts, databases and caches stay local.
 
-## Verification checkpoint of 31 December 2026
+[Browse textbook sections](docs/Classics.md) or use the [concordance](docs/Concordance.md)
+to find 54 Lean theorems linked to 30 sections in three books. This offline
+example looks up hydrogen in Dirac's textbook.
 
-All 599 modules built together and 117 prediction checks passed. The audit
-examined 12,966 declarations, including 6,991 theorems. The only axioms
-reported were `propext`, `Classical.choice` and `Quot.sound`. The 219
-reviewed source entries link to 2,559 declarations. Independent kernel
-replay passed for the 562-module checkpoint. All 184 Python tests passed.
+```sh
+python3 -m literature.concordance --edition dirac4 --section 39
+```
 
-The current sources include the [hydrogen spectral decomposition](docs/Coulomb.md),
-[ionization and confinement](docs/Coulomb.md#what-would-a-detector-see-at-late-times),
-[asymptotic completeness for Coulomb scattering](QM/WaveOperators/DollardCompleteness.lean),
-[exact spin exchange in the Hubbard dimer](docs/Hubbard.md), the
-[Bose–Hubbard model and exact dimer dynamics](docs/BoseHubbard.md) and
-[angular redistribution in weak spherical scattering](QM/WaveOperators/AngularTransfer.lean).
+## Verification results for 31 December 2026
 
-A proof establishes the stated implication under its explicit hypotheses.
-Those hypotheses include the physical model, the choice of measurement and
-the operator domains. The library and the text collection are both incomplete.
+All 573 modules built together. All 115 [prediction checks](tests/Predictions.lean)
+and 179 Python tests passed. The last independent kernel replay passed
+at an earlier checkpoint of 491 modules.
+
+The [audit](tests/Audit.lean) found only `propext`, `Classical.choice` and
+`Quot.sound` across 12,513 declarations, including 6,764 theorems.
+The [source index](literature/Claims.md) links 215 reviewed entries to
+2,366 declarations. These counts exclude the [132 external Lean packages](docs/FormalPapers.md).
+
+## Contribute
+
+[Propose a proof or correction](CONTRIBUTING.md) · [Report a security issue](SECURITY.md) · [Apache-2.0 license](LICENSE) · [Third-party notices](NOTICE)

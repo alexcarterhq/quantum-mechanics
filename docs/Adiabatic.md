@@ -1,14 +1,14 @@
 # A rotating spin and its geometric phase
 
-A spin prepared in the lower energy level can return to the same ray
-with a minus sign after one circuit. This guide follows the sign through
-the exact dynamics, the slow limit, and a balanced interferometer.
+Prepare a spin in the lower energy level and rotate the field through one
+full turn. In the slow limit, removing the dynamical phase leaves the
+initial state with a minus sign. A balanced interferometer can detect that
+sign by comparing the spin with a reference arm.
 
-Import [`QM.Adiabatic`](../QM/Adiabatic.lean). All theorem names below
-are relative to that namespace. `rotating_spin` bundles the spectrum,
-unitarity, scaled Schrödinger equation, and both adiabatic error bounds.
-The proof covers this specific two-level path. The general adiabatic
-theorem for arbitrary gapped Hamiltonians remains outside its scope.
+Import [`QM.Adiabatic`](../QM/Adiabatic.lean) and use the theorem names in
+that namespace. For this two-level path, `rotating_spin` gives the spectrum,
+unitarity, the scaled Schrödinger equation and both adiabatic error bounds.
+The proof does not cover arbitrary gapped Hamiltonians.
 
 ## What evolves
 

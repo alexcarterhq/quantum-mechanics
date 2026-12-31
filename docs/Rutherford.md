@@ -1,7 +1,9 @@
 # Coulomb scattering at a fixed energy
 
-Use $V(r)=-k/r$, wave number $\rho>0$, $a=\hbar^2/(2m)$,
-$E=a\rho^2$ and $\eta=-k/(2a\rho)$. Let $u=\sin^2(\theta/2)$.
+How much flux reaches a detector that accepts a fixed range of scattering
+angles? For the Coulomb potential $V(r)=-k/r$, take a wave number $\rho>0$.
+Set $a=\hbar^2/(2m)$, $E=a\rho^2$, $\eta=-k/(2a\rho)$ and
+$u=\sin^2(\theta/2)$.
 
 For $0<\theta\le\pi$, [the Rutherford law](../QM/Rutherford/Differential.lean) is
 
@@ -23,9 +25,9 @@ $$
 For example, at $\rho=1$ and $\eta=2$, the differential cross section
 at $90^\circ$ is four times the value at $180^\circ$. Integrating the
 backward hemisphere gives $4\pi$. The integration uses the solid-angle
-weight $2\pi\sin\theta$. Sending $\alpha$ down to zero makes the
-integral diverge for any nonzero coupling. A divergent cross section
-has units of area. The scattering operator on square-integrable
+weight $2\pi\sin\theta$. The cross section has units of area.
+For any nonzero coupling it diverges as the detector's inner angle
+$\alpha$ approaches zero. The scattering operator on square-integrable
 wave packets remains unitary.
 
 ## Stationary calculation

@@ -1,6 +1,10 @@
-# Planck’s oscillator and blackbody radiation
+# Planck's oscillator and blackbody radiation
 
-For one oscillator of angular frequency $\omega>0$, write $\epsilon=\hbar\omega=h\nu$ and $\beta=(kT)^{-1}$, where $k>0$ and $T>0$. The [Lean module](../QM/Planck.lean) proves
+The mean energy of a quantum oscillator increases with temperature.
+Its heat capacity depends on the variance of the energy.
+
+For angular frequency $\omega>0$, set $\epsilon=\hbar\omega=h\nu$ and
+$\beta=(kT)^{-1}$ with $k>0$ and $T>0$. The [Lean proof](../QM/Planck.lean) gives
 
 $$
 U(T)=\frac{\epsilon}{2}+\frac{\epsilon}{\exp(\epsilon/(kT))-1},
@@ -8,7 +12,11 @@ U(T)=\frac{\epsilon}{2}+\frac{\epsilon}{\exp(\epsilon/(kT))-1},
 \frac{dU}{dT}=\frac{\operatorname{Var}(E)}{kT^2}>0.
 $$
 
-All the declarations below live in `QM.Planck`. The input `Q : QM.Wave.Oscillator` carries the [self-adjoint oscillator](../QM/Wave/Oscillator.lean). Its `system` uses the complete Hermite basis. The lemmas `system_level`, `eigenvalue_iff` and `eigenspace_simple` identify the full ladder $E_n=(n+1/2)\epsilon$ with one state per level, starting at $n=0$.
+The declarations use the namespace `QM.Planck`. The [self-adjoint
+oscillator](../QM/Wave/Oscillator.lean) `Q : QM.Wave.Oscillator` has a
+complete Hermite basis in `Q.system`. The lemmas `system_level`,
+`eigenvalue_iff` and `eigenspace_simple` identify all the energies
+$E_n=(n+1/2)\epsilon$ for $n=0,1,\ldots$. Each eigenspace has dimension one.
 
 ```lean
 import QM.Planck
@@ -44,7 +52,7 @@ $$
 
 ## Reading the historical equations
 
-[Planck’s 1914 English edition](Historical.md) uses ordinary frequency $\nu$. The theorem `spacing_eq_frequency` verifies $h=2\pi\hbar$, $\nu=\omega/(2\pi)$ give the same spacing. The [region elements in the historical argument](https://github.com/GITenberg/The-Theory-of-Heat-Radiation_40030/blob/d386feb0789226efa0e3f73b92ce1069a4914ff0/40030-t/40030-t.tex#L7043-L7058) are indexed from 1 and have mean energies $(n-1/2)h\nu$. The modern proof uses the quantum eigenvalues indexed from 0. This explains the shift in the powers of the geometric law in [equations (220)–(221)](https://github.com/GITenberg/The-Theory-of-Heat-Radiation_40030/blob/d386feb0789226efa0e3f73b92ce1069a4914ff0/40030-t/40030-t.tex#L7075-L7088).
+[Planck's 1914 English edition](Historical.md) uses ordinary frequency $\nu$. The theorem `spacing_eq_frequency` verifies $h=2\pi\hbar$, $\nu=\omega/(2\pi)$ give the same spacing. The [region elements in the historical argument](https://github.com/GITenberg/The-Theory-of-Heat-Radiation_40030/blob/d386feb0789226efa0e3f73b92ce1069a4914ff0/40030-t/40030-t.tex#L7043-L7058) are indexed from 1 and have mean energies $(n-1/2)h\nu$. The modern proof uses the quantum eigenvalues indexed from 0. This explains the shift in the powers of the geometric law in [equations (220)–(221)](https://github.com/GITenberg/The-Theory-of-Heat-Radiation_40030/blob/d386feb0789226efa0e3f73b92ce1069a4914ff0/40030-t/40030-t.tex#L7075-L7088).
 
 * [Equation (222)](https://github.com/GITenberg/The-Theory-of-Heat-Radiation_40030/blob/d386feb0789226efa0e3f73b92ce1069a4914ff0/40030-t/40030-t.tex#L7098-L7104) is the equilibrium entropy. `entropy_energy` is its one-oscillator form in terms of $U/\epsilon$. `entropyAt` supplies the factor $k$.
 * [Section 140](https://github.com/GITenberg/The-Theory-of-Heat-Radiation_40030/blob/d386feb0789226efa0e3f73b92ce1069a4914ff0/40030-t/40030-t.tex#L7107-L7123) gives the total mean energy of $N$ oscillators. `planck_total` sums $N$ identical expectations with additive energies. The printed equation was unnumbered according to the transcriber at line 7115. The electronic edition supplies (223).
@@ -68,7 +76,7 @@ M(\nu)=2\,\mathrm{vol}\{\xi:c\|\xi\|<\nu\}
 \qquad M'(\nu)=\frac{8\pi\nu^2}{c^3}.
 $$
 
-This continuum normalization is a model assumption. [Planck’s count](https://github.com/GITenberg/The-Theory-of-Heat-Radiation_40030/blob/d386feb0789226efa0e3f73b92ce1069a4914ff0/40030-t/40030-t.tex#L8872-L8912) uses the volume of a spherical octant to approximate a discrete cavity count and counts independent variables of state. The proof here works directly with volume. It does not establish the finite-cavity lattice limit or derive Maxwell’s equations.
+This continuum normalization is a model assumption. [Planck's count](https://github.com/GITenberg/The-Theory-of-Heat-Radiation_40030/blob/d386feb0789226efa0e3f73b92ce1069a4914ff0/40030-t/40030-t.tex#L8872-L8912) uses the volume of a spherical octant to approximate a discrete cavity count and counts independent variables of state. The proof here works directly with volume. It does not establish the finite-cavity lattice limit or derive Maxwell's equations.
 
 Each positive frequency has an explicit oscillator with $\hbar=h/(2\pi)$ and $\omega=2\pi\nu$. The mode energy is the thermal part $U-E_0$. The theorem `modeEnergy_of_spacing` allows any oscillator with the same quantum $h\nu$. Multiplying by $M'(\nu)$ gives [equations (274)–(275)](https://github.com/GITenberg/The-Theory-of-Heat-Radiation_40030/blob/d386feb0789226efa0e3f73b92ce1069a4914ff0/40030-t/40030-t.tex#L8106-L8117) in their different units. `planck_radiation` gives the unpolarized energy density and `planck_radiance` gives the specific intensity per polarization in an isotropic field.
 
@@ -79,7 +87,7 @@ $$
 
 The [frequency limits](../QM/Planck/RadiationLimits.lean) make [sections 158–159](https://github.com/GITenberg/The-Theory-of-Heat-Radiation_40030/blob/d386feb0789226efa0e3f73b92ce1069a4914ff0/40030-t/40030-t.tex#L8199-L8240) precise. As $\nu\downarrow0$, `rayleighJeans_limit` gives ratio one to $8\pi kT\nu^2/c^3$. As $\nu\to\infty$, `wien_limit` gives ratio one to $8\pi h\nu^3 e^{-h\nu/(kT)}/c^3$. The classical extension to all frequencies has cutoff integral $8\pi kT b^3/(3c^3)$ up to frequency $b$. The theorems `ultraviolet_divergence` and `rayleighJeans_not_integrable` prove its divergence.
 
-[Section 160](https://github.com/GITenberg/The-Theory-of-Heat-Radiation_40030/blob/d386feb0789226efa0e3f73b92ce1069a4914ff0/40030-t/40030-t.tex#L8255-L8284) integrates the exponential expansion term by term. The [integral proof](../QM/Planck/Integral.lean) verifies absolute summability of the integral norms. For $a>0$, term $m\ge1$ has integral $6/(ma)^4$. Mathlib’s `hasSum_zeta_four` replaces the historical decimal for the series with its exact value. The result `planck_integral` is
+[Section 160](https://github.com/GITenberg/The-Theory-of-Heat-Radiation_40030/blob/d386feb0789226efa0e3f73b92ce1069a4914ff0/40030-t/40030-t.tex#L8255-L8284) integrates the exponential expansion term by term. The [integral proof](../QM/Planck/Integral.lean) verifies absolute summability of the integral norms. For $a>0$, term $m\ge1$ has integral $6/(ma)^4$. Mathlib's `hasSum_zeta_four` replaces the historical decimal for the series with its exact value. The result `planck_integral` is
 
 $$
 \int_0^\infty \frac{x^3}{\exp(ax)-1}\,dx=\frac{\pi^4}{15a^4}.
@@ -108,7 +116,7 @@ $$
 2.82143<x_3<2.82144,\qquad 4.96511<x_5<4.96512.
 $$
 
-The second interval verifies the rounding in [section 161, equation (289)](https://github.com/GITenberg/The-Theory-of-Heat-Radiation_40030/blob/d386feb0789226efa0e3f73b92ce1069a4914ff0/40030-t/40030-t.tex#L8286-L8312). Planck’s symbol $\beta$ there denotes $x_5$, distinct from inverse temperature in the oscillator formulas. `peaks_distinct` proves $\nu_{\max}<c/\lambda_{\max}$.
+The second interval verifies the rounding in [section 161, equation (289)](https://github.com/GITenberg/The-Theory-of-Heat-Radiation_40030/blob/d386feb0789226efa0e3f73b92ce1069a4914ff0/40030-t/40030-t.tex#L8286-L8312). Planck's symbol $\beta$ there denotes $x_5$, distinct from inverse temperature in the oscillator formulas. `peaks_distinct` proves $\nu_{\max}<c/\lambda_{\max}$.
 
 ```sh
 python3 -m sources.notes planck-radiation --path 40030-t.tex --lines L8115

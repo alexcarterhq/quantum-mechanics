@@ -1,13 +1,29 @@
 # Time-dependent scattering
 
-Import `QM.WaveOperators` and open `QM.WaveOperators`. For any positive mass \(m\), positive action scale \(\hbar\), and real \(V\in L^2(\mathbb R^3)\), `Particle.exists_wave` proves existence of both strong limits
+Wave operators relate free motion at large positive or negative times
+to motion in a potential. The two limits describe outgoing and incoming
+states.
+
+Import [`QM.WaveOperators`](../QM/WaveOperators.lean) and open its namespace.
+Let \(K\) be the free Hamiltonian for mass \(m>0\) and action scale
+\(\hbar>0\). For any real \(V\in L^2(\mathbb R^3)\), `Particle.exists_wave`
+proves that both strong limits exist.
 
 \[
   \Omega_\pm=\operatorname{s-lim}_{s\to\pm\infty}
      e^{isH/\hbar} e^{-isK/\hbar},\qquad H=K+V .
 \]
 
-The limit acts on all of \(L^2(\mathbb R^3)\). In particular `Potential.compact` admits essentially bounded a.e. measurable potentials of compact support. The square-integrability hypothesis also permits local singularities. An unscreened Coulomb tail falls outside this class because \(1/|x|\) fails to be square-integrable at infinity. The [Dollard construction](#coulomb-scattering-with-the-dollard-phase) treats that long-range case and proves [asymptotic completeness](#asymptotic-completeness-for-every-coulomb-coupling) for either sign of the coupling.
+Both operators act on all of \(L^2(\mathbb R^3)\). The theorem
+`Potential.compact` covers essentially bounded, almost everywhere measurable
+potentials with compact support. Square integrability also allows local
+singularities.
+
+The unscreened Coulomb potential needs a different comparison because
+\(1/|x|\) fails to be square-integrable at infinity. The [Dollard
+construction](#coulomb-scattering-with-the-dollard-phase) gives
+[asymptotic completeness](#asymptotic-completeness-for-every-coulomb-coupling)
+for either sign of the coupling.
 
 ## What the limit predicts
 
@@ -94,9 +110,9 @@ The left side is defined before imposing any domain conditions. In particular `P
 
 `Particle.laplacian_domain` identifies the domain with all \(u\in L^2\) for which \(\Delta u\) is an \(L^2\) distribution. This characterization applies to both \(K\) and \(H\). Time evolution also makes sense outside this common domain.
 
-`Particle.DistributionSolution` requires norm continuity and the scalar equation \(i\hbar\,\partial_t\psi=H\psi\) against every Schwartz test at every time. `Particle.distribution_existsUnique` and `Particle.distribution_eq` give existence, uniqueness and agreement with the unitary orbit for every \(L^2\) initial state. The proof works first on an abstract essentially self-adjoint core. The time primitive \(w(t)=\int_0^t\psi(s)\,ds\) belongs to \(D(H)\) and satisfies \(Hw(t)=i\hbar(\psi(t)-\psi(0))\) by `Particle.distribution_integrated`. Strong uniqueness applied to the primitive of a difference proves uniqueness for the weak equation.
+`Particle.DistributionSolution` requires norm continuity and the scalar equation \(i\hbar\,\partial_t\psi=H\psi\) against every Schwartz test at every time. `Particle.distribution_existsUnique` and `Particle.distribution_eq` give existence, uniqueness and agreement with the unitary orbit for every \(L^2\) initial state. The proof works first on an abstract essentially self-adjoint core. The time integral \(w(t)=\int_0^t\psi(s)\,ds\) belongs to \(D(H)\) and satisfies \(Hw(t)=i\hbar(\psi(t)-\psi(0))\) by `Particle.distribution_integrated`. Apply uniqueness for strong solutions to the integral of the difference of two weak solutions. This proves uniqueness for the weak equation.
 
-`Particle.asymptotic_existsUnique` allows one incoming **or** one outgoing free asymptote \(x\) to replace the initial condition. `Particle.asymptotic_solution_iff` identifies the resulting trajectory with \(U(s)\Omega_\pm x\).
+`Particle.asymptotic_existsUnique` allows one incoming or one outgoing free asymptote \(x\) to replace the initial condition. `Particle.asymptotic_solution_iff` identifies the resulting trajectory with \(U(s)\Omega_\pm x\).
 
 ## Energy and position predictions
 
@@ -276,7 +292,7 @@ For the closed `QM.Coulomb.hamiltonian A` on three-dimensional space, `Dollard.w
 \]
 Here \(U\) is the exact Coulomb propagator. Time is expressed in units for which the phase vanishes at \(t=1\). `Dollard.asymptotic` gives \(\|U(s)W^D_\sigma x-U_D(s)x\|\to0\). `Dollard.asymptote_iff` identifies the unique interacting initial vector with that asymptote.
 
-The proof uses the signed free propagation formula above. For \(a=1/((2\pi\hbar/m)s)\), first insert the correcting phase \(e^{-i\pi a\|q\|^2}\) immediately before \(U_0(s)\). This leaves exactly the dilation and final phase denoted by `screen`. On that screen the ray potential acts as \(tV(q)\), by `Dollard.potential_screen`. Differentiating \(M(\sigma\log t)\) cancels the physical potential exactly. `Dollard.Test.trajectory_derivative` establishes this cancellation on the actual operator domain, using `QM.Coulomb.kinetic_eq_free` and `QM.Coulomb.domain_eq_kinetic`.
+The proof uses the signed free propagation formula above. For \(a=1/((2\pi\hbar/m)s)\), first insert the correcting phase \(e^{-i\pi a\|q\|^2}\) immediately before \(U_0(s)\). This leaves exactly the dilation and final phase denoted by `screen`. On that screen the ray potential acts as \(tV(q)\), by `Dollard.potential_screen`. Differentiating \(M(\sigma\log t)\) cancels the physical potential exactly. `Dollard.Test.trajectory_derivative` establishes this cancellation on the operator domain, using `QM.Coulomb.kinetic_eq_free` and `QM.Coulomb.domain_eq_kinetic`.
 
 The dense tests are inverse Fourier transforms of compact smooth amplitudes supported away from the origin. The excluded singleton is null. `Test.laplacian_interpolation` shows that the conjugated Laplacian is quadratic in the phase parameter. Its three values at \(0,1,-1\) give a fixed norm bound. The remaining comparison derivative has norm at most \(C_x(1+\log^2 t)/t^2\). `Dollard.Test.wave_error` includes both this tail integral and the cost of removing the inserted phase,
 \[
@@ -394,7 +410,7 @@ Both bases lie in the open right half-plane. `Laplace.on_ray` and `packet_transf
 \]
 The proof differentiates the product \(D(z,\rho)\mathcal V u_z\) in Hilbert norm on a compact annulus. Its derivative vanishes on the positive real axis, so analytic continuation gives constancy throughout the half-plane. Countably many annuli exhaust the nonzero frequencies.
 
-The next step uses actual packet vectors in \(L^2\), with a continuous triangular function \(g\) supported in a compact positive wave-number interval. At \(t>0\) let
+The next step uses wave packets in \(L^2\), with a continuous triangular function \(g\) supported in a compact positive wave-number interval. At \(t>0\) let
 \[
  B_{\sigma,t} =
   t^{-n}\int_{\mathbb R} g(p)
@@ -427,7 +443,7 @@ is proved in `pole_integral` by complex continuation of the Gamma integral follo
 \[
  \log(-2i\rho)+\log(2i\rho)=2\log(2\rho)
 \]
-with the principal logarithm. `PartialWave.S_eq` and `S_fourier_explicit` conclude that the actual scattering operator acts by `partialPhase` on the **entire** harmonic channel. This applies to attractive, repulsive and zero coupling.
+with the principal logarithm. `PartialWave.S_eq` and `S_fourier_explicit` conclude that the scattering operator acts by `partialPhase` on the **entire** harmonic channel. This applies to attractive, repulsive and zero coupling.
 
 More generally, `scaledWave_converges` constructs both strong limits for the logarithm \(\log(cEt/\hbar)\) with \(c>0\). `PartialWave.scaledS_fourier` gives the exact multiplier
 \[

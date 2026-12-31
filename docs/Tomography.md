@@ -1,8 +1,8 @@
 # Three-setting spin tomography
 
-Measure the positive outputs of three Stern–Gerlach analyzers oriented along
-$X,Y,Z$. Use identically prepared copies for the different settings. Given
-the three exact probabilities $p=(p_x,p_y,p_z)$, define
+For each axis $X,Y,Z$, measure a separate set of identically prepared
+spins with a Stern-Gerlach analyzer. Let $p=(p_x,p_y,p_z)$ give the exact
+probabilities of a positive result. Define
 
 $$
 r=(2p_x-1,\,2p_y-1,\,2p_z-1),\qquad
@@ -16,9 +16,8 @@ $$
 The test $\|r\|^2\leq1$ is necessary and sufficient for a physical state.
 If it passes, the matrix is unique. Equality holds exactly for pure states.
 
-Import [`QM.Tomography`](../QM/Tomography.lean). The definitions `centered`
-and `reconstruct` implement the two formulas. All names below are relative
-to `QM.Tomography`.
+Import [`QM.Tomography`](../QM/Tomography.lean) and open its namespace.
+Use `centered` to compute the vector and `reconstruct` to compute the matrix.
 
 ## What the three settings determine
 

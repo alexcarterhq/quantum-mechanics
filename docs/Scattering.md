@@ -1,16 +1,15 @@
 # Tunneling through a finite rectangular barrier
 
-For every incident energy $0<E<V_0$, a finite rectangular barrier transmits
-a strictly positive fraction of the incident flux. Widening the barrier
-strictly reduces that fraction. At energies above the barrier, interference
-can instead give perfect transmission.
+At any incident energy $0<E<V_0$, some flux passes through a finite
+rectangular barrier. Increasing the width strictly reduces the transmitted
+fraction. Above the barrier, interference can give perfect transmission.
 
-Import [`QM.Scattering`](../QM/Scattering.lean). The combined statement
+Import [`QM.Scattering`](../QM/Scattering.lean). The barrier sections use
+`QM.Scattering.Problem` unless otherwise specified. The theorem
 [`subbarrier_solution`](../QM/Scattering/UnitIncident.lean) constructs a
-stationary wave with incident amplitude one, gives both exterior forms,
-proves flux conservation and $0<T<1$, and supplies the formula below.
-Unless qualified, declaration names in the barrier sections are relative
-to `QM.Scattering.Problem`.
+stationary wave with unit incident amplitude. It gives both exterior
+wavefunctions and the transmission formula, and proves flux conservation
+and $0<T<1$.
 
 ## Model and matching
 
@@ -64,7 +63,7 @@ and `wave_equation`. The wave is globally $C^1$ and its second derivative
 satisfies $\psi''=2m(V-E)\psi/\hbar^2$ off the two faces. No second
 derivative at a potential jump is assumed.
 
-## From amplitudes to flux
+## Reflection and transmission probabilities
 
 `current_conserved` uses the one-dimensional current
 $j=(\hbar/m)\operatorname{Im}(\overline{\psi}\,\psi')$.

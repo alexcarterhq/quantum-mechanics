@@ -1,12 +1,14 @@
 # Perturbations of a bounded Hamiltonian
 
-Import [`QM.Perturbation`](../QM/Perturbation.lean). Names here are relative to
-`QM.Perturbation`. The propagator is [`QM.Bounded.evolve`](../QM/Dynamics.lean),
-written $U_A(t)=e^{-itA/\hbar}$. We use $\hbar>0$ and a complex Hilbert space,
-with inner product linear in its second entry. The operators are bounded.
-Dimension may be infinite.
+For a bounded perturbation, the first-order error bound grows quadratically
+with the coupling strength and elapsed time.
 
-## What controls the first-order approximation?
+Import [`QM.Perturbation`](../QM/Perturbation.lean) and open its namespace.
+Write $U_A(t)=e^{-itA/\hbar}$ for [`QM.Bounded.evolve`](../QM/Dynamics.lean).
+We take $\hbar>0$. The complex Hilbert space can have any dimension.
+Its inner product is linear in the second argument.
+
+## First-order error bound
 
 For self-adjoint $A,V$, a real coupling $r$ and a real time $t$, put
 $d=|r|\,\|V\|\,|t|/\hbar$. The leading correction is $rF(t)$, where

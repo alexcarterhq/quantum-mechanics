@@ -1,20 +1,22 @@
 # Wave mechanics on the line and in an interval
 
-A source prepares a particle whose momentum is uniformly distributed from
-zero to $p_{\max}$. At any later time, a detector covering the lower half of
-that range clicks with probability $1/2$. The same state provides an example
-of why the domain matters for an unbounded observable. Its momentum variance
-is finite, while its second position moment at preparation diverges.
+Prepare a free particle with momentum uniformly distributed between zero
+and $p_{\max}$. At any later time, a detector covering the lower half of
+that range clicks with probability $1/2$.
 
-The declarations below belong to `QM.Wave`. Mass $m$, reduced Planck constant
-$\hbar$, oscillator frequency $\omega$ and well length $L$ are arbitrary
-positive real parameters. The models use a fixed system of units. The Born
-rule and the form of each Hamiltonian are physical inputs.
+The same wave packet has finite momentum variance, yet its second position
+moment diverges at preparation. To compute a moment of an unbounded
+observable, first check its domain.
+
+The declarations use the namespace `QM.Wave`. The mass $m$, reduced Planck
+constant $\hbar$, oscillator frequency $\omega$ and well length $L$ can
+take any positive real values in a fixed system of units. Each model
+assumes the Born rule and a particular Hamiltonian.
 
 ## What the packet predicts
 
-[Free wavefunctions](../QM/Wave.lean) live in $L^2(\mathbb R,dx;\mathbb C)$.
-The Fourier transform uses **cycles per unit length**, with phase
+[Free wavefunctions](../QM/Wave.lean) belong to $L^2(\mathbb R,dx;\mathbb C)$.
+The Fourier transform uses cycles per unit length, with phase
 $e^{-2\pi i kx}$. Hence $p(k)=2\pi\hbar k$. For $K>0$, take
 
 $$

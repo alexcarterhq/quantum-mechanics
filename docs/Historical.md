@@ -1,10 +1,16 @@
 # Original quantum theory in eleven historical editions
 
-These [pinned electronic editions](../sources/reading.json) include Planck’s radiation lectures and treatises, Bohr’s atomic papers and essays, and Kramers and Holst’s introduction to atomic theory. Six TeX files and five HTML files yield 8,006 searchable passages. They include original arguments, transcribers’ notes and historical terminology. Many of the physical assumptions predate wave mechanics. The comparisons below specify what the modern proofs establish.
+The [eleven editions](../sources/reading.json) cover Planck's lectures and
+treatises on radiation, Bohr's atomic papers and essays, and the introduction
+to atomic theory by Kramers and Holst. Six TeX files and five HTML files
+contain 8,006 searchable passages, including transcribers' notes.
+
+Many authors wrote before the development of wave mechanics. The tables
+below compare their assumptions and terminology with the modern Lean proofs.
 
 ## Read a passage
 
-These are local study copies. The project stores the reading list and checksums. The original files, usage notices and the searchable database stay in the reader’s cache. To read the hydrogen binding energy, the thermal oscillator energy and the uncertainty discussion, run these commands from the project root.
+These are local study copies. The project stores the reading list and checksums. The original files, usage notices and the searchable database stay in the reader's cache. To read the hydrogen binding energy, the thermal oscillator energy and the uncertainty discussion, run these commands from the project root.
 
 ```sh
 python3 -m sources --fetch --only bohr-constitution planck-radiation bohr-postulate
@@ -39,13 +45,13 @@ python3 -m sources --fetch --only bohr-fields planck-lectures bohr-radiation boh
 
 ## The 1928 title conflict
 
-E-book 72800’s [catalog record](https://github.com/GITenberg/The-quantum-postulate-and-the-recent-development-of-atomic-theory_72800/blob/dbe72c9b4711419826ded53bbc1dda97d828aef6/metadata.yaml#L27-L34) lists a 1915 publication in *Philosophical Magazine*. Its [opening notice](https://github.com/GITenberg/The-quantum-postulate-and-the-recent-development-of-atomic-theory_72800/blob/dbe72c9b4711419826ded53bbc1dda97d828aef6/72800-h/72800-h.htm#L105-L105) names the 1915 article. Its HTML title, [article heading and attribution](https://github.com/GITenberg/The-quantum-postulate-and-the-recent-development-of-atomic-theory_72800/blob/dbe72c9b4711419826ded53bbc1dda97d828aef6/72800-h/72800-h.htm#L111-L122) and the body about [Heisenberg’s 1927 work](https://github.com/GITenberg/The-quantum-postulate-and-the-recent-development-of-atomic-theory_72800/blob/dbe72c9b4711419826ded53bbc1dda97d828aef6/72800-h/72800-h.htm#L305-L313) identify the *Nature* supplement of 14 April 1928, volume 121, pages 580–590. The registry follows this primary title page. The separate [1915 article](https://github.com/GITenberg/On-the-Quantum-Theory-of-Radiation-and-the-Structure-of-the-Atom_73087/blob/18f32df0ee0a9da39e0a7bac148e97c21eac8efd/73087-h/73087-h.htm#L146-L166) comes from e-book 73087. Both original notices remain in the local text.
+E-book 72800's [catalog record](https://github.com/GITenberg/The-quantum-postulate-and-the-recent-development-of-atomic-theory_72800/blob/dbe72c9b4711419826ded53bbc1dda97d828aef6/metadata.yaml#L27-L34) lists a 1915 publication in *Philosophical Magazine*. Its [opening notice](https://github.com/GITenberg/The-quantum-postulate-and-the-recent-development-of-atomic-theory_72800/blob/dbe72c9b4711419826ded53bbc1dda97d828aef6/72800-h/72800-h.htm#L105-L105) names the 1915 article. Its HTML title, [article heading and attribution](https://github.com/GITenberg/The-quantum-postulate-and-the-recent-development-of-atomic-theory_72800/blob/dbe72c9b4711419826ded53bbc1dda97d828aef6/72800-h/72800-h.htm#L111-L122) and the body about [Heisenberg's 1927 work](https://github.com/GITenberg/The-quantum-postulate-and-the-recent-development-of-atomic-theory_72800/blob/dbe72c9b4711419826ded53bbc1dda97d828aef6/72800-h/72800-h.htm#L305-L313) identify the *Nature* supplement of 14 April 1928, volume 121, pages 580–590. The registry follows this primary title page. The separate [1915 article](https://github.com/GITenberg/On-the-Quantum-Theory-of-Radiation-and-the-Structure-of-the-Atom_73087/blob/18f32df0ee0a9da39e0a7bac148e97c21eac8efd/73087-h/73087-h.htm#L146-L166) comes from e-book 73087. Both original notices remain in the local text.
 
 ## Rights and extraction details
 
 The GITenberg repositories describe these works as public domain in the United States. For example, see the [metadata for 72787](https://github.com/GITenberg/On-the-constitution-of-atoms-and-molecules_72787/blob/977f2b4521b60f2642874f4015bae8b7f15d50d6/metadata.yaml#L27-L34). Check the laws where you are located. Each checkout includes `metadata.yaml`, `README.rst` and the [full Project Gutenberg license](https://github.com/GITenberg/On-the-constitution-of-atoms-and-molecules_72787/blob/977f2b4521b60f2642874f4015bae8b7f15d50d6/LICENSE). The same license file appears in all eleven checkouts. It describes compilation and trademark rights, distribution conditions and a generic notice about individual works included by permission. Preserve source-specific notices and review those terms before redistribution.
 
-The [historical reader](../literature/gutenberg.py) requires explicit `--format gutenberg` for local `.tex` or `.htm` files. It reads the declared Latin-1 encoding in five TeX editions and ASCII or UTF-8 in the others. It indexes document bodies, including transcribers’ notes, and skips TeX macro preambles and appended compiler logs. It never executes TeX, fetches links or loads images.
+The [historical reader](../literature/gutenberg.py) requires explicit `--format gutenberg` for local `.tex` or `.htm` files. It reads the declared Latin-1 encoding in five TeX editions and ASCII or UTF-8 in the others. It indexes document bodies, including transcribers' notes, and skips TeX macro preambles and appended compiler logs. It never executes TeX, fetches links or loads images.
 
 In the four Bohr HTML articles, every formula image has a `data-tex` attribute. All 1,092 such expressions were checked against their original line spans. The reader preserves embedded TeX, adds inline delimiters and decodes HTML character references. In Kramers and Holst, illustrations without embedded math are marked as illustrations. Captions and table rows remain searchable. When two rows close and open on the same line, a query on that line returns both. These are source coordinates in independent transcriptions, with no claim of collation against print copies.
 

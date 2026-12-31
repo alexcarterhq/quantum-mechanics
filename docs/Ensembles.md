@@ -1,6 +1,13 @@
 # Mixed states and energy measurements
 
-Import `QM.Ensemble.EnergyLaw`. The results use complex Hilbert spaces, with no assumption of finite dimension. Throughout this guide the trace norm is \(\|T\|_1=\mathrm{Tr}\sqrt{T^\dagger T}\). Trace distance uses an additional factor of \(1/2\).
+If you drop terms from an ensemble without renormalizing it, the trace-norm
+error equals the probability you discarded. This gives an error bound for
+every bounded observable.
+
+Import [`QM.Ensemble.EnergyLaw`](../QM/Ensemble/EnergyLaw.lean). The proofs
+allow complex Hilbert spaces of any dimension. We use the trace norm
+\(\|T\|_1=\mathrm{Tr}\sqrt{T^\dagger T}\). The trace distance between two
+states is \(1/2\) times the trace norm of their difference.
 
 ## What is lost when an ensemble is truncated?
 
@@ -16,9 +23,9 @@ Keep the terms in a finite set \(F\), without renormalizing, and call their sum 
 |\mathrm{Tr}(A\rho)-\mathrm{Tr}(A\rho_F)|\le
 \|A\|\left(1-\sum_{i\in F}p_i\right).
 \]
-The second bound needs a bounded observable. Small discarded probability alone cannot control an unbounded energy average.
+For an unbounded energy observable, even a state with very little weight can change the mean energy by an arbitrarily large amount.
 
-## Starting with the state
+## Recover an ensemble from a density operator
 
 [Decomposition](../QM/Ensemble/Decomposition.lean) starts with a density operator and an arbitrary Hilbert basis \(b_i\). Take the vectors \(v_i=\sqrt{\rho}\,b_i\). Their squared norms sum to one. Give \(v_i/\|v_i\|\) the probability \(\|v_i\|^2\). For a zero column the definition uses \(b_i\) with weight zero. Theorem `decomposition` recovers the original operator in trace norm.
 
@@ -40,7 +47,7 @@ These statements require a discrete complete eigenbasis for the thermal calculat
 
 For the [Planck oscillator](Planck.md) put \(r=e^{-\beta\hbar\omega}\). [Oscillator](../QM/Ensemble/Oscillator.lean) identifies its measured energy distribution, mean and variance. Keeping the first \(N\) terms without renormalizing gives trace-norm error \(r^N\). The normalized ground state alone has trace distance \(r\) from the thermal state. Thus the full density operator approaches the ground state in trace norm as the temperature falls to zero.
 
-For example, choose \(\beta\hbar\omega=\log 2\). The probability of the second excited state is \(1/8\), the mean energy is \(3\hbar\omega/2\), and the first five terms capture \(31/32\) of the mass. These values are checked in [Predictions](../tests/Predictions.lean).
+For example, choose \(\beta\hbar\omega=\log 2\). The probability of the second excited state is \(1/8\), the mean energy is \(3\hbar\omega/2\), and the first five terms capture \(31/32\) of the mass. [The Lean examples](../tests/Predictions.lean) check all three values.
 
 ## Why the hot limit is different
 

@@ -233,11 +233,11 @@ def markdown(data: dict) -> str:
         "| ---: | ---: | ---: | ---: |",
         f"| {t['selected']:,} | {t['selected'] - t['missing_abstract']:,} | {t['parsed']:,} | "
         f"{t['selected'] - t['parsed']:,} |", "",
-        "The [topic rules](topics.py) search titles and abstracts for phrases associated with "
-        "the [physics requirements](../checklist.json). Each row counts distinct IDs. "
-        "Areas can overlap. A paper counts as parsed if any local edition is linked to its "
-        "arXiv ID. The links lead to representative Lean modules and reviewed claims. "
-        "A phrase match does not establish that a specific paper supports a theorem.", "",
+        "The [topic rules](topics.py) match words in titles and abstracts to the "
+        "[physics checklist](../checklist.json). Each paper counts once per matching area. "
+        "The local text column counts papers with at least one linked edition. "
+        "Use the module and claim links to check the proofs. A keyword match alone "
+        "says nothing about whether a paper supports a theorem.", "",
         "| Area and Lean module | Articles | With local text | Without local text | Reviewed examples |",
         "| --- | ---: | ---: | ---: | --- |",
     ]
@@ -247,13 +247,13 @@ def markdown(data: dict) -> str:
         lines.append(f"| [`{key}`](../{count['lean']}) · {labels} | {n:,} | {parsed:,} | {n - parsed:,} | "
                      f"[Claims]({count['claims']}) |")
     lines += [
-        "", f"Articles without an area match total **{t['unmatched']:,}**. "
-        f"The metadata lacks an article license for **{t['missing_license']:,}** candidates. "
-        "Check the actual edition before using a source.", "",
+        "", f"The search found no matching area for {t['unmatched']:,} papers. "
+        f"The catalog lacks license information for {t['missing_license']:,} candidates. "
+        "Check the license for the edition you plan to use.", "",
         "## Gaps in local reading", "",
-        "These subtopics have matching metadata but no matching paper with local text. "
-        "A local text may discuss a subject absent from its title and abstract. "
-        "This comparison excludes books and notes without arXiv IDs.", "",
+        "This list covers subtopics where the search found papers but none had local text. "
+        "A title or abstract may omit a subject that the paper discusses. "
+        "The search excludes books and notes without arXiv identifiers.", "",
     ]
     uncovered = []
     for key, area in data["areas"].items():
@@ -261,20 +261,19 @@ def markdown(data: dict) -> str:
                 if n["articles"] and not n["with_text"]]
         if gaps:
             uncovered.append(f"- **{key}** · " + ", ".join(gaps))
-    lines.extend(uncovered or ["No subtopics meet this criterion for the current filters."])
+    lines.extend(uncovered or ["No subtopics meet these conditions with the current filters."])
     lines += [
         "", "## Reading beyond the checklist", "",
-        "The following phrases suggest additional topics. They can occur in papers that "
-        "also match a checklist area. The checklist does not cover these subjects in full.", "",
+        "The checklist covers only part of each topic below. "
+        "A paper can appear here and in the table above.", "",
         "| Topic | Articles | With local text |", "| --- | ---: | ---: |",
     ]
     for name, n in data["beyond_checklist"].items():
         lines.append(f"| {name} | {n['articles']:,} | {n['with_text']:,} |")
     if months:
         lines += [
-            "", f"The matched identifiers span {len(months)} represented months from "
-            f"{months[0]} to {months[-1]}. Each month comes from the identifier. "
-            "Counts can be incomplete near the archive cutoff.", "",
+            "", f"The matching arXiv identifiers cover {len(months)} months between "
+            f"{months[0]} and {months[-1]}. The last months may have incomplete counts.", "",
         ]
     if data["examples"]:
         lines += ["## Example articles", ""]

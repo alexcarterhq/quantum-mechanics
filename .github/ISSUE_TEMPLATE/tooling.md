@@ -1,17 +1,18 @@
 ---
 name: Build, audit or literature tools
-about: Report a reproducible problem in the tools
+about: Report a problem you can reproduce
 title: ""
 ---
 
-For a possible vulnerability follow SECURITY.md privately.
+If you suspect a vulnerability, follow the private reporting instructions in SECURITY.md.
 
-## Reproduction
+## Steps to reproduce
 
-Give the commit, operating system, Lean or Python version and smallest
-command or synthetic fixture that reproduces the problem.
+Give the commit, operating system and Lean or Python version. Include the
+shortest command or smallest synthetic test case that reproduces the problem.
 
 ## Expected and observed behavior
 
-Include only the relevant sanitized error. Omit tokens, account details,
-personal paths, downloaded texts and private logs.
+What did you expect? What happened instead? Include only the relevant error
+message. Remove tokens, account details, personal paths, downloaded texts
+and private logs.

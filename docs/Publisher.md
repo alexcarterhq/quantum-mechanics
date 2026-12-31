@@ -1,17 +1,17 @@
 # Open TeX sources from Quantum
 
-[Quantum’s publishing software][tree] includes source files used to test
-arXiv imports. The [inventory](../sources/publisher.tsv) covers all 16
-`quant-ph` manuscripts in that directory at the pinned revision. It adds
-16 distinct papers to the original 2,042-edition library. Each source
-matched its catalog title and at least one full author name. The result
-has 35 TeX files, nine bibliography files and 3,901 searchable passages.
+The journal [Quantum][tree] uses manuscripts to test its arXiv importer.
+The [inventory](../sources/publisher.tsv) covers all 16 `quant-ph` manuscripts
+in the test directory at the recorded revision. All 16 were new to the
+catalog of 2,042 editions. Each matched the catalog title and at least one
+author's full name. The 35 TeX files and nine bibliography files contain
+3,901 searchable passages.
 
 ## Three connections to the formalization
 
 | Article and local source | Exact location in the cached edition | Physics and Lean |
 | --- | --- | --- |
-| [Classical and quantum speed limits](https://arxiv.org/abs/1902.02110v6) · `publisher/1902.02110` | `Classical_and_quantum_speed_limits_1406b.tex`, `L55-L58` and `L213-L216` | The Mandelstam–Tamm overlap and survival bounds. [`QM.Spectral.mandelstam_tamm` and `QM.Spectral.survival`](../QM/SpeedLimit/Spectral.lean) use a normalized vector in the self-adjoint generator’s domain. The cosine-squared bound requires ΔE · \|t\| / ℏ ≤ π/2. |
+| [Classical and quantum speed limits](https://arxiv.org/abs/1902.02110v6) · `publisher/1902.02110` | `Classical_and_quantum_speed_limits_1406b.tex`, `L55-L58` and `L213-L216` | The Mandelstam–Tamm overlap and survival bounds. [`QM.Spectral.mandelstam_tamm` and `QM.Spectral.survival`](../QM/SpeedLimit/Spectral.lean) use a normalized vector in the self-adjoint generator's domain. The cosine-squared bound requires ΔE · \|t\| / ℏ ≤ π/2. |
 | [Locally Maximally Entangled States of Multipart Quantum Systems](https://arxiv.org/abs/1801.03508) · `publisher/1801.03508` | `LME_revision.tex`, `L106-L128` | The equal-amplitude Bell sum has uniformly mixed one-party reductions. [`QM.Composite.bell_coordinates` and `pair_reduced`](../QM/Entanglement.lean) identify the two-dimensional example and compute its right partial trace. |
 | [Divisibility of qubit channels and dynamical maps](https://arxiv.org/abs/1812.11437v3) · `publisher/1812.11437` | `paper.tex`, `L712-L715` and `L287-L293` | The Pauli mixture and Lindblad generator specialize to phase flips. [`QM.Dephasing.channel_apply` and `master_equation`](../QM/Dephasing.lean) take the identity weight (1 + exp(−γt))/2 and generator γ(ZρZ − ρ)/2 for a physical rate γ ≥ 0. |
 
@@ -22,7 +22,7 @@ including limits for mixed states and the classification of channel divisibility
 ## Replay and inspect
 
 After [loading the metadata](../literature/README.md#reproduce-the-indexed-collection),
-run the following from the repository root.
+run these commands in the repository root.
 
 ```sh
 python3 -m sources.publisher --fetch
@@ -41,17 +41,17 @@ and `--cache DIRECTORY` for alternate locations.
 
 ## Edition evidence and reuse
 
-The [publisher’s license][license] covers these fixtures under
+The [publisher's license][license] covers these fixtures under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Copyright stays
 with the original holders. When reusing material, credit its authors and
 source, link the license, and identify any changes. This repository publishes
 checksums and indexing code. Raw manuscripts stay in the local cache.
 
 Fourteen filenames include a version. `1610.06169` and `1801.03508` have
-no version label. The filename records the publisher’s designation. The
-[importer](../sources/publisher.py) verifies the archived bytes and the paper’s
+no version label. The filename records the publisher's designation. The
+[importer](../sources/publisher.py) verifies the archived bytes and the paper's
 identity without claiming byte-for-byte agreement with the live arXiv edition.
-The [publisher’s download script][script] documents the provenance of these
+The [publisher's download script][script] documents the provenance of these
 fixtures. Replay uses only pinned GitHub files.
 
 The importer checks the compressed or plain file length and SHA-256, then a

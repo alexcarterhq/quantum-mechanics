@@ -1,16 +1,16 @@
 # Angular momentum and spin measurements
 
-For two spins prepared as $|\uparrow\downarrow\rangle$, the total magnetic
-number is certainly zero. The total spin is equally likely to be zero or
-one. The formalization derives both predictions from the same state in
-`TwoHalves.antiparallel`.
+Prepare two spins in the state $|\uparrow\downarrow\rangle$. A measurement
+of the total magnetic quantum number always gives zero. A measurement of
+total spin gives zero or one with equal probability.
+`TwoHalves.antiparallel` proves both predictions.
 
-Import [`QM.AngularMomentum`](../QM/AngularMomentum.lean) for all the
-declarations below. Names are relative to `QM.AngularMomentum`. The operators
-use $\hbar=1$. Multiply magnetic readings by $\hbar$ and squared angular
-momenta or spin scalar products by $\hbar^2$ to restore physical units.
+Import [`QM.AngularMomentum`](../QM/AngularMomentum.lean) and use the names
+in that namespace. The operators use $\hbar=1$. To restore physical units,
+multiply magnetic readings by $\hbar$. Multiply squared angular momenta
+and spin scalar products by $\hbar^2$.
 
-## From a lowering string to a measurement
+## Measurement in the angular momentum basis
 
 The [standard representation](../QM/AngularMomentum/Standard.lean) takes
 $n=2j$ as a natural number. Level $a$ runs from $0$ to $n$, with
@@ -79,7 +79,7 @@ basis, fixing both eigenvalues. `zero_pair_spectrum` treats two zero spins.
 $\ell/2$ and $-(\ell+1)/2$ for spin half, with only the first allowed at
 $\ell=0$. `p_orbital_spectrum` specializes to $1/2$ and $-1$.
 
-## Two spin halves
+## Two spin-1/2 particles
 
 The [two-spin module](../QM/AngularMomentum/Pair.lean) uses a bijective
 coordinate map to the four Bell amplitudes. For exchange $F$ of the two

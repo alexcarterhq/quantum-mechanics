@@ -1,11 +1,10 @@
 # July 2023 arXiv manuscripts
 
-The [manifest](../sources/july.jsonl) identifies 199 papers represented by
-234 TeX files and 124 compiled bibliography files in a
-[public GitHub archive][archive]. The 2026-12-29 catalog selects 154 of
-these papers by the `quant-ph` category and 45 by physics keywords. This
-is a topic selection from one partial archive. It covers a fraction of the
-papers announced in July 2023.
+The [manifest](../sources/july.jsonl) lists 199 papers in a
+[public GitHub archive][archive]. They occupy 234 TeX files and 124 compiled
+bibliography files. The catalog for 29 December 2026 selected 154 papers
+by their `quant-ph` category and 45 by physics keywords. The archive covers
+only part of the July 2023 announcements.
 
 ## Read a result
 
@@ -54,8 +53,8 @@ python3 -m sources.july --fetch
 python3 -m sources.july --check
 ```
 
-To separate staging from the database import, use the following commands
-with a cache directory and a catalog that already has the metadata.
+To download files before you import them, specify a cache directory and
+a catalog that already contains the metadata.
 
 ```sh
 python3 -m sources.july --stage --cache /path/to/july

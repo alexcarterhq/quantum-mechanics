@@ -1,8 +1,12 @@
-# What survives a long-time average?
+# Long-time averages of transition probabilities
 
-Let $T$ be self-adjoint on a complex Hilbert space, $U(t)=e^{-itT/\hbar}$
-and $P_E$ its spectral projection onto energy $E$. For normalized $x,y$
-the probability of finding $y$ after starting at $x$ obeys
+Prepare a normalized state $x$ and measure the transition probability to
+a normalized state $y$. Its long-time average depends only on the energy
+eigenspaces.
+
+Let $T$ be self-adjoint on a complex Hilbert space. Write $U(t)=e^{-itT/\hbar}$
+for the evolution and $P_E$ for the projection onto the eigenspace at $E$.
+The average in either time direction satisfies
 
 $$
 \lim_{\tau\to\pm\infty}
@@ -12,11 +16,11 @@ $$
 
 The [transition theorem](../QM/Spectral/TransitionMean.lean) works for
 all vectors. The sum over energies converges and has countable support.
-Contributions inside a degenerate eigenspace are combined before taking
-the squared modulus. With $y=x$ the result is the probability that two
+For a degenerate energy, add the amplitudes in that eigenspace before you
+take the squared modulus. With $y=x$ the result is the probability that two
 independent energy measurements agree. See the [hydrogen application](Coulomb.md#peak-and-average-survival-probability).
 
-## How the limit is obtained
+## Proof of the limit
 
 1. [The phase average](../QM/Spectral/PhaseMean.lean) vanishes for
    every nonzero energy difference. A uniform bound of one lets us

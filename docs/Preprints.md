@@ -1,6 +1,10 @@
 # Archived preprints
 
-The [manifest](../sources/preprints.tsv) adds **1,284 distinct papers** to the 5,477-edition catalog. It brings older atomic physics into the collection, including material outside the original keyword selection. Of these papers 198 carry quant-ph, 325 others match the keyword screen and 761 were identified by a broader review of physics categories, titles and abstracts.
+The [manifest](../sources/preprints.tsv) adds 1,284 papers to the catalog of
+5,477 editions. These include older atomic physics papers that the original
+keyword search missed. Of the 1,284 papers, 198 have a `quant-ph` category
+and another 325 match the keywords. We selected the other 761 by reviewing
+physics categories, titles and abstracts.
 
 | Source at the pinned revision | Papers | Dated versions | Evidence units | Raw bytes |
 | --- | ---: | ---: | ---: | ---: |
@@ -8,11 +12,11 @@ The [manifest](../sources/preprints.tsv) adds **1,284 distinct papers** to the 5
 | [Nelson physics categorization dataset][n] | 1,154 | 1,147 | 775,250 text passages | 44,143,096 |
 | [Nexus text dataset][x] | 77 | 0 | 1,639 text passages | 4,638,383 |
 
-Each paper contributes one file. The legacy dataset includes 897 articles from the atomic physics folder and 33 from optics. Other folders cover clusters, chemical, computational, general and classical physics, education, history and popular physics. An indexed article is a source to examine. Its inclusion does not imply endorsement or formal verification.
+Each paper contributes one file. The legacy dataset includes 897 articles from the atomic physics folder and 33 from optics. Other folders cover clusters, chemical, computational, general and classical physics, education, history and popular physics. The index records the source. It makes no judgment about the article's claims or proofs.
 
 ## Read a specific paper
 
-The [one-paper reader](../literature/Lookup.md) needs Python 3.11 or later. For PDF text install Poppler’s `pdftotext`. Use `--plan` to inspect the origin, rights and pinned size before fetching anything.
+The [one-paper reader](../literature/Lookup.md) needs Python 3.11 or later. For PDF text install Poppler's `pdftotext`. Use `--plan` to inspect the origin, rights and pinned size before fetching anything.
 
 ```sh
 python3 -m literature lookup 2111.04109v2 --plan

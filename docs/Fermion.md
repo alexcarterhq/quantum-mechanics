@@ -1,13 +1,15 @@
 # Finite-mode fermionic Fock space
 
-Import [`QM.Fermion`](../QM/Fermion.lean). The names below belong to
-`QM.Fermion`. The mode type `ι` is finite and linearly ordered. One mode
-can already include a spin label. The model assumes fermionic occupancy
-and a parity sign convention. It does not derive the spin–statistics
-connection, treat infinite-mode representations, or impose a parity
-superselection rule on the state space.
+Each mode can hold at most one fermion. With $m$ modes, the space has
+dimension $2^m$. A mode label may include spin.
 
-## From an ordered set of modes to operators
+Import [`QM.Fermion`](../QM/Fermion.lean) and open its namespace. The mode
+type `ι` must be finite and linearly ordered. The model assumes fermionic
+occupancy and the parity sign convention below. It imposes no parity
+superselection rule. The model covers finitely many modes and does
+not derive the spin-statistics theorem.
+
+## How mode order fixes the sign
 
 A configuration $S$ is a finite subset of the $m$ modes.
 [`Space`](../QM/Fermion/Basis.lean) is the complex Hilbert space of all
@@ -20,7 +22,7 @@ s_i(S)=(-1)^{|\{j\in S:j<i\}|}.
 $$
 
 [`ladderMatrix`](../QM/Fermion/Ladder.lean) implements the following
-actions as actual complex continuous linear maps.
+actions as continuous complex linear maps.
 
 $$
 a_i^\dagger|S\rangle =

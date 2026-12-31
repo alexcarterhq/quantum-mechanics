@@ -1,6 +1,9 @@
 # Physics papers in research datasets
 
-The [manifest](../sources/research.tsv) identifies **107 additional arXiv papers** relative to the 5,370-edition catalog. Eighty carry quant-ph, including cross-lists, and 27 match the physics keyword scan. Each paper contributes one file. A search of earlier editions by arXiv ID found no duplicate. This is a topical sample of three public repositories.
+We selected [107 arXiv papers](../sources/research.tsv) from three public
+repositories. Eighty have a `quant-ph` category, including cross-listings.
+The other 27 matched physics keywords. We indexed one file per paper.
+None of the identifiers appeared in the catalog of 5,370 editions.
 
 | Pinned repository | Files | Reading coordinates | Version evidence |
 | --- | ---: | --- | --- |
@@ -31,7 +34,7 @@ python3 -m literature lookup 1912.00206v2 --text --format txt --locator L91-L94
 | [Hsiang and Hu on atom–field interactions][hsiang] | `#S5.SS1`, `#S5.SS4` | Quantum Langevin equation and energy flow balance for radiation in four-dimensional Minkowski spacetime. |
 | [Varma and Cohen on work][varma] | `#S2.p2`, `#S2.p2~2` | Distinguish the change in system energy from the distribution of energy lost by an oscillator acting as the agent. |
 
-Use the bare arXiv ID and the locator to select a passage. The links above identify the stored source bytes. The suffix `~2` distinguishes a second passage sharing the HTML anchor. These are reading leads. A link alone does not certify an equation or a Lean result.
+Use the bare arXiv ID and the locator to select a passage. The links above identify the stored source bytes. The suffix `~2` distinguishes a second passage sharing the HTML anchor. Check the equation in the original article before you cite it.
 
 ## Reproduce the sample
 
