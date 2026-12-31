@@ -1,0 +1,56 @@
+name: Verify quantum mechanics
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  merge_group:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: qm-verify-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Lean and Python
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      MATHLIB_NO_CACHE_ON_UPDATE: "1"
+      LEAN_NUM_THREADS: "2"
+      LEAN_ABORT_ON_PANIC: "1"
+      LAKE_CACHE_DIR: ${{ github.workspace }}/.lake/cache
+    steps:
+      - name: Check out the proposed revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install Poppler and the pinned Elan release
+        working-directory: ${{ runner.temp }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v pdftotext; then
+            sudo apt-get update
+            sudo apt-get install --no-install-recommends -y poppler-utils
+          fi
+          curl -fsSL --proto '=https' --retry 3 -o elan.tar.gz \
+            https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz
+          echo '797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4  elan.tar.gz' | sha256sum --check -
+          tar xzf elan.tar.gz elan-init
+          ./elan-init --no-modify-path --default-toolchain none -y
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Get the pinned Lean toolchain and imported Mathlib artifacts
+        run: |
+          lean --version
+          lake exe cache get QM.lean
+      - name: Build proofs, audit axioms and check predictions and references
+        run: python3 scripts/verify.py
+      - name: Replay the library in the kernel on manual runs
+        if: github.event_name == 'workflow_dispatch'
+        run: lake env leanchecker QM
