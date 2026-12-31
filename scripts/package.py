@@ -10,8 +10,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PATHS = ("QM", "literature", "sources", "scripts", "tests", "docs", "third_party")
 MANIFESTS = ("lakefile.toml", "lake-manifest.json", "lean-toolchain", "checklist.json",
-             "README.md", "QM.lean", ".gitignore", "CONTRIBUTING.md",
-             "SECURITY.md", "CODE_OF_CONDUCT.md")
+             "README.md", "QM.lean", ".gitignore", "CONTRIBUTING.md", "AGENTS.md",
+             "SECURITY.md", "CODE_OF_CONDUCT.md", ".github/PULL_REQUEST_TEMPLATE.md",
+             ".github/CODEOWNERS")
 SUFFIXES = {".md", ".lean", ".py", ".json", ".tsv", ".jsonl"}
 
 

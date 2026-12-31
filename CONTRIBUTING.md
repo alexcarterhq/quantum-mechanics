@@ -1,5 +1,11 @@
 # Contributing
 
+Start with the [open tasks](https://github.com/alexcarterhq/quantum-mechanics/issues?q=is%3Aissue%20is%3Aopen%20label%3Aagent-ready)
+and [reservation instructions](AGENTS.md). You can use them with or without
+an agent. Run `python3 scripts/tasks.py list` with an authenticated GitHub
+CLI to see available work in priority order. Reservations use issue comments
+and expire after 24 hours. Review any agent's changes yourself before sharing.
+
 Add a [prediction](tests/Predictions.lean), correct a source reference
 or prove a result under weaker assumptions. Reviews, counterexamples and
 independent calculations also help. Check the [theorem index](literature/Claims.md)
@@ -79,3 +85,19 @@ Compare the theorem with its source even if the tests pass. Flag weakened
 checks and implicit assumptions. Resolve discussions and obtain maintainer
 review before merging. [CODEOWNERS](.github/CODEOWNERS) requests reviews.
 Branch settings determine whether GitHub requires approval.
+
+## Maintain the queue
+
+Give each independent task a question, relevant files, required tools,
+expected evidence, checks and a useful stopping point. Search for duplicates
+and open PRs first. Apply exactly one label from each row.
+
+| Category | Options |
+| --- | --- |
+| Priority | `P1` first, `P2` next, `P3` follow-up |
+| Tools | `lean`, `python`, `documentation` |
+| Scope | `size:S`, `size:M`, `size:L` |
+
+Add `agent-ready` only once prerequisites are available. Remove it while an
+issue is blocked. Check the linked PR against the acceptance criteria before
+closing. Split remaining work into independent issues when appropriate.

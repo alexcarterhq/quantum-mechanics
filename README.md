@@ -12,6 +12,21 @@ reflection occupy opposite halves of the well.
 
 [Browse the modules](QM.lean) · [Check the proof requirements](checklist.json) · [Find a theorem by source](literature/Claims.md)
 
+## Give an agent one task
+
+Choose a [physics question or tooling task](https://github.com/alexcarterhq/quantum-mechanics/issues?q=is%3Aissue%20is%3Aopen%20label%3Aagent-ready)
+or paste this into a coding agent with GitHub access.
+
+```text
+Work on https://github.com/alexcarterhq/quantum-mechanics. Read AGENTS.md.
+Pick the highest-priority unclaimed task you can verify within my budget.
+You may post /claim and /release comments for that task. Make one focused
+change, run the checks and prepare a local PR for my review. Do not push
+or submit it. If blocked, save your progress and release the claim.
+```
+
+[How reservations work](AGENTS.md) · [Contribute without an agent](CONTRIBUTING.md)
+
 ## Explore the physics
 
 | Question | Guides and proofs |
