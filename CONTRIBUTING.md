@@ -42,6 +42,22 @@ For source claims, give the edition or revision, exact passage and theorem
 hypotheses. Explain where the models differ. Keep [claims.json](literature/claims.json)
 and the [rendered index](literature/Claims.md) in sync.
 
+## Check what you staged
+
+Run both checks after staging your changes and before committing.
+
+```sh
+git diff --cached --check
+python3 scripts/check_public.py
+```
+
+The second command reads every file in Git's index, even if you edited a
+file again after staging it. It flags common credential patterns, local data
+directories, symlinks, oversized files and unsupported file types.
+
+Review every commit before pushing. The scanner can miss secrets. It skips
+commit history and untracked files and cannot determine redistribution rights.
+
 ## Open a pull request
 
 Target `main`. List the checks you ran, their results and any checks you skipped.
@@ -54,9 +70,10 @@ modification notes for adapted material. See [NOTICE](NOTICE).
 
 ## Maintainer review
 
-Review the entire diff before running code. Check manifests, imports, build
-settings, verification scripts and workflows. Run unfamiliar code in a
-disposable environment without secrets.
+Review the entire diff before approving a workflow run or running code
+locally. Check manifests, imports, build settings, verification scripts
+and workflows. Run unfamiliar code in a disposable environment without
+secrets.
 
 Compare the theorem with its source even if the tests pass. Flag weakened
 checks and implicit assumptions. Resolve discussions and obtain maintainer

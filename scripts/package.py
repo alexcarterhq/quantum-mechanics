@@ -10,11 +10,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PATHS = ("QM", "literature", "sources", "scripts", "tests", "docs", "third_party")
 MANIFESTS = ("lakefile.toml", "lake-manifest.json", "lean-toolchain", "checklist.json",
-             "README.md", "QM.lean", ".gitignore")
+             "README.md", "QM.lean", ".gitignore", "CONTRIBUTING.md",
+             "SECURITY.md", "CODE_OF_CONDUCT.md")
 SUFFIXES = {".md", ".lean", ".py", ".json", ".tsv", ".jsonl"}
 
 
 def collect(reader: bool):
+    for name in ("LICENSE", "NOTICE"):
+        yield name, ROOT / name
     if reader:
         yield "README.md", ROOT / "literature/Lookup.md"
     else:
