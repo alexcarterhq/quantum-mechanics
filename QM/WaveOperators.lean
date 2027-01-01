@@ -7,7 +7,7 @@ public import QM.WaveOperators.FlightRate
 public import QM.WaveOperators.BornDetection
 public import QM.WaveOperators.DollardObstruction
 public import QM.WaveOperators.DollardWeak
-public import QM.WaveOperators.StationaryPhase
+public import QM.WaveOperators.AngularDetector
 
 /-!
 # Time-dependent scattering

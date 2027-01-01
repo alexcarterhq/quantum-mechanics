@@ -453,6 +453,34 @@ The value \(c=2\) is the earlier `energyS` convention. The value \(c=4\) gives `
 
 The phase conventions and the stationary angular formulas are discussed further in [Rutherford scattering](Rutherford.md).
 
+## Angular packets and detector errors
+
+Let \(P_\ell\) be a real homogeneous harmonic polynomial on \(\mathbb R^3\). `PartialWave.radial_mem` and `radial_frequency_mem` put every square-integrable Borel radial multiple of \(P_\ell\) in its channel in either representation. The proof uses uniqueness of radial characteristic functions and density of exponential profiles. To prove orthogonality across degrees, `packet_orthogonal` redistributes two exponential decay rates while keeping their sum fixed. The inner product is unchanged, and the two resulting packets solve a single auxiliary Coulomb eigenproblem at distinct energies.
+
+In `QM.WaveOperators.Dollard.Angular`, `sector A ℓ` combines all magnetic modes of degree \(\ell\). `decompose` is a unitary map onto the Hilbert direct sum of these closed sectors. `component_independent` proves the projections are independent of the atomic parameters. Write \(x_\ell\) for `component A ℓ x` and \(s_\ell(\eta)\) for `QM.Rutherford.partialS η ℓ`. For every incoming \(x\in L^2\), `parseval`, `scattered_expansion` and `angular_probability` give
+\[
+ \|x\|^2=\sum_{\ell\ge0}\|x_\ell\|^2,\qquad
+ \widehat{Sx}=\sum_{\ell\ge0}s_\ell(\eta)\widehat{x_\ell},
+ \qquad \|(Sx)_\ell\|^2=\|x_\ell\|^2.
+\]
+Here \(S\) is `stationaryS` and the amplitude series converges in \(L^2\). For finite superpositions `finite_packet` gives the formula almost everywhere. For integer \(s\ge1\), the hypothesis `Sobolev A s x` means
+\[
+ M_s=\sum_{\ell\ge0}(\ell+1)^{2s}\|x_\ell\|^2<\infty.
+\]
+It gives absolute convergence of the amplitude series almost everywhere by `scattered_absolute_ae`. Both the hypothesis and the moment are preserved by \(S\).
+
+For a Borel velocity aperture \(B\), `truncated` computes
+\[
+ p_N(B)=\int_{\{\xi:(2\pi\hbar/m)\xi\in B\}}
+    \left|\sum_{\ell<N}s_\ell(\eta(\xi))\widehat{x_\ell}(\xi)\right|^2\,d\xi .
+\]
+The squared modulus retains the interference terms. For normalized packets `readout` is the exact outgoing probability \(p(B)\). `truncated_sobolev_error` gives \(|p(B)-p_N(B)|\le 2\|x\|\sqrt{M_s}/(N+1)^s\). Even without regularity, `observation_approximation` proves that for every \(\varepsilon>0\) there are \(T>0\) and \(K\) such that
+\[
+ \left| \Pr_{\,e^{-itH/\hbar}W_-x}\{q/t\in B\}-p_N(B)\right|<\varepsilon
+ \qquad(t\ge T,\;N\ge K)
+\]
+simultaneously for all Borel \(B\). The incoming wave \(W_-\) uses the stationary logarithm. The same result holds for unnormalized inputs as an estimate on finite measures of total mass \(\|x\|^2\). The thresholds can depend on \(x\).
+
 ## Source notes
 
 * TBT, [*Lecture Notes on Scattering Theory*, chapter 3, lines 644–706](https://github.com/tianbaiting/scatteringTheory/blob/e4e9bdb591b51e66c6e046bf8aecfe4cac8e4d5d/note_latex/note/ch03_ScatteringOperator_1P.tex#L644-L706), covers Cook's criterion, extension from a dense family and translated Gaussians for square-integrable potentials. The notes use \(+\) for incoming. [Chapter 10, lines 320–366](https://github.com/tianbaiting/scatteringTheory/blob/e4e9bdb591b51e66c6e046bf8aecfe4cac8e4d5d/note_latex/note/ch10_BornSeries.tex#L320-L366) presents the interaction-picture first Born term with \(\hbar=1\). The explicit error estimate and two-packet test above are derived here.

@@ -86,6 +86,71 @@ and `weight_derivative` give the observable rate of change of each
 probability, including a differentiable continuation through \(t=0\).
 `conserved_measure` handles POVMs whose effects are constants of motion.
 
+## Faithful stationary states and fixed observables
+
+Assume there is a **faithful** stationary density \(\rho\), so its
+matrix is positive definite. For the dual generator \(\mathcal L^*\),
+`Model.dissipation` proves the bilinear extension of
+
+\[
+\mathcal L^*(B^\dagger B)
+-\mathcal L^*(B)^\dagger B-B^\dagger\mathcal L^*(B)
+=\sum_a [B,L_a]^\dagger[B,L_a].
+\]
+
+If \(\mathcal L^*(B)=0\), the expectation in \(\rho\) of the right-hand
+side vanishes. Faithfulness forces every commutator to vanish. Applying
+this argument to \(B^\dagger\) handles the adjoints of the jumps.
+`Model.frigerio` concludes that the fixed algebra is exactly the joint
+commutant of \(H,L_a,L_a^\dagger\). `Model.peripheral_iff` also treats
+eigenoperators of purely imaginary eigenvalue.
+
+`Model.unique_iff_scalar` proves that \(\rho\) is the unique stationary
+density precisely when the joint commutant consists of scalars.
+In that case `Model.solve_poisson` gives a unique centered solution of
+\(\mathcal L^*(A)=B-\operatorname{Tr}(\rho B)I\) for each \(B\).
+`Model.kernel_scalar` shows that every matrix killed by the state
+generator is a scalar multiple of \(\rho\). The converse uses invariance
+of \(C\rho C^\dagger\) for \(C\) in the commutant and polarization.
+Faithfulness is central in these arguments. The amplitude-damping
+example has a rank-one stationary state and is solved separately.
+
+## When every initial state approaches equilibrium
+
+For a faithful stationary \(\rho\), `Model.relaxation_iff_unique`
+proves that every initial density tends to \(\rho\) if and only if
+\(\rho\) is the unique stationary density. This is a continuous-time,
+finite-dimensional statement. Its proof also gives a uniform bound.
+
+Let \(B_t=\Phi_t^*(B)\) and \(q_\rho(B)=\operatorname{Tr}(\rho B^\dagger B)\).
+By stationarity and the commutator identity, `Model.quadratic_derivative` gives
+
+\[
+\frac{d}{dt}q_\rho(B_t)=-\sum_a q_\rho([B_t,L_a]).
+\]
+
+Suppose the joint commutant consists of scalars. For a purely imaginary
+eigenvalue of \(\mathcal L^*\), both \(B^\dagger B\) and \(BB^\dagger\)
+are scalar for the corresponding eigenoperator. Cyclicity of the trace
+then forces the frequency to vanish (`Model.imaginary_eigenvalue_zero`).
+The centered orbits on which \(q_\rho\) stays constant form an invariant
+subspace. A nonzero such subspace would contain an eigenoperator.
+`Model.constant_quadratic_zero` rules this out.
+
+Compactness of the centered unit sphere yields a common \(T>0\) and
+\(0\le c<1\). For all \(t\ge0\) and all \(B\) with
+\(\operatorname{Tr}(\rho B)=0\), `Model.geometric_decay` proves
+
+\[
+q_\rho(B_t)\le c^{\lfloor t/T\rfloor} q_\rho(B).
+\]
+
+The proof establishes existence of \(T,c\) without a numerical estimate.
+`Model.superoperator_limit` gives convergence in operator norm to the
+map \(X\mapsto\operatorname{Tr}(X)\rho\). `Model.relaxes` and
+`Model.equilibrium_statistics` specialize this to physical states and
+to the probability of each outcome of any finite POVM.
+
 ## Which generators give channels?
 
 Assume a nonempty finite basis of size \(d\).
@@ -153,6 +218,12 @@ Hilbert–Schmidt norm.
 
 * `probes_exist` chooses \(d^2\) pure preparations whose density
   matrices form a basis. This finite list is independent of the dynamics.
+  For an ordered basis `Polarization.probes` gives a specific list.
+  Use all basis kets and, for each \(i<j\), the two normalized
+  superpositions \((|i\rangle+|j\rangle)/\sqrt 2\) and
+  \((|i\rangle+i|j\rangle)/\sqrt 2\). Theorems `Polarization.real_part`
+  and `Polarization.imag_part` recover the matrix units by linear
+  combinations of these projectors.
 * Assume a family of CPTP maps obeys the composition law. By
   `Probes.gksl`, Lindblad form is equivalent to the survival probabilities
   of these \(d^2\) probes tending to one as \(t\downarrow0\).
@@ -169,6 +240,30 @@ Hilbert–Schmidt norm.
 These are identifiability statements with exact data. No finite-sample
 confidence interval or stable numerical inverse is asserted.
 
+## Escape and repeated measurements
+
+Prepare a pure state with density \(P\). The initial rate of loss from
+this ray is
+
+\[
+\Gamma=\sum_a \|(I-P)L_aP\|_{\mathrm{HS}}^2.
+\]
+
+`Model.escape_rate` gives the right limit of the failure probability
+divided by elapsed time. In `Model.escape_trace` the Hamiltonian cancels.
+`Model.escape_eq_zero` identifies zero rate with each jump mapping
+the ray into itself. Even at zero rate the Hamiltonian can move the
+state at higher order in time.
+
+Under ideal instantaneous projective tests spaced by \(t/n\),
+`Model.accept_pow` computes the unnormalized all-success branch,
+including the case of zero weight. `Model.survival_eq` gives its
+probability \(p(t/n)^n\) from the single-test return probability \(p\).
+`Model.monitoring_limit` proves the limit \(e^{-\Gamma t}\).
+For \(t>0\), `Model.perfect_monitoring_iff` characterizes convergence
+to one exactly. This conclusion assumes the same Markovian dynamics
+continues down to arbitrarily short time steps.
+
 ## Single-qubit examples
 
 `Model.flow_eigenvector` exponentiates a possibly complex generator
@@ -182,6 +277,9 @@ following two cases admit explicit decompositions into modes.
   multiplied by \(e^{-\gamma t/2}\). For \(\gamma>0\),
   `Damping.relaxes` proves convergence of every state to
   \(|0\rangle\langle0|\) and `Damping.stationary_iff` gives uniqueness.
+  For the excited input `Damping.monitored_excited` gives the exact
+  survival probability \(e^{-\gamma t}\) for every \(n\ge1\).
+  `Damping.excited_escape` identifies \(\Gamma=\gamma\).
 * `Damping.complete` and `Damping.kraus` identify the two operators
   \(K_0=\operatorname{diag}(1,e^{-\gamma t/2})\) and
   \(K_1=\sqrt{1-e^{-\gamma t}}\,|0\rangle\langle1|\).
@@ -219,6 +317,14 @@ rate agrees with the notes.
   Lemma 10, states existence of a physical steady state. The catalog
   locator `preprint/2401.00131`, `2401.00131v3.txt` lines 1148–1150,
   is an extracted text with line breaks inside words.
+* [arXiv:2512.19922v2](https://arxiv.org/abs/2512.19922v2), catalog
+  `proof/2512.19922`, [`source0.tex` lines 2188–2227](https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/191521/source0.tex#L2188-L2227),
+  gives the Frigerio criterion and its commutator argument.
+  [Lines 2039–2063](https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/191521/source0.tex#L2039-L2063)
+  discuss the purely imaginary spectrum and give convergence to a
+  unique faithful steady state as item 3 of the proposition on
+  irreducible Markovian maps. The centered Poisson equation, polarization
+  argument and proof of geometric decay by compactness are our derivations.
 * [arXiv:2512.04066](https://arxiv.org/abs/2512.04066), catalog
   `proof/2512.04066`, `source0.tex` lines 129–131 and 194–205, gives
   the semigroup definition and states the finite-dimensional
@@ -231,3 +337,5 @@ rate agrees with the notes.
   setting. This is an abstract-only reading lead. Our proofs of
   gauge-fixed uniqueness, the finite survival test and transition
   identifiability use the elementary arguments described above.
+  The repeated-measurement limit follows directly from the verified
+  generator and product formula.
