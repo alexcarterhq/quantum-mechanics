@@ -31,12 +31,6 @@ This library formalizes selected results in nonrelativistic quantum mechanics.
 The Lean proofs specify the model, measurement and operator domains behind
 each prediction.
 
-Prepare a particle in the left half of an infinite square well. After a
-quarter of the revival time, the probability of finding it there is
-[exactly 1/2](tests/Predictions.lean#L140-L144). The [proof](QM/Wave/Revival.lean#L412-L445)
-shows why the interference term vanishes. The initial wavefunction and its
-reflection occupy opposite halves of the well.
-
 [Browse the modules](QM.lean) · [Check the proof requirements](checklist.json) · [Find a theorem by source](literature/Claims.md)
 
 ## Explore the physics
