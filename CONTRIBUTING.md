@@ -16,8 +16,12 @@ Follow the [code of conduct](CODE_OF_CONDUCT.md). [Report security issues privat
 
 ## Test a change
 
-Fork the repository and branch from `main`. Install Elan, Git, Poppler
-and Python 3.11 or later. Elan reads [lean-toolchain](lean-toolchain).
+Fork the repository and branch from `main`. If you change only `.md` files,
+you can skip the test suite. CI still [checks for private data](#check-what-you-staged).
+Manual workflow runs always run the full suite.
+
+For other changes, install Elan, Git, Poppler and Python 3.11 or later.
+Elan reads [lean-toolchain](lean-toolchain).
 Run these commands in the repository root without a literature database.
 
 ```sh

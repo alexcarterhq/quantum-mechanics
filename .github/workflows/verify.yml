@@ -29,10 +29,34 @@ jobs:
       - name: Check out the proposed revision
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          fetch-depth: 0
           persist-credentials: false
       - name: Review indexed files for local data and credentials
         run: python3 scripts/check_public.py
+      - name: Check whether only Markdown files changed
+        id: changes
+        if: github.event_name != 'workflow_dispatch'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.merge_group.base_sha || github.event.before }}
+        shell: python3 {0}
+        run: |
+          import os
+          import subprocess
+
+          # Compare the proposed merge with its base. Count both sides of renames.
+          diff = subprocess.run(
+              ["git", "diff", "--no-renames", "--name-only", "-z", os.environ["BASE_SHA"], "HEAD", "--"],
+              stdout=subprocess.PIPE,
+          )
+          paths = diff.stdout.split(b"\0")[:-1]
+          if diff.returncode:
+              print("Base unavailable. Running full verification.")
+          elif paths and all(path.lower().endswith(b".md") for path in paths):
+              print("Only Markdown changed. Skipping the Lean build and Python tests.")
+              with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+                  print("markdown_only=true", file=output)
       - name: Install Poppler and the pinned Elan release
+        if: steps.changes.outputs.markdown_only != 'true'
         working-directory: ${{ runner.temp }}
         shell: bash
         run: |
@@ -48,10 +72,12 @@ jobs:
           ./elan-init --no-modify-path --default-toolchain none -y
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: Get the pinned Lean toolchain and imported Mathlib artifacts
+        if: steps.changes.outputs.markdown_only != 'true'
         run: |
           lean --version
           lake exe cache get QM.lean
       - name: Build proofs, audit axioms and check predictions and references
+        if: steps.changes.outputs.markdown_only != 'true'
         run: python3 scripts/verify.py
       - name: Replay the library in the kernel on manual runs
         if: github.event_name == 'workflow_dispatch'
