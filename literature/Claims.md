@@ -1234,7 +1234,7 @@ Wave number ρ > 0 and 0 < α ≤ β ≤ π. The exact finite interval integral 
 
 The outgoing probabilities are limits of integrals of the squared modulus of the coherent finite angular sum. For any given L² packet and tolerance, one time threshold and one cutoff threshold suffice for every measurable velocity aperture simultaneously. Positive integer angular Sobolev order s also gives absolute convergence almost everywhere and a cutoff error of order (N+1)⁻ˢ.
 
-Three-dimensional Coulomb pair with the stationary phase convention. Normalize the incoming packet for probabilities. The source supplies the phase ratio. The packet convergence and finite-time detector estimates are further consequences.
+Three-dimensional Coulomb pair with the stationary phase convention. Normalize the incoming packet for probabilities. The source gives the Coulomb phase shift σℓ = arg Γ(ℓ+1+iη). The Gamma ratio in QM.Rutherford.partialS represents exp(2iσℓ). The packet convergence and finite-time detector estimates are derived here.
 
 [TBT, ch13_Coulomb.tex, lines 383–389](https://github.com/tianbaiting/scatteringTheory/blob/e4e9bdb591b51e66c6e046bf8aecfe4cac8e4d5d/note_latex/note/ch13_Coulomb.tex#L383-L389)
 

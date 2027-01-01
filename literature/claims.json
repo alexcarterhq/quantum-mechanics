@@ -6421,7 +6421,7 @@
     ],
     "kind": "Angular truncation and finite-time Coulomb detectors",
     "statement": "The outgoing probabilities are limits of integrals of the squared modulus of the coherent finite angular sum. For any given L² packet and tolerance, one time threshold and one cutoff threshold suffice for every measurable velocity aperture simultaneously. Positive integer angular Sobolev order s also gives absolute convergence almost everywhere and a cutoff error of order (N+1)⁻ˢ.",
-    "hypotheses": "Three-dimensional Coulomb pair with the stationary phase convention. Normalize the incoming packet for probabilities. The source supplies the phase ratio. The packet convergence and finite-time detector estimates are further consequences.",
+    "hypotheses": "Three-dimensional Coulomb pair with the stationary phase convention. Normalize the incoming packet for probabilities. The source gives the Coulomb phase shift σℓ = arg Γ(ℓ+1+iη). The Gamma ratio in QM.Rutherford.partialS represents exp(2iσℓ). The packet convergence and finite-time detector estimates are derived here.",
     "lean": [
       "QM.WaveOperators.Dollard.Angular.cutoff_tendsto",
       "QM.WaveOperators.Dollard.Angular.component_cutoff",
