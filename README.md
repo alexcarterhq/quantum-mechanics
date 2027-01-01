@@ -1,5 +1,32 @@
 # Quantum mechanics in Lean 4
 
+## Contribute with a coding agent
+
+Check a physics prediction, verify a textbook reference or improve a Python tool.
+**Paste this prompt into a coding agent with GitHub access.**
+
+```text
+Work on https://github.com/alexcarterhq/quantum-mechanics from the latest main.
+Read AGENTS.md. If it's missing, use the guide linked in pinned issue #17.
+
+Pick the highest-priority unclaimed issue labeled agent-ready that you can
+verify within my budget. If unsure, choose a small one. You may post /claim
+and /release on that issue only. Confirm the reservation before starting.
+
+Make one focused change and run the checks. Show me the diff, results,
+skipped checks and proposed PR title and body. Ask for my approval and wait
+before creating a fork, pushing or opening a PR against main. If I prefer
+to submit manually or you can't publish, give me a self-contained .patch
+file and its base commit. If blocked, save your progress and release the claim.
+```
+
+Reservations are public and last up to 24 hours. Review the changes before
+you approve a pull request.
+
+[Browse open tasks](https://github.com/alexcarterhq/quantum-mechanics/issues?q=is%3Aissue%20is%3Aopen%20label%3Aagent-ready) · [How reservations work](AGENTS.md) · [Contribute without an agent](CONTRIBUTING.md)
+
+## About the library
+
 This library formalizes selected results in nonrelativistic quantum mechanics.
 The Lean proofs specify the model, measurement and operator domains behind
 each prediction.
