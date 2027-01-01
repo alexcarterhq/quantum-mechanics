@@ -92,8 +92,8 @@ Keep unrelated formatting, dependency upgrades and CI changes out of the diff.
 
 Run the issue-specific checks first. For Python, run the focused module and
 `python3 -m unittest discover -v`. The full suite uses Poppler and a temporary
-filesystem with hard links. For documentation, check links, rerun quoted
-commands and reproduce the numbers. For Lean, use the pinned toolchain and
+filesystem with hard links. If only `.md` files changed, skip the test suite
+and check the links and claims you edited. For Lean, use the pinned toolchain and
 build the affected module first. For example, run `lake build QM.Scattering`.
 
 ```sh
