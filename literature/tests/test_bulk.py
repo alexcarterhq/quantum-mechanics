@@ -209,13 +209,25 @@ class TestBulk(unittest.TestCase):
         self.assertEqual(result["archive_sha256"], digest)
         self.assertEqual(result["counts"], {"outside_request": 1})
 
+    def test_archive_limits_reject_reads_before_touching_input(self):
+        with bulk._ArchiveReader(io.BytesIO(b"x"), 1) as reader:
+            with self.assertRaisesRegex(ValueError, "outer tar read"):
+                reader.read(bulk.MAX_TEXT_BYTES + io.DEFAULT_BUFFER_SIZE + 1)
+            self.assertEqual(reader.raw.tell(), 0)
+            reader.header_remaining = bulk.MAX_HEADER
+            with self.assertRaisesRegex(ValueError, "header chain"):
+                reader.read(bulk.MAX_HEADER + 1)
+            self.assertEqual(reader.raw.tell(), 0)
+
     def test_oversized_pax_header_is_rejected_before_allocation(self):
         header = tarfile.TarInfo("metadata")
         header.type = tarfile.XHDTYPE
         header.size = 512 * 1024**2
         data = header.tobuf(format=tarfile.GNU_FORMAT)
         self.path.write_bytes(data)
-        with self.assertRaisesRegex(ValueError, "outer tar read"):
+        # tarfile can request the whole PAX record or read it in chunks.
+        # The latter hits the cumulative header limit first.
+        with self.assertRaisesRegex(ValueError, "outer tar read|header chain"):
             bulk.ingest(self.db, self.path, hashlib.sha256(data).hexdigest(), pdf=True)
         self.assertFalse(self.db.execute("SELECT 1 FROM bulk_members").fetchone())
 
