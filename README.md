@@ -18,11 +18,17 @@ Choose a [physics question or tooling task](https://github.com/alexcarterhq/quan
 or paste this into a coding agent with GitHub access.
 
 ```text
-Work on https://github.com/alexcarterhq/quantum-mechanics. Read AGENTS.md.
-Pick the highest-priority unclaimed task you can verify within my budget.
-You may post /claim and /release comments for that task. Make one focused
-change, run the checks and prepare a local PR for my review. Do not push
-or submit it. If blocked, save your progress and release the claim.
+Work on https://github.com/alexcarterhq/quantum-mechanics from the latest main.
+Read AGENTS.md.
+Pick the highest-priority unclaimed issue labeled agent-ready that you can verify
+within my budget. If unsure, choose one small task. You may post /claim and
+/release comments for this task only. Confirm the reservation before working.
+Make one focused change and run the checks. Show me the diff, proposed PR title
+and description, evidence and any skipped checks. Ask for my approval and wait
+before creating a fork, pushing to it or opening a PR against main.
+If publication is unavailable or I prefer to submit manually, give me a
+self-contained .patch file and its base commit. If blocked, save a reproducible
+checkpoint and release the claim.
 ```
 
 [How reservations work](AGENTS.md) · [Contribute without an agent](CONTRIBUTING.md)

@@ -117,7 +117,7 @@ python3 scripts/check_public.py
 git diff --cached
 ```
 
-## 5. Prepare a PR for the contributor
+## 5. Review the change with the contributor
 
 Return the branch name, issue URL, proposed title and a paste-ready body using
 [the PR template](.github/PULL_REQUEST_TEMPLATE.md). Include the claim ID and
@@ -125,11 +125,25 @@ expiry, what changed, evidence, commands and results, skipped checks and risks.
 Use `Closes #N` only if all requested work is complete. For partial work use
 `Refs #N`, give a reproducible checkpoint and the precise next step.
 
-Leave a local diff ready for review. Do not push, open a PR or merge unless
-the contributor separately requests that action. If authorized to publish,
-use the contributor's fork and target `alexcarterhq/quantum-mechanics:main`.
-Check the commit identity and review the outgoing diff first. Keep incomplete
-or unverified submissions in draft.
+Show the contributor the diff and check results. Ask for approval to create
+a fork if needed, push the branch to their fork and open a PR against
+`alexcarterhq/quantum-mechanics:main`. Wait for explicit approval before
+publishing. Permission to post `/claim` and `/release` covers only those
+comments. Check the commit identity and outgoing diff first. Keep incomplete
+or unverified submissions in draft. Merging requires a separate request.
+
+If publication is unavailable or the contributor prefers to submit manually,
+export a self-contained `.patch`. Stage all intended changes, including new
+files. Set `base` to the starting commit from step 3 and `patch` to a new
+absolute file path outside the checkout.
+
+```sh
+git diff --cached --binary "$base" -- > "$patch"
+```
+
+In a clean checkout of that base, run `git apply --check "$patch"`. Give the
+contributor the patch, base commit and check results. Ask before posting a
+patch publicly.
 
 If blocked or out of budget, preserve any useful work, report the blocker
 and release your active claim. A completed local change can retain its
